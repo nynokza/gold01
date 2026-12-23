@@ -1,0 +1,17 @@
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
+
+# Logs / env / dependencies
+*.log
+.env
+.env.*
+node_modules/
+
+# Temporary / preview files
+_preview.html
+*.tmp
+*.bak
