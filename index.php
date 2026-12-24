@@ -2281,8 +2281,8 @@
         <div class="tv-chart-grid">
           <div class="tv-chart-box" data-symbol="OANDA:XAUUSD" data-interval="60"><div class="tv-chart-placeholder">กำลังโหลดกราฟจาก TradingView...</div></div>
         </div>
-      </div>
-
+      </div>
+
     <div class="overview-section" id="overview-section">
       <h2 class="section-title">💹 <span id="overview-title">ภาพรวมตลาดทองคำและปัจจัยมหภาค</span></h2>
       <div class="highlight-box">
