@@ -3,8 +3,8 @@
  <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="วิเคราะห์ทองคำ XAUUSD และตลาดการเงิน วันที่ 21–25 ธันวาคม 2569">
-  <title>วิเคราะห์ทองคำ XAUUSD | 21–25 ธันวาคม 2569</title>
+  <meta name="description" content="วิเคราะห์ทองคำ XAUUSD และตลาดการเงิน วันที่ 24 ธันวาคม 2569">
+  <title>วิเคราะห์ทองคำ XAUUSD | 24 ธันวาคม 2569</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=Kanit:wght@400;500;600;700&family=Mitr:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -1418,7 +1418,7 @@
         <button class="nav-btn" onclick="previousDay()">◀ วันก่อนหน้า</button>
         <button class="nav-btn" onclick="nextDay()">วันถัดไป ▶</button>
       </div>
-      <div class="date" id="analysis-date">ประจำวันพุธที่ 23 ธันวาคม 2569</div>
+      <div class="date" id="analysis-date">ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569</div>
     </div>
 
     <!-- ===================== CATEGORY NAV ===================== -->
@@ -1442,7 +1442,7 @@
         </div>
         <div class="asset-price-box">
           <div class="asset-price-label">ราคาอ้างอิง</div>
-          <div class="asset-price-value" id="gold-spot-price">$3,600 – $3,610</div>
+          <div class="asset-price-value" id="gold-spot-price">$3,630 – $3,635</div>
         </div>
       </div>
 
@@ -1450,32 +1450,32 @@
     <div class="overview-section" id="overview-section">
       <h2 class="section-title">💹 <span id="overview-title">ภาพรวมตลาดทองคำและปัจจัยมหภาค</span></h2>
       <div class="highlight-box">
-        <p id="overview-text">ทองคำเคลื่อนไหวใกล้ระดับ $3,600–$3,610 หลังปรับตัวลงต่อเนื่องในช่วง 2–3 วันที่ผ่านมา และแตะระดับต่ำสุดในรอบกว่า 3 สัปดาห์บริเวณ $3,580–$3,600 ขณะที่ราคาทองในประเทศล่าสุดอยู่ใกล้ระดับ 58,000 บาท ตลาดยังถูกกดดันจากราคาน้ำมันที่ปรับตัวสูงขึ้น ดอลลาร์แข็งค่า และ Bond Yield เหนือ 5% โดยวันนี้จับตาข้อมูลเงินเฟ้อ PCE และ GDP ของสหรัฐฯ</p>
+        <p id="overview-text">ทองคำปรับตัวขึ้นเล็กน้อย เคลื่อนไหวใกล้ระดับ $3,630–$3,635 โดยราคาทองคำในประเทศเปิดตลาดปรับขึ้นอยู่ใกล้ระดับ 58,550 บาท ตลาดยังได้รับแรงกดดันจากความคาดหวังการขึ้นดอกเบี้ยของเฟดและราคาน้ำมันที่ยังอยู่ในระดับสูง ซึ่งเพิ่มความกังวลเรื่องเงินเฟ้อ อย่างไรก็ตาม มีแรงซื้อกลับเข้ามาในช่วงเช้าของวันนี้หลังจากราคาลงไปทดสอบแนวต่ำก่อนหน้า และตลาดยังจับตาข้อมูลเศรษฐกิจสหรัฐฯ และทิศทางดอกเบี้ยในระยะถัดไป</p>
       </div>
       <div class="stats-grid" id="stats-grid">
         <div class="stat-card">
           <div class="stat-icon">🥇</div>
           <div class="stat-label">ทองคำโลก (XAUUSD)</div>
-          <div class="stat-value">$3,600 – $3,610</div>
+          <div class="stat-value">$3,630 – $3,635</div>
         </div>
         <div class="stat-card">
           <div class="stat-icon">🇹🇭</div>
-          <div class="stat-label">ทองคำในประเทศ</div>
-          <div class="stat-value">ใกล้ 58,000 บาท</div>
+          <div class="stat-label">ทองคำในประเทศ (เปิดตลาด)</div>
+          <div class="stat-value">ใกล้ 58,550 บาท</div>
         </div>
         <div class="stat-card">
           <div class="stat-icon">📈</div>
           <div class="stat-label">โอกาสขึ้นดอกเบี้ย ม.ค. 2027</div>
-          <div class="stat-value">80–85%</div>
+          <div class="stat-value">85%+</div>
         </div>
       </div>
       <ul class="bullet-list" id="overview-bullets">
-        <li>ราคาทองคำเคลื่อนไหวใกล้ $3,600–$3,610 หลังปรับตัวลงต่อเนื่อง 2–3 วัน และแตะต่ำสุดรอบกว่า 3 สัปดาห์บริเวณ $3,580–$3,600</li>
-        <li>ราคาน้ำมันที่ปรับตัวสูงขึ้นเพิ่มความกังวลเรื่องเงินเฟ้อ เสริมมุมมองว่าเฟดอาจต้องขึ้นดอกเบี้ยเพิ่มเติม</li>
-        <li>ความคาดหวังการขึ้นดอกเบี้ยเดือนมกราคม 2027 ยังอยู่ในระดับสูงราว 80–85%</li>
-        <li>ดอลลาร์แข็งค่า (DXY ราว 106+) และอัตราผลตอบแทนพันธบัตรสหรัฐฯ 10 ปีเหนือ 5% ทำให้ต้นทุนการถือครองทองคำเพิ่มขึ้น</li>
-        <li>ตลาดรอข้อมูลเงินเฟ้อ PCE ของสหรัฐฯ ซึ่งเป็นดัชนีที่เฟดให้ความสำคัญ หากออกมาสูงกว่าคาดอาจกดดันราคาทองคำลงต่อ</li>
-        <li>มุมมองปี 2569: ทองคำยังอยู่ในโหมดปรับฐานแรง และอาจเป็นปีที่ปรับตัวลงหนักที่สุดนับตั้งแต่ปี 2013</li>
+        <li>ราคาทองคำฟื้นตัวเล็กน้อยหลังปรับลงในช่วงก่อนหน้า เคลื่อนไหวใกล้ระดับ $3,630–$3,635 (เซสชันสูงใกล้ $3,635–$3,638)</li>
+        <li>ราคาทองคำในประเทศเปิดตลาดปรับขึ้นอยู่ใกล้ระดับ 58,550 บาท</li>
+        <li>ตลาดยังถูกกดดันจากความคาดหวังการขึ้นดอกเบี้ยของเฟด (โอกาสขึ้น 25 bps เดือน ม.ค. 2027 ราว 85%+) หลัง Core PCE ยังสูงกว่าเป้า</li>
+        <li>ราคาน้ำมันที่ยังอยู่ในระดับสูงเพิ่มความกังวลเรื่องเงินเฟ้อ แม้ล่าสุดจะปรับฐานลงหลังทรัมป์ส่งสัญญาณไม่มีแผนโจมตีอิหร่านในทันที</li>
+        <li>แรงซื้อกลับเข้ามาในช่วงเช้าของวันนี้ หลังจากราคาลงไปทดสอบแนวต่ำก่อนหน้า</li>
+        <li>DXY แข็งค่าใกล้ 106.20 และ Bond Yield สหรัฐฯ 10 ปีราว 5.02% ยังเป็นแรงกดดันหลัก — วันนี้เป็นคริสต์มาสอีฟ สภาพคล่องบาง</li>
       </ul>
     </div>
 
@@ -1483,14 +1483,14 @@
     <div class="overview-section" id="technical-section">
       <h2 class="section-title">📊 <span id="technical-title">มุมมองทางเทคนิค</span></h2>
       <div class="highlight-box">
-        <p id="technical-text">แนวโน้มระยะสั้นยังเป็นขาลง ราคาเคลื่อนไหวต่ำกว่าค่าเฉลี่ยสำคัญหลายช่วงเวลา และแรงขายยังมีอยู่ แนวรับสำคัญอยู่ที่ $3,590–$3,580 หากหลุดอาจทดสอบ $3,550–$3,530 และ $3,500–$3,480 แนวต้านสำคัญอยู่ที่ $3,650–$3,700 หากผ่านได้มีโอกาสกลับไปทดสอบ $3,700–$3,750</p>
+        <p id="technical-text">ราคาทองคำโลกอยู่ใกล้ $3,630–$3,635 แนวรับสำคัญอยู่ที่ $3,600–$3,590 หากหลุดอาจทดสอบ $3,580–$3,550 แนวรับถัดไปอยู่แถว $3,530–$3,500 แนวต้านสำคัญอยู่ที่ $3,650–$3,700 หากผ่านได้มีโอกาสกลับไปทดสอบ $3,700–$3,750 แนวโน้มระยะสั้นยังแกว่งตัวในกรอบ หลังจากปรับลงแรงก่อนหน้านี้ ราคาพยายามสร้างฐานแต่ยังไม่ทะลุแนวต้านสำคัญ</p>
       </div>
       <ul class="bullet-list" id="technical-bullets">
-        <li>ราคาทองคำโลกอยู่ใกล้ระดับ $3,600–$3,610 หลังแตะต่ำสุดรอบกว่า 3 สัปดาห์ที่ $3,580–$3,600</li>
-        <li>แนวรับสำคัญ: $3,590–$3,580 → หากหลุดตามด้วย $3,550–$3,530 และ $3,500–$3,480</li>
+        <li>ราคาทองคำโลกอยู่ใกล้ระดับ $3,630–$3,635 ฟื้นตัวเล็กน้อยจากโซนต่ำช่วงก่อนหน้า (เซสชันสูงใกล้ $3,635–$3,638)</li>
+        <li>แนวรับสำคัญ: $3,600–$3,590 → หากหลุดอาจทดสอบ $3,580–$3,550 → แนวรับถัดไปอยู่แถว $3,530–$3,500</li>
         <li>แนวต้านสำคัญ: $3,650–$3,700 → หากผ่านได้มีโอกาสกลับไปทดสอบ $3,700–$3,750</li>
-        <li>ระยะสั้นยังเป็นขาลง และต้องปิดเหนือ $3,650 ได้อย่างชัดเจนก่อนจึงจะมองเป็นบวก</li>
-        <li>แรงขายยังมีอยู่ ราคาเคลื่อนไหวต่ำกว่าค่าเฉลี่ยสำคัญหลายช่วงเวลา</li>
+        <li>แนวโน้มระยะสั้นยังแกว่งตัวในกรอบ หลังปรับลงแรงก่อนหน้า ราคาพยายามสร้างฐานแต่ยังไม่ทะลุแนวต้านสำคัญ</li>
+        <li>ต้องปิดเหนือ $3,650–$3,660 ได้ชัดเจนก่อนจึงจะมองเป็นบวกมากขึ้น ท่ามกลางสภาพคล่องบางช่วงคริสต์มาสอีฟ</li>
       </ul>
     </div>
 
@@ -1501,31 +1501,31 @@
         <div class="zone-card support" id="support-card">
           <div class="zone-title">🟢 <span id="support-title">แนวรับ (BUY ZONE)</span></div>
           <div class="zone-level">
-            <div class="zone-price">$3,570 – $3,590</div>
-            <div class="zone-description">แนวรับที่ 1 — แนวรับแรกของรอบ (โซน $3,590–$3,580 เป็นแนวรับสำคัญที่ต้องรักษาไว้ให้ได้)</div>
+            <div class="zone-price">$3,600 – $3,610</div>
+            <div class="zone-description">แนวรับที่ 1 — แนวรับแรกของรอบ (โซน $3,600–$3,590 เป็นแนวรับสำคัญตามรายงานวิเคราะห์)</div>
           </div>
           <div class="zone-level">
-            <div class="zone-price">$3,540 – $3,560</div>
-            <div class="zone-description">แนวรับที่ 2 — หากหลุด $3,570–$3,580 จะเสี่ยงทดสอบโซนนี้ก่อน</div>
+            <div class="zone-price">$3,570 – $3,580</div>
+            <div class="zone-description">แนวรับที่ 2 — หากหลุดแนวแรกจะเสี่ยงทดสอบโซนนี้ ($3,580–$3,550)</div>
           </div>
           <div class="zone-level">
-            <div class="zone-price">$3,500 – $3,520</div>
-            <div class="zone-description">แนวรับที่ 3 — แนวรับสำคัญถัดไป ($3,500–$3,480) หากแรงขายยังต่อเนื่อง</div>
+            <div class="zone-price">$3,540 – $3,550</div>
+            <div class="zone-description">แนวรับที่ 3 — แนวรับถัดไป ($3,530–$3,500) หากแรงขายยังต่อเนื่อง</div>
           </div>
         </div>
         <div class="zone-card resistance" id="resistance-card">
           <div class="zone-title">🔴 <span id="resistance-title">แนวต้าน (SELL ZONE)</span></div>
           <div class="zone-level">
-            <div class="zone-price">$3,630 – $3,650</div>
-            <div class="zone-description">แนวต้านที่ 1 — แนวต้านแรกของรอบ ต้องปิดเหนือ $3,650 ได้ชัดเจนเพื่อกลับเป็นบวก</div>
+            <div class="zone-price">$3,650 – $3,660</div>
+            <div class="zone-description">แนวต้านที่ 1 — ต้องปิดเหนือโซนนี้ได้ชัดเจนเพื่อยืนยันการฟื้นตัว</div>
           </div>
           <div class="zone-level">
             <div class="zone-price">$3,680 – $3,700</div>
-            <div class="zone-description">แนวต้านที่ 2 — หากผ่านได้มีโอกาสกลับไปทดสอบแนวถัดไป ($3,650–$3,700)</div>
+            <div class="zone-description">แนวต้านที่ 2 — หากผ่านได้มีโอกาสกลับไปทดสอบแนว $3,700–$3,750</div>
           </div>
           <div class="zone-level">
             <div class="zone-price">$3,730 – $3,750</div>
-            <div class="zone-description">แนวต้านที่ 3 — เป้าหมายถัดไประยะสั้น หากผ่าน $3,700 ได้ ($3,700–$3,750)</div>
+            <div class="zone-description">แนวต้านที่ 3 — เป้าหมายถัดไประยะสั้น หากผ่านแนวต้านที่ 2 ได้</div>
           </div>
         </div>
       </div>
@@ -1534,19 +1534,23 @@
     <!-- ===================== DAILY: STRATEGY ===================== -->
     <div class="strategy-box" id="strategy-section">
       <h2 class="section-title">🎯 <span id="strategy-title">กลยุทธ์การเทรดวันนี้</span></h2>
-      <div class="strategy-main" id="strategy-main">📉 กลยุทธ์หลัก: Sell on Rally หรือรอ Breakdown ที่ยืนยันแล้ว</div>
+      <div class="strategy-main" id="strategy-main">🔄 กลยุทธ์หลัก: Buy on Dip ใกล้แนวรับ หรือ Sell on Strength ใกล้แนวต้าน</div>
       <div class="trade-plan" id="trade-plan">
         <div class="trade-detail">
-          <span class="trade-label">โซนขาย (Sell Zone):</span>
-          <span class="trade-value">$3,630 – $3,650</span>
+          <span class="trade-label">โซน Buy on Dip:</span>
+          <span class="trade-value">$3,600 – $3,610</span>
+        </div>
+        <div class="trade-detail">
+          <span class="trade-label">โซน Sell on Strength:</span>
+          <span class="trade-value">$3,650 – $3,660</span>
         </div>
         <div class="trade-detail">
           <span class="trade-label">Take Profit (TP):</span>
-          <span class="trade-value">$3,590 – $3,570</span>
+          <span class="trade-value">$3,650 – $3,660 / $3,680 – $3,700</span>
         </div>
         <div class="trade-detail">
           <span class="trade-label">Stop Loss (SL):</span>
-          <span class="trade-value">ปิดเหนือ $3,650</span>
+          <span class="trade-value">หลุด $3,590 (ฝั่ง Buy)</span>
         </div>
         <div class="trade-detail">
           <span class="trade-label">ความเสี่ยงต่อเทรด:</span>
@@ -1554,7 +1558,7 @@
         </div>
       </div>
       <div class="highlight-box">
-        <p id="strategy-note">ตั้ง Stop Loss แน่น ควบคุมความเสี่ยงไม่เกิน 1% ต่อการเทรด ควรติดตามการเคลื่อนไหวของดอลลาร์ อัตราผลตอบแทนพันธบัตร ราคาน้ำมัน และข้อมูล PCE อย่างใกล้ชิด หากตัวเลขเงินเฟ้อออกมาสูงกว่าคาด อาจกดดันราคาทองคำลงต่อ</p>
+        <p id="strategy-note">Sideways ถึง mildly bullish ระยะสั้น (หลัง rebound) แต่ยังต้องระมัดระวังจนกว่าจะปิดเหนือ $3,650–$3,660 — ตั้ง Stop Loss แน่น ควบคุมความเสี่ยงไม่เกิน 1% ต่อการเทรด และระวังความผันผวนจากสภาพคล่องบางช่วงคริสต์มาสอีฟ</p>
       </div>
     </div>
 
@@ -1562,17 +1566,17 @@
     <div class="overview-section" id="summary-section">
       <h2 class="section-title">💬 <span id="summary-title">สรุปแนวโน้มวันนี้</span></h2>
       <div class="summary-grid" id="summary-grid">
-        <div class="summary-item"><strong>🔻 ทิศทางระยะสั้น</strong>
-          <p>Bearish ถึง Sideways จนกว่าจะปิดเหนือ $3,650 ได้ชัดเจน</p>
+        <div class="summary-item"><strong>🔄 ทิศทางระยะสั้น</strong>
+          <p>Sideways ถึง mildly bullish (หลัง rebound) แต่ยังระมัดระวังจนกว่าจะปิดเหนือ $3,650–$3,660</p>
         </div>
         <div class="summary-item"><strong>⛽ ปัจจัยกดดัน</strong>
-          <p>น้ำมันแพงหนุนความกังวลเงินเฟ้อ + ดอลลาร์แข็ง + Bond Yield เหนือ 5% + คาดเฟดขึ้นดอกเบี้ย ม.ค. 2027</p>
+          <p>Fed คาดขึ้นดอกเบี้ย ม.ค. 2027 ราว 85%+ · DXY 106.20 · US 10Y ~5.02% · ราคาน้ำมันยังสูง</p>
         </div>
         <div class="summary-item"><strong>📊 แนวรับ–แนวต้าน</strong>
-          <p>รับ: $3,570–$3,590 / $3,540–$3,560 / $3,500–$3,520 | ต้าน: $3,630–$3,650 / $3,680–$3,700 / $3,730–$3,750</p>
+          <p>รับ: $3,600–$3,610 / $3,570–$3,580 / $3,540–$3,550 | ต้าน: $3,650–$3,660 / $3,680–$3,700 / $3,730–$3,750</p>
         </div>
-        <div class="summary-item"><strong>🎯 กลยุทธ์</strong>
-          <p>Sell on rally ใกล้แนวต้าน หรือรอ Breakdown ที่ยืนยัน ตั้ง SL แน่น Risk ≤ 1% ต่อเทรด</p>
+        <div class="summary-item"><strong>🧭 กลยุทธ์</strong>
+          <p>Buy on dip ใกล้ support หรือ Sell on strength ใกล้ต้าน ตั้ง SL แน่น Risk ≤ 1% ต่อเทรด</p>
         </div>
       </div>
     </div>
@@ -1580,6 +1584,546 @@
 
     <!-- ===================== WEEKLY: WORLD NEWS ===================== -->
     <div class="overview-section page-view" id="world-section">
+      <h2 class="section-title">🌍 วิเคราะห์ข่าวและสถานการณ์โลก <span class="section-sub">24 ธันวาคม 2569</span></h2>
+      <div class="highlight-box">
+        <p>วันคริสต์มาสอีฟปีนี้ ตลาดโลกได้รับข่าวเชิงบวกจากการ<strong>ขยายเวลาสงบศึกการค้าสหรัฐฯ–จีน</strong> ขณะที่ความเสี่ยงทางภูมิรัฐศาสตร์ในตะวันออกกลางและยูเครนยังคงอยู่ แต่สัญญาณจากทรัมป์ช่วยลดแรงกดดันระยะสั้นต่อราคาน้ำมัน — บรรยากาศโดยรวมค่อนข้างสงบลงเล็กน้อยก่อนเทศกาล แต่ยังต้องจับตาการพัฒนาในช่องแคบฮอร์มุซและความเคลื่อนไหวของเฟดต่อไป</p>
+      </div>
+
+      <h3 class="sub-title">🔥 ประเด็นการเมืองและภูมิรัฐศาสตร์</h3>
+      <div class="news-grid">
+        <div class="news-card">
+          <h3>🤝 สหรัฐฯ–จีน ขยายเวลาสงบศึกการค้า</h3>
+          <p>สหรัฐฯ และจีนตกลงขยายเวลาหยุดยิงทางการค้าออกไปอีก 6 เดือน ถึงวันที่ 10 กรกฎาคม 2570</p>
+          <div class="news-impact"><strong>😮 ความรู้สึก:</strong> เป็นข่าวดีต่อตลาดโลกในช่วงสิ้นปี ช่วยลดความกังวลเรื่องสงครามการค้าในระยะสั้น</div>
+        </div>
+        <div class="news-card">
+          <h3>🕊️ ทรัมป์พบนายกฯ อิสราเอลคนใหม่</h3>
+          <p>ประธานาธิบดีทรัมป์พบกับนายกรัฐมนตรีอิสราเอล Gadi Eisenkot ที่ Mar-a-Lago</p>
+          <p>ทรัมป์ระบุว่า <strong>ไม่มีแผนโจมตีอิหร่านในทันที</strong> แต่ยังเตือนว่าอิหร่าน “อยู่ท้ายเส้นทางแล้ว” และต้องประพฤติตัวดี</p>
+          <p>สถานการณ์ช่องแคบฮอร์มุซยังไม่สงบ มีรายงานเรือบรรทุกน้ำมันถูกโจมตีและเกิดเพลิงไหม้ต่อเนื่อง</p>
+          <div class="news-impact"><strong>ผลต่อตลาด:</strong> น้ำมันปรับฐานลงหลังทรัมป์ส่งสัญญาณไม่มีแผนโจมตีอิหร่านในทันที แต่ความเสี่ยงในฮอร์มุซยังหนุน premium อยู่</div>
+        </div>
+        <div class="news-card">
+          <h3>⚔️ สงครามยูเครน</h3>
+          <p>รัสเซียโจมตีเคียฟและพื้นที่อื่น ๆ ก่อนเริ่มหยุดยิงช่วงคริสต์มาส มีผู้เสียชีวิตและบาดเจ็บหลายราย รวมถึงเหตุการณ์ที่กระทบที่พักของคณะทูตแคนาดา</p>
+          <p>ยูเครนแสดงความพร้อมขยายเวลาหยุดยิงต่อไปได้</p>
+        </div>
+      </div>
+
+      <h3 class="sub-title">💰 สถานการณ์เศรษฐกิจและตลาด</h3>
+      <div class="macro-grid">
+        <div class="macro-card">
+          <div class="macro-label">Fed และทิศทางดอกเบี้ย</div>
+          <div class="macro-value">85%+</div>
+          <div class="macro-note">โอกาสขึ้นดอกเบี้ย 25 bps ในเดือน ม.ค. 2027 หลังข้อมูล PCE ยังแสดงเงินเฟ้อเหนียวแน่น · Core PCE ยังสูงกว่าเป้า หนุนมุมมอง hawkish ของ Fed</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">Dollar Index (DXY)</div>
+          <div class="macro-value">106.20</div>
+          <div class="macro-note">แข็งค่าใกล้ 106.20 ยังเป็นปัจจัยกดดันหลักต่อทองคำและเงิน</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">US Treasury Yield 10 ปี</div>
+          <div class="macro-value">~5.02%</div>
+          <div class="macro-note">ทรงตัวในระดับสูง หนุน real yield และต้นทุนการถือครองทองคำ</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">ภูมิรัฐศาสตร์และความเสี่ยง</div>
+          <div class="macro-value">คริสต์มาสอีฟ</div>
+          <div class="macro-note">ความเสี่ยงยังมีอยู่ แต่ช่วงวันหยุดสภาพคล่องบาง อาจเกิดการเคลื่อนไหวฉับพลันได้ง่าย</div>
+        </div>
+      </div>
+
+      <ul class="bullet-list">
+        <li><strong>ทองคำ:</strong> เคลื่อนไหวในกรอบประมาณ $3,600–$3,640 หลังจากถูกกดดันหนักในช่วงก่อนหน้า — ปัจจัยหลักยังคงเป็นความคาดหวังดอกเบี้ยเฟด ราคาน้ำมัน และค่าเงินดอลลาร์</li>
+        <li><strong>น้ำมัน:</strong> ราคาน้ำมันปรับตัวลงหลังทรัมป์ส่งสัญญาณว่าไม่มีแผนโจมตีอิหร่านในทันที — Brent และ WTI ปรับฐานลงจากระดับสูงก่อนหน้า</li>
+        <li><strong>ประเทศไทย:</strong> คณะกรรมการนโยบายการเงิน (กนง.) มีมติเป็นเอกฉันท์คงอัตราดอกเบี้ยนโยบายที่ 1% และปรับคาดการณ์ GDP ปี 2569 ขึ้นเล็กน้อยเป็น 2.5%</li>
+        <li><strong>สำหรับนักลงทุน:</strong> บรรยากาศโดยรวมค่อนข้างสงบลงเล็กน้อยก่อนเทศกาล แต่ยังต้องจับตาการพัฒนาในช่องแคบฮอร์มุซและความเคลื่อนไหวของเฟดต่อไป</li>
+      </ul>
+
+      <div class="callout" id="weekly-summary">
+        <strong>📌 สรุปภาพรวมวันที่ 24 ธันวาคม 2569:</strong> ทองและเงินฟื้นตัวเล็กน้อยในช่วงวันหยุด · Bitcoin ทรงตัวหลัง rebound · น้ำมันปรับฐาน · สภาพคล่องบางจากคริสต์มาสอีฟอาจทำให้ราคาผันผวนได้ง่าย · จับตา DXY และ yield เป็นหลัก · ใช้การจัดการความเสี่ยงอย่างเคร่งครัดเสมอ
+      </div>
+    </div>
+
+<!-- ===================== ASSET 2: SILVER ===================== -->
+    <div class="overview-section asset-section page-view is-hidden" id="asset-silver">
+      <div class="asset-banner">
+        <div class="asset-banner-main">
+          <div class="asset-id">สินทรัพย์ที่ 2 · โลหะมีค่า</div>
+          <h2>⚪ โลหะเงิน (XAGUSD) <span class="tag tag-neutral">Sideways–Mildly Bullish</span></h2>
+          <p class="asset-desc">ราว $42.00–42.40 ฟื้นตัวจากระดับใกล้ $41 โดยมีแรงซื้อกลับเล็กน้อยในช่วงวันหยุด แต่ยังถูกกดดันจากดอลลาร์แข็ง</p>
+        </div>
+        <div class="asset-price-box">
+          <div class="asset-price-label">ราคาปัจจุบัน</div>
+          <div class="asset-price-value">$42.00 – $42.40</div>
+        </div>
+      </div>
+
+      <div class="asset-body-grid">
+        <div class="asset-info-card">
+          <h4>💹 ภาพรวมตลาดและราคาปัจจุบัน</h4>
+          <p>ราว $42.00–42.40 ฟื้นตัวจากระดับใกล้ $41</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>🌍 ปัจจัยพื้นฐานที่มีผลต่อราคา</h4>
+          <p>ตามทองและถูกกดดันจากดอลลาร์แข็ง</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📌 ข่าวเศรษฐกิจและเหตุการณ์สำคัญ</h4>
+          <p>ตาม macro เป็นหลัก</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📊 วิเคราะห์ทางเทคนิค</h4>
+          <p>Rebound ระยะสั้น แต่โครงสร้างระยะกลางยังอ่อน</p>
+        </div>
+      </div>
+
+      <div class="zones-container">
+        <div class="zone-card support">
+          <div class="zone-title">🟢 แนวรับ 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$41.50 – $41.80</div>
+            <div class="zone-description">แนวรับที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$40.80 – $41.20</div>
+            <div class="zone-description">แนวรับที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$40.00 – $40.50</div>
+            <div class="zone-description">แนวรับที่ 3</div>
+          </div>
+        </div>
+        <div class="zone-card resistance">
+          <div class="zone-title">🔴 แนวต้าน 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$42.80 – $43.20</div>
+            <div class="zone-description">แนวต้านที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$43.80 – $44.20</div>
+            <div class="zone-description">แนวต้านที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$45.00 – $45.50</div>
+            <div class="zone-description">แนวต้านที่ 3</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-outlook-grid">
+        <div class="callout">
+          <strong>🎯 มุมมองและทิศทางตลาด:</strong> Sideways ถึง mildly bullish ระยะสั้น
+        </div>
+        <div class="callout">
+          <strong>🧭 กลยุทธ์การลงทุนระยะสั้น:</strong> Buy on dip หรือ Range trade ระวัง volatility จากสภาพคล่องบาง
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== ASSET 3: BITCOIN ===================== -->
+    <div class="overview-section asset-section page-view is-hidden" id="asset-bitcoin">
+      <div class="asset-banner">
+        <div class="asset-banner-main">
+          <div class="asset-id">สินทรัพย์ที่ 3 · คริปโทเคอร์เรนซี</div>
+          <h2>🟠 Bitcoin (BTCUSD) <span class="tag tag-neutral">Neutral–Mildly Bullish</span></h2>
+          <p class="asset-desc">ราว $47,000–47,150 ทรงตัวหลัง rebound จากโซนต่ำกว่า $45,000 โดยมีแรงซื้อกลับบางส่วนในช่วงวันหยุด</p>
+        </div>
+        <div class="asset-price-box">
+          <div class="asset-price-label">ราคาปัจจุบัน</div>
+          <div class="asset-price-value">$47,000 – $47,150</div>
+        </div>
+      </div>
+
+      <div class="asset-body-grid">
+        <div class="asset-info-card">
+          <h4>💹 ภาพรวมตลาดและราคาปัจจุบัน</h4>
+          <p>ราว $47,000–47,150 ทรงตัวหลัง rebound จากโซนต่ำกว่า $45,000</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>🌍 ปัจจัยพื้นฐานที่มีผลต่อราคา</h4>
+          <p>Risk sentiment และสภาพคล่องยังมีบทบาท · Macro hawkish ยังเป็นแรงกดดันระยะกลาง</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📌 ข่าวเศรษฐกิจและเหตุการณ์สำคัญ</h4>
+          <p>การซื้อขายช่วงวันหยุดบาง</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📊 วิเคราะห์ทางเทคนิค</h4>
+          <p>Consolidate ในกรอบหลัง rebound</p>
+        </div>
+      </div>
+
+      <div class="zones-container">
+        <div class="zone-card support">
+          <div class="zone-title">🟢 แนวรับ 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$46,000 – $46,500</div>
+            <div class="zone-description">แนวรับที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$44,500 – $45,500</div>
+            <div class="zone-description">แนวรับที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$43,000 – $44,000</div>
+            <div class="zone-description">แนวรับที่ 3</div>
+          </div>
+        </div>
+        <div class="zone-card resistance">
+          <div class="zone-title">🔴 แนวต้าน 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$48,000 – $48,500</div>
+            <div class="zone-description">แนวต้านที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$49,500 – $50,500</div>
+            <div class="zone-description">แนวต้านที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$52,000 – $53,000</div>
+            <div class="zone-description">แนวต้านที่ 3</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-outlook-grid">
+        <div class="callout">
+          <strong>🎯 มุมมองและทิศทางตลาด:</strong> Neutral ถึง mildly bullish ระยะสั้น
+        </div>
+        <div class="callout">
+          <strong>🧭 กลยุทธ์การลงทุนระยะสั้น:</strong> Range trade หรือรอ breakout ยืนยัน ใช้ risk ต่ำ
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== ASSET 4: WTI OIL ===================== -->
+    <div class="overview-section asset-section page-view is-hidden" id="asset-oil">
+      <div class="asset-banner">
+        <div class="asset-banner-main">
+          <div class="asset-id">สินทรัพย์ที่ 4 · สินค้าโภคภัณฑ์ (พลังงาน)</div>
+          <h2>🛢️ น้ำมันดิบ WTI (USOIL) <span class="tag tag-bear">Sideways–Mildly Bearish</span></h2>
+          <p class="asset-desc">ราว $81.10–81.20 ปรับฐานจากระดับใกล้ $84 ก่อนหน้า หลังทรัมป์ส่งสัญญาณไม่มีแผนโจมตีอิหร่านในทันที</p>
+        </div>
+        <div class="asset-price-box">
+          <div class="asset-price-label">ราคาปัจจุบัน</div>
+          <div class="asset-price-value">$81.10 – $81.20</div>
+        </div>
+      </div>
+
+      <div class="asset-body-grid">
+        <div class="asset-info-card">
+          <h4>💹 ภาพรวมตลาดและราคาปัจจุบัน</h4>
+          <p>ราว $81.10–81.20 ปรับฐานจากระดับใกล้ $84 ก่อนหน้า</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>🌍 ปัจจัยพื้นฐานที่มีผลต่อราคา</h4>
+          <p>อุปทานและข้อมูลสต็อกยังมีบทบาท</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📌 ข่าวเศรษฐกิจและเหตุการณ์สำคัญ</h4>
+          <p>การปรับฐานหลัง rebound ก่อนหน้า</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📊 วิเคราะห์ทางเทคนิค</h4>
+          <p>Pullback ระยะสั้น แนวโน้มระยะกลางยังอยู่ในกรอบ</p>
+        </div>
+      </div>
+
+      <div class="zones-container">
+        <div class="zone-card support">
+          <div class="zone-title">🟢 แนวรับ 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$80.00 – $80.50</div>
+            <div class="zone-description">แนวรับที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$78.50 – $79.50</div>
+            <div class="zone-description">แนวรับที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$76.50 – $77.50</div>
+            <div class="zone-description">แนวรับที่ 3</div>
+          </div>
+        </div>
+        <div class="zone-card resistance">
+          <div class="zone-title">🔴 แนวต้าน 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$82.50 – $83.00</div>
+            <div class="zone-description">แนวต้านที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$84.00 – $84.50</div>
+            <div class="zone-description">แนวต้านที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$86.00 – $87.00</div>
+            <div class="zone-description">แนวต้านที่ 3</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-outlook-grid">
+        <div class="callout">
+          <strong>🎯 มุมมองและทิศทางตลาด:</strong> Sideways ถึง mildly bearish ระยะสั้น (หลัง pullback)
+        </div>
+        <div class="callout">
+          <strong>🧭 กลยุทธ์การลงทุนระยะสั้น:</strong> Sell on strength หรือ Buy on dip ใกล้ support ระวังข่าวสต็อก
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== WEEKLY: US STOCKS ===================== -->
+    <div class="overview-section page-view is-hidden" id="us-stocks-section">
+      <h2 class="section-title">🇺🇸 ภาพรวมตลาดหุ้นสหรัฐฯ <span class="section-sub">อัปเดต 24 ธันวาคม 2569 (Christmas Eve)</span></h2>
+      <div class="highlight-box">
+        <p>วันนี้ <strong>24 ธันวาคม 2569 (Christmas Eve)</strong> ตลาดสหรัฐฯ เปิดปกติแต่ <strong>ปิดเร็วเวลา 13:00 ET</strong> (ประมาณ 01:00 น. ของวันศุกร์ตามเวลาไทย) · วันศุกร์ 25 ธ.ค. ปิดเต็มวัน · คาดว่าปริมาณการซื้อขายจะเบาบางมาก (thin liquidity) อาจทำให้ราคาเคลื่อนไหวผันผวนได้ง่ายขึ้น</p>
+      </div>
+
+      <h3 class="sub-title">📊 ผลการซื้อขายวันพุธ 23 ธ.ค. 2569 (วันสุดท้ายที่เปิดเต็มวัน)</h3>
+      <div class="day-grid">
+        <div class="day-card">
+          <div class="day-name">S&amp;P 500 <span class="tag tag-bull">+0.82%</span></div>
+          <ul>
+            <li>ปิดที่ <strong>7,378.44</strong></li>
+            <li>ดีดตัวขึ้นแรงหลังร่วงเมื่อวันอังคาร</li>
+          </ul>
+        </div>
+        <div class="day-card">
+          <div class="day-name">Dow Jones <span class="tag tag-bull">+0.65%</span></div>
+          <ul>
+            <li>ปิดที่ <strong>50,106.46</strong></li>
+          </ul>
+        </div>
+        <div class="day-card">
+          <div class="day-name">Nasdaq <span class="tag tag-bull">+1.14%</span></div>
+          <ul>
+            <li>ปิดที่ <strong>25,028.96</strong></li>
+          </ul>
+        </div>
+        <div class="day-card">
+          <div class="day-name">Russell 2000 <span class="tag tag-bull">+0.4~0.5%</span></div>
+          <ul>
+            <li>ปิดที่ <strong>≈ 2,688.78</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">🚀 ปัจจัยหลักที่ผลักดันตลาด</h3>
+      <ul class="bullet-list">
+        <li><strong>กลุ่มชิปและ AI rebound ชัดเจน:</strong> Nvidia ขึ้นประมาณ +4% หลังร่วงหนักเมื่อวันก่อน</li>
+        <li><strong>ข่าวขยายเวลา trade truce สหรัฐฯ–จีน:</strong> ออกไปอีก 6 เดือน ถึงกรกฎาคม 2027</li>
+        <li><strong>ราคาน้ำมันปรับตัวลง:</strong> ช่วยหนุนหุ้นสายการบิน</li>
+        <li><strong>เงินเฟ้อออกมาสูงกว่าคาด:</strong> แต่ตลาดยังสามารถยืนขึ้นได้</li>
+      </ul>
+
+      <h3 class="sub-title">💵 ข้อมูล PCE (เงินเฟ้อที่ Fed ใช้) เดือนพฤศจิกายน 2026</h3>
+      <div class="macro-grid">
+        <div class="macro-card">
+          <div class="macro-label">Headline PCE (YoY)</div>
+          <div class="macro-value">+3.8%</div>
+          <div class="macro-note">คาดการณ์ 3.7% · รายเดือน +0.1%</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">Core PCE (YoY)</div>
+          <div class="macro-value">+3.4%</div>
+          <div class="macro-note">ไม่รวมอาหารและพลังงาน · สูงสุดในรอบ 3 ปี (คาด 3.3%) · รายเดือน +0.2% (ชะลอตัวจากเดือนก่อน)</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">มุมมองตลาด</div>
+          <div class="macro-value">ไม่แย่เกินคาด</div>
+          <div class="macro-note">แม้ Core PCE จะสูงขึ้น แต่ตลาดมองว่า “ไม่แย่เกินคาด” จึงยังสามารถดีดตัวได้</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">Fed ขึ้นดอกเบี้ย ม.ค. 2027</div>
+          <div class="macro-value">80–85%</div>
+          <div class="macro-note">ความน่าจะเป็นที่ Fed จะขึ้นดอกเบี้ยต่อในเดือนมกราคม 2027 ยังอยู่ในระดับสูง</div>
+        </div>
+      </div>
+
+      <h3 class="sub-title">🎄 วันนี้ 24 ธันวาคม 2569 (Christmas Eve)</h3>
+      <ul class="bullet-list">
+        <li>ตลาด<strong>เปิดปกติ</strong>แต่<strong>ปิดเร็ว</strong>เวลา 13:00 ET (ประมาณ 01:00 น. ของวันศุกร์ตามเวลาไทย)</li>
+        <li>วันศุกร์ 25 ธ.ค. ปิดเต็มวัน</li>
+        <li>คาดว่าปริมาณการซื้อขายจะเบาบางมาก (thin liquidity) อาจทำให้ราคาเคลื่อนไหวผันผวนได้ง่ายขึ้น</li>
+      </ul>
+
+      <div class="callout">
+        <strong>📈 สรุปภาพรวมสัปดาห์นี้ (จนถึง 23 ธ.ค.):</strong> S&amp;P 500 ยังบวกประมาณ +1.1% · Dow +1.1% · Nasdaq +0.6% แม้จะมีแรงขายจากกฎหมายควบคุมชิปและข้อมูลเงินเฟ้อ แต่แรงซื้อกลับเข้ามาในกลุ่ม tech/AI ได้ดี
+      </div>
+    </div>
+
+    <!-- ===================== WEEKLY: THAI STOCKS ===================== -->
+    <div class="overview-section page-view is-hidden" id="thai-stocks-section">
+      <h2 class="section-title">🇹🇭 อัปเดตตลาดหุ้นไทย <span class="section-sub">24 ธันวาคม 2569</span></h2>
+      <div class="highlight-box">
+        <p>วันนี้เป็นวันก่อนวันคริสต์มาส ตลาดโลกส่วนใหญ่หยุดทำการ (สหรัฐฯ ยุโรป และเอเชียหลายแห่งปิด) ทำให้วอลุ่มหุ้นไทยคาดว่าจะเบาบางต่อเนื่อง — โบรกเกอร์ส่วนใหญ่มอง SET แกว่งตัวในกรอบแคบ <strong>Sideways ถึง Sideways-Up</strong></p>
+      </div>
+
+      <h3 class="sub-title">📊 สภาพตลาดล่าสุด (ข้อมูลถึง 23 ธ.ค.)</h3>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">📉</div>
+          <div class="stat-label">SET ปิด (23 ธ.ค.)</div>
+          <div class="stat-value">1,453.43 จุด</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📊</div>
+          <div class="stat-label">เปลี่ยนแปลง</div>
+          <div class="stat-value">-1.23 จุด (-0.08%)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">💵</div>
+          <div class="stat-label">มูลค่าซื้อขาย</div>
+          <div class="stat-value">~36,437 ล้านบาท</div>
+        </div>
+      </div>
+      <ul class="bullet-list">
+        <li>มูลค่าซื้อขายเบาบางลง · ต่างชาติ<strong>ซื้อสุทธิต่อเนื่อง</strong></li>
+        <li>กลุ่มธนาคารยังเป็นแรงหนุนหลัก (KTB, BBL มูลค่าซื้อขายสูง)</li>
+      </ul>
+
+      <h3 class="sub-title">🏦 มุมมองโบรกวันนี้ (24 ธ.ค. 69)</h3>
+      <div class="day-grid">
+        <div class="day-card">
+          <div class="day-name">กรุงศรี <span>Sideways/Up</span></div>
+          <ul>
+            <li>กรอบ <strong>1,440–1,467 จุด</strong></li>
+            <li>รับแรงหนุนจากความตึงเครียดการค้าสหรัฐฯ–จีนผ่อนคลาย</li>
+            <li>กนง. คงดอกเบี้ย 1% และปรับเพิ่มประมาณการ GDP</li>
+          </ul>
+        </div>
+        <div class="day-card">
+          <div class="day-name">เอเซีย พลัส <span>วอลุ่มเบาบาง</span></div>
+          <ul>
+            <li>วอลุ่มเบาบางจากวันหยุดคริสต์มาส</li>
+            <li>แนวรับ <strong>1,445–1,448 จุด</strong></li>
+          </ul>
+        </div>
+        <div class="day-card">
+          <div class="day-name">พาย <span>เน้นกลุ่มในประเทศ</span></div>
+          <ul>
+            <li>กรอบ <strong>1,440–1,460 จุด</strong></li>
+            <li>เน้นกลุ่มในประเทศ</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">🏆 หุ้นเด่นที่โบรกชูวันนี้</h3>
+      <div class="table-wrap">
+        <table class="stock-table">
+          <thead>
+            <tr>
+              <th>โบรก</th>
+              <th>หุ้นเด่น</th>
+              <th>เหตุผลหลัก</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>กรุงศรี</td>
+              <td class="ticker">DELTA, KCE, THAI</td>
+              <td>รับอานิสงส์ความกังวล AI CAPEX คลาย + ชิ้นส่วนอิเล็กฯ + การบิน</td>
+            </tr>
+            <tr>
+              <td>เอเซีย พลัส</td>
+              <td class="ticker">BBL, CPF, AOT</td>
+              <td>Bond Yield ขาขึ้นหนุนแบงก์ + บาทอ่อนหนุนส่งออก + ท่องเที่ยว High Season</td>
+            </tr>
+            <tr>
+              <td>พาย</td>
+              <td class="ticker">BBL, SCB</td>
+              <td>กลุ่มธนาคาร NIM มีเสถียรภาพ + รายได้ค่าธรรมเนียม</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">🧩 ธีมที่ยังน่าสนใจต่อเนื่อง</h3>
+      <div class="pill-row">
+        <span class="pill">🏦 กลุ่มธนาคาร (BBL, KTB, KBANK, SCB) — ปันผล + สินเชื่อ</span>
+        <span class="pill">📦 กลุ่มส่งออก/อาหาร (CPF, ITC, IVL, SAPPE) — รับบาทอ่อน</span>
+        <span class="pill">✈️ กลุ่มท่องเที่ยว (AOT, THAI, CENTEL)</span>
+        <span class="pill">🔌 ชิ้นส่วนอิเล็กทรอนิกส์ (DELTA, KCE) — รับธีม AI</span>
+      </div>
+
+      <div class="callout">
+        <strong>หมายเหตุ:</strong> วอลุ่มเบาบางช่วงคริสต์มาส อาจทำให้ราคาแกว่งได้ง่าย ควรระวังความผันผวนและดูปัจจัยเฉพาะตัวเป็นหลัก
+      </div>
+    </div>
+
+    <!-- ===================== DISCLAIMER ===================== -->
+    <div class="disclaimer">
+      <p><strong>รายงานวิเคราะห์ตลาดการเงินประจำวัน วันที่ 24 ธันวาคม 2569 (24 ธันวาคม 2026)</strong></p>
+      <p>ข้อมูลราคาและข่าวสารอ้างอิงจากตลาดล่าสุดราววันที่ 24 ธันวาคม 2026 (วันคริสต์มาสอีฟ สภาพคล่องบาง ตลาดปิดเร็วในบางเซสชัน) รายงานนี้เป็นการวิเคราะห์เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุนหรือการรับประกันผลตอบแทน</p>
+    </div>
+
+  </div>
+  <!-- ===== Weekly snapshots per date (used by date navigation) ===== -->
+  <template id="tpl-world-section-2569-12-24">
+      <h2 class="section-title">🌍 วิเคราะห์ข่าวและสถานการณ์โลก <span class="section-sub">24 ธันวาคม 2569</span></h2>
+      <div class="highlight-box">
+        <p>วันคริสต์มาสอีฟปีนี้ ตลาดโลกได้รับข่าวเชิงบวกจากการ<strong>ขยายเวลาสงบศึกการค้าสหรัฐฯ–จีน</strong> ขณะที่ความเสี่ยงทางภูมิรัฐศาสตร์ในตะวันออกกลางและยูเครนยังคงอยู่ แต่สัญญาณจากทรัมป์ช่วยลดแรงกดดันระยะสั้นต่อราคาน้ำมัน — บรรยากาศโดยรวมค่อนข้างสงบลงเล็กน้อยก่อนเทศกาล แต่ยังต้องจับตาการพัฒนาในช่องแคบฮอร์มุซและความเคลื่อนไหวของเฟดต่อไป</p>
+      </div>
+
+      <h3 class="sub-title">🔥 ประเด็นการเมืองและภูมิรัฐศาสตร์</h3>
+      <div class="news-grid">
+        <div class="news-card">
+          <h3>🤝 สหรัฐฯ–จีน ขยายเวลาสงบศึกการค้า</h3>
+          <p>สหรัฐฯ และจีนตกลงขยายเวลาหยุดยิงทางการค้าออกไปอีก 6 เดือน ถึงวันที่ 10 กรกฎาคม 2570</p>
+          <div class="news-impact"><strong>😮 ความรู้สึก:</strong> เป็นข่าวดีต่อตลาดโลกในช่วงสิ้นปี ช่วยลดความกังวลเรื่องสงครามการค้าในระยะสั้น</div>
+        </div>
+        <div class="news-card">
+          <h3>🕊️ ทรัมป์พบนายกฯ อิสราเอลคนใหม่</h3>
+          <p>ประธานาธิบดีทรัมป์พบกับนายกรัฐมนตรีอิสราเอล Gadi Eisenkot ที่ Mar-a-Lago</p>
+          <p>ทรัมป์ระบุว่า <strong>ไม่มีแผนโจมตีอิหร่านในทันที</strong> แต่ยังเตือนว่าอิหร่าน “อยู่ท้ายเส้นทางแล้ว” และต้องประพฤติตัวดี</p>
+          <p>สถานการณ์ช่องแคบฮอร์มุซยังไม่สงบ มีรายงานเรือบรรทุกน้ำมันถูกโจมตีและเกิดเพลิงไหม้ต่อเนื่อง</p>
+          <div class="news-impact"><strong>ผลต่อตลาด:</strong> น้ำมันปรับฐานลงหลังทรัมป์ส่งสัญญาณไม่มีแผนโจมตีอิหร่านในทันที แต่ความเสี่ยงในฮอร์มุซยังหนุน premium อยู่</div>
+        </div>
+        <div class="news-card">
+          <h3>⚔️ สงครามยูเครน</h3>
+          <p>รัสเซียโจมตีเคียฟและพื้นที่อื่น ๆ ก่อนเริ่มหยุดยิงช่วงคริสต์มาส มีผู้เสียชีวิตและบาดเจ็บหลายราย รวมถึงเหตุการณ์ที่กระทบที่พักของคณะทูตแคนาดา</p>
+          <p>ยูเครนแสดงความพร้อมขยายเวลาหยุดยิงต่อไปได้</p>
+        </div>
+      </div>
+
+      <h3 class="sub-title">💰 สถานการณ์เศรษฐกิจและตลาด</h3>
+      <div class="macro-grid">
+        <div class="macro-card">
+          <div class="macro-label">Fed และทิศทางดอกเบี้ย</div>
+          <div class="macro-value">85%+</div>
+          <div class="macro-note">โอกาสขึ้นดอกเบี้ย 25 bps ในเดือน ม.ค. 2027 หลังข้อมูล PCE ยังแสดงเงินเฟ้อเหนียวแน่น · Core PCE ยังสูงกว่าเป้า หนุนมุมมอง hawkish ของ Fed</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">Dollar Index (DXY)</div>
+          <div class="macro-value">106.20</div>
+          <div class="macro-note">แข็งค่าใกล้ 106.20 ยังเป็นปัจจัยกดดันหลักต่อทองคำและเงิน</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">US Treasury Yield 10 ปี</div>
+          <div class="macro-value">~5.02%</div>
+          <div class="macro-note">ทรงตัวในระดับสูง หนุน real yield และต้นทุนการถือครองทองคำ</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">ภูมิรัฐศาสตร์และความเสี่ยง</div>
+          <div class="macro-value">คริสต์มาสอีฟ</div>
+          <div class="macro-note">ความเสี่ยงยังมีอยู่ แต่ช่วงวันหยุดสภาพคล่องบาง อาจเกิดการเคลื่อนไหวฉับพลันได้ง่าย</div>
+        </div>
+      </div>
+
+      <ul class="bullet-list">
+        <li><strong>ทองคำ:</strong> เคลื่อนไหวในกรอบประมาณ $3,600–$3,640 หลังจากถูกกดดันหนักในช่วงก่อนหน้า — ปัจจัยหลักยังคงเป็นความคาดหวังดอกเบี้ยเฟด ราคาน้ำมัน และค่าเงินดอลลาร์</li>
+        <li><strong>น้ำมัน:</strong> ราคาน้ำมันปรับตัวลงหลังทรัมป์ส่งสัญญาณว่าไม่มีแผนโจมตีอิหร่านในทันที — Brent และ WTI ปรับฐานลงจากระดับสูงก่อนหน้า</li>
+        <li><strong>ประเทศไทย:</strong> คณะกรรมการนโยบายการเงิน (กนง.) มีมติเป็นเอกฉันท์คงอัตราดอกเบี้ยนโยบายที่ 1% และปรับคาดการณ์ GDP ปี 2569 ขึ้นเล็กน้อยเป็น 2.5%</li>
+        <li><strong>สำหรับนักลงทุน:</strong> บรรยากาศโดยรวมค่อนข้างสงบลงเล็กน้อยก่อนเทศกาล แต่ยังต้องจับตาการพัฒนาในช่องแคบฮอร์มุซและความเคลื่อนไหวของเฟดต่อไป</li>
+      </ul>
+
+      <div class="callout" id="weekly-summary">
+        <strong>📌 สรุปภาพรวมวันที่ 24 ธันวาคม 2569:</strong> ทองและเงินฟื้นตัวเล็กน้อยในช่วงวันหยุด · Bitcoin ทรงตัวหลัง rebound · น้ำมันปรับฐาน · สภาพคล่องบางจากคริสต์มาสอีฟอาจทำให้ราคาผันผวนได้ง่าย · จับตา DXY และ yield เป็นหลัก · ใช้การจัดการความเสี่ยงอย่างเคร่งครัดเสมอ
+      </div>
+    </template>
+  <template id="tpl-world-section-2569-12-23">
       <h2 class="section-title">🌍 วิเคราะห์ข่าวและสถานการณ์โลก <span class="section-sub">21–25 ธันวาคม 2569</span></h2>
       <div class="highlight-box">
         <p>ช่วงนี้โลกยังถูกครอบงำด้วย <strong>ความเสี่ยงทางภูมิรัฐศาสตร์ในตะวันออกกลาง</strong> และ <strong>ความคาดหวังนโยบายดอกเบี้ยที่เข้มงวดของเฟด</strong> — การเมือง: ความตึงเครียดอิหร่าน–สหรัฐฯ และสงครามยูเครนยังเป็นตัวขับเคลื่อนหลัก · เศรษฐกิจ: ทองคำถูกกดดันจาก Yield สูงและน้ำมันแพง · ตลาดโดยรวมค่อนข้างระมัดระวังก่อนเทศกาลคริสต์มาสและสิ้นปี</p>
@@ -1646,10 +2190,82 @@
       <div class="callout" id="weekly-summary">
         <strong>📌 สรุปภาพรวมช่วง 21–25 ธันวาคม 2569:</strong> ทองและเงินยังถูกกดดันจากดอลลาร์แข็งและ yield สูง · Bitcoin มีการฟื้นตัวบางส่วนหลังปรับฐาน · น้ำมันแข็งแกร่งขึ้นชัดเจน · ช่วงวันหยุดคริสต์มาส (24–25 ธ.ค.) สภาพคล่องบาง อาจเกิดการเคลื่อนไหวฉับพลันได้ง่าย · จับตา DXY, Treasury yields และข้อมูลเงินเฟ้อที่เหลืออยู่ · ใช้การจัดการความเสี่ยงอย่างเคร่งครัดเสมอ
       </div>
-    </div>
+    </template>
+  <template id="tpl-asset-silver-2569-12-24">
+      <div class="asset-banner">
+        <div class="asset-banner-main">
+          <div class="asset-id">สินทรัพย์ที่ 2 · โลหะมีค่า</div>
+          <h2>⚪ โลหะเงิน (XAGUSD) <span class="tag tag-neutral">Sideways–Mildly Bullish</span></h2>
+          <p class="asset-desc">ราว $42.00–42.40 ฟื้นตัวจากระดับใกล้ $41 โดยมีแรงซื้อกลับเล็กน้อยในช่วงวันหยุด แต่ยังถูกกดดันจากดอลลาร์แข็ง</p>
+        </div>
+        <div class="asset-price-box">
+          <div class="asset-price-label">ราคาปัจจุบัน</div>
+          <div class="asset-price-value">$42.00 – $42.40</div>
+        </div>
+      </div>
 
-<!-- ===================== ASSET 2: SILVER ===================== -->
-    <div class="overview-section asset-section page-view is-hidden" id="asset-silver">
+      <div class="asset-body-grid">
+        <div class="asset-info-card">
+          <h4>💹 ภาพรวมตลาดและราคาปัจจุบัน</h4>
+          <p>ราว $42.00–42.40 ฟื้นตัวจากระดับใกล้ $41</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>🌍 ปัจจัยพื้นฐานที่มีผลต่อราคา</h4>
+          <p>ตามทองและถูกกดดันจากดอลลาร์แข็ง</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📌 ข่าวเศรษฐกิจและเหตุการณ์สำคัญ</h4>
+          <p>ตาม macro เป็นหลัก</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📊 วิเคราะห์ทางเทคนิค</h4>
+          <p>Rebound ระยะสั้น แต่โครงสร้างระยะกลางยังอ่อน</p>
+        </div>
+      </div>
+
+      <div class="zones-container">
+        <div class="zone-card support">
+          <div class="zone-title">🟢 แนวรับ 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$41.50 – $41.80</div>
+            <div class="zone-description">แนวรับที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$40.80 – $41.20</div>
+            <div class="zone-description">แนวรับที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$40.00 – $40.50</div>
+            <div class="zone-description">แนวรับที่ 3</div>
+          </div>
+        </div>
+        <div class="zone-card resistance">
+          <div class="zone-title">🔴 แนวต้าน 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$42.80 – $43.20</div>
+            <div class="zone-description">แนวต้านที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$43.80 – $44.20</div>
+            <div class="zone-description">แนวต้านที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$45.00 – $45.50</div>
+            <div class="zone-description">แนวต้านที่ 3</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-outlook-grid">
+        <div class="callout">
+          <strong>🎯 มุมมองและทิศทางตลาด:</strong> Sideways ถึง mildly bullish ระยะสั้น
+        </div>
+        <div class="callout">
+          <strong>🧭 กลยุทธ์การลงทุนระยะสั้น:</strong> Buy on dip หรือ Range trade ระวัง volatility จากสภาพคล่องบาง
+        </div>
+      </div>
+    </template>
+  <template id="tpl-asset-silver-2569-12-23">
       <div class="asset-banner">
         <div class="asset-banner-main">
           <div class="asset-id">สินทรัพย์ที่ 2 · โลหะมีค่า</div>
@@ -1722,10 +2338,82 @@
           <strong>🧭 กลยุทธ์การลงทุนระยะสั้น:</strong> Sell on strength ใกล้ต้าน หรือ Buy on dip ใกล้ support ที่แข็งแรง ระวัง volatility
         </div>
       </div>
-    </div>
+    </template>
+  <template id="tpl-asset-bitcoin-2569-12-24">
+      <div class="asset-banner">
+        <div class="asset-banner-main">
+          <div class="asset-id">สินทรัพย์ที่ 3 · คริปโทเคอร์เรนซี</div>
+          <h2>🟠 Bitcoin (BTCUSD) <span class="tag tag-neutral">Neutral–Mildly Bullish</span></h2>
+          <p class="asset-desc">ราว $47,000–47,150 ทรงตัวหลัง rebound จากโซนต่ำกว่า $45,000 โดยมีแรงซื้อกลับบางส่วนในช่วงวันหยุด</p>
+        </div>
+        <div class="asset-price-box">
+          <div class="asset-price-label">ราคาปัจจุบัน</div>
+          <div class="asset-price-value">$47,000 – $47,150</div>
+        </div>
+      </div>
 
-    <!-- ===================== ASSET 3: BITCOIN ===================== -->
-    <div class="overview-section asset-section page-view is-hidden" id="asset-bitcoin">
+      <div class="asset-body-grid">
+        <div class="asset-info-card">
+          <h4>💹 ภาพรวมตลาดและราคาปัจจุบัน</h4>
+          <p>ราว $47,000–47,150 ทรงตัวหลัง rebound จากโซนต่ำกว่า $45,000</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>🌍 ปัจจัยพื้นฐานที่มีผลต่อราคา</h4>
+          <p>Risk sentiment และสภาพคล่องยังมีบทบาท · Macro hawkish ยังเป็นแรงกดดันระยะกลาง</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📌 ข่าวเศรษฐกิจและเหตุการณ์สำคัญ</h4>
+          <p>การซื้อขายช่วงวันหยุดบาง</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📊 วิเคราะห์ทางเทคนิค</h4>
+          <p>Consolidate ในกรอบหลัง rebound</p>
+        </div>
+      </div>
+
+      <div class="zones-container">
+        <div class="zone-card support">
+          <div class="zone-title">🟢 แนวรับ 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$46,000 – $46,500</div>
+            <div class="zone-description">แนวรับที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$44,500 – $45,500</div>
+            <div class="zone-description">แนวรับที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$43,000 – $44,000</div>
+            <div class="zone-description">แนวรับที่ 3</div>
+          </div>
+        </div>
+        <div class="zone-card resistance">
+          <div class="zone-title">🔴 แนวต้าน 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$48,000 – $48,500</div>
+            <div class="zone-description">แนวต้านที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$49,500 – $50,500</div>
+            <div class="zone-description">แนวต้านที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$52,000 – $53,000</div>
+            <div class="zone-description">แนวต้านที่ 3</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-outlook-grid">
+        <div class="callout">
+          <strong>🎯 มุมมองและทิศทางตลาด:</strong> Neutral ถึง mildly bullish ระยะสั้น
+        </div>
+        <div class="callout">
+          <strong>🧭 กลยุทธ์การลงทุนระยะสั้น:</strong> Range trade หรือรอ breakout ยืนยัน ใช้ risk ต่ำ
+        </div>
+      </div>
+    </template>
+  <template id="tpl-asset-bitcoin-2569-12-23">
       <div class="asset-banner">
         <div class="asset-banner-main">
           <div class="asset-id">สินทรัพย์ที่ 3 · คริปโทเคอร์เรนซี</div>
@@ -1798,10 +2486,82 @@
           <strong>🧭 กลยุทธ์การลงทุนระยะสั้น:</strong> Range trade หรือรอ breakout ยืนยัน ใช้ risk ต่ำ
         </div>
       </div>
-    </div>
+    </template>
+  <template id="tpl-asset-oil-2569-12-24">
+      <div class="asset-banner">
+        <div class="asset-banner-main">
+          <div class="asset-id">สินทรัพย์ที่ 4 · สินค้าโภคภัณฑ์ (พลังงาน)</div>
+          <h2>🛢️ น้ำมันดิบ WTI (USOIL) <span class="tag tag-bear">Sideways–Mildly Bearish</span></h2>
+          <p class="asset-desc">ราว $81.10–81.20 ปรับฐานจากระดับใกล้ $84 ก่อนหน้า หลังทรัมป์ส่งสัญญาณไม่มีแผนโจมตีอิหร่านในทันที</p>
+        </div>
+        <div class="asset-price-box">
+          <div class="asset-price-label">ราคาปัจจุบัน</div>
+          <div class="asset-price-value">$81.10 – $81.20</div>
+        </div>
+      </div>
 
-    <!-- ===================== ASSET 4: WTI OIL ===================== -->
-    <div class="overview-section asset-section page-view is-hidden" id="asset-oil">
+      <div class="asset-body-grid">
+        <div class="asset-info-card">
+          <h4>💹 ภาพรวมตลาดและราคาปัจจุบัน</h4>
+          <p>ราว $81.10–81.20 ปรับฐานจากระดับใกล้ $84 ก่อนหน้า</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>🌍 ปัจจัยพื้นฐานที่มีผลต่อราคา</h4>
+          <p>อุปทานและข้อมูลสต็อกยังมีบทบาท</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📌 ข่าวเศรษฐกิจและเหตุการณ์สำคัญ</h4>
+          <p>การปรับฐานหลัง rebound ก่อนหน้า</p>
+        </div>
+        <div class="asset-info-card">
+          <h4>📊 วิเคราะห์ทางเทคนิค</h4>
+          <p>Pullback ระยะสั้น แนวโน้มระยะกลางยังอยู่ในกรอบ</p>
+        </div>
+      </div>
+
+      <div class="zones-container">
+        <div class="zone-card support">
+          <div class="zone-title">🟢 แนวรับ 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$80.00 – $80.50</div>
+            <div class="zone-description">แนวรับที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$78.50 – $79.50</div>
+            <div class="zone-description">แนวรับที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$76.50 – $77.50</div>
+            <div class="zone-description">แนวรับที่ 3</div>
+          </div>
+        </div>
+        <div class="zone-card resistance">
+          <div class="zone-title">🔴 แนวต้าน 3 ระดับ</div>
+          <div class="zone-level">
+            <div class="zone-price">$82.50 – $83.00</div>
+            <div class="zone-description">แนวต้านที่ 1</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$84.00 – $84.50</div>
+            <div class="zone-description">แนวต้านที่ 2</div>
+          </div>
+          <div class="zone-level">
+            <div class="zone-price">$86.00 – $87.00</div>
+            <div class="zone-description">แนวต้านที่ 3</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-outlook-grid">
+        <div class="callout">
+          <strong>🎯 มุมมองและทิศทางตลาด:</strong> Sideways ถึง mildly bearish ระยะสั้น (หลัง pullback)
+        </div>
+        <div class="callout">
+          <strong>🧭 กลยุทธ์การลงทุนระยะสั้น:</strong> Sell on strength หรือ Buy on dip ใกล้ support ระวังข่าวสต็อก
+        </div>
+      </div>
+    </template>
+  <template id="tpl-asset-oil-2569-12-23">
       <div class="asset-banner">
         <div class="asset-banner-main">
           <div class="asset-id">สินทรัพย์ที่ 4 · สินค้าโภคภัณฑ์ (พลังงาน)</div>
@@ -1874,10 +2634,86 @@
           <strong>🧭 กลยุทธ์การลงทุนระยะสั้น:</strong> Buy on dip ใกล้ support หรือ hold ระวังข่าวสต็อกและ geopolitics
         </div>
       </div>
-    </div>
+    </template>
+  <template id="tpl-us-stocks-section-2569-12-24">
+      <h2 class="section-title">🇺🇸 ภาพรวมตลาดหุ้นสหรัฐฯ <span class="section-sub">อัปเดต 24 ธันวาคม 2569 (Christmas Eve)</span></h2>
+      <div class="highlight-box">
+        <p>วันนี้ <strong>24 ธันวาคม 2569 (Christmas Eve)</strong> ตลาดสหรัฐฯ เปิดปกติแต่ <strong>ปิดเร็วเวลา 13:00 ET</strong> (ประมาณ 01:00 น. ของวันศุกร์ตามเวลาไทย) · วันศุกร์ 25 ธ.ค. ปิดเต็มวัน · คาดว่าปริมาณการซื้อขายจะเบาบางมาก (thin liquidity) อาจทำให้ราคาเคลื่อนไหวผันผวนได้ง่ายขึ้น</p>
+      </div>
 
-    <!-- ===================== WEEKLY: US STOCKS ===================== -->
-    <div class="overview-section page-view is-hidden" id="us-stocks-section">
+      <h3 class="sub-title">📊 ผลการซื้อขายวันพุธ 23 ธ.ค. 2569 (วันสุดท้ายที่เปิดเต็มวัน)</h3>
+      <div class="day-grid">
+        <div class="day-card">
+          <div class="day-name">S&amp;P 500 <span class="tag tag-bull">+0.82%</span></div>
+          <ul>
+            <li>ปิดที่ <strong>7,378.44</strong></li>
+            <li>ดีดตัวขึ้นแรงหลังร่วงเมื่อวันอังคาร</li>
+          </ul>
+        </div>
+        <div class="day-card">
+          <div class="day-name">Dow Jones <span class="tag tag-bull">+0.65%</span></div>
+          <ul>
+            <li>ปิดที่ <strong>50,106.46</strong></li>
+          </ul>
+        </div>
+        <div class="day-card">
+          <div class="day-name">Nasdaq <span class="tag tag-bull">+1.14%</span></div>
+          <ul>
+            <li>ปิดที่ <strong>25,028.96</strong></li>
+          </ul>
+        </div>
+        <div class="day-card">
+          <div class="day-name">Russell 2000 <span class="tag tag-bull">+0.4~0.5%</span></div>
+          <ul>
+            <li>ปิดที่ <strong>≈ 2,688.78</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">🚀 ปัจจัยหลักที่ผลักดันตลาด</h3>
+      <ul class="bullet-list">
+        <li><strong>กลุ่มชิปและ AI rebound ชัดเจน:</strong> Nvidia ขึ้นประมาณ +4% หลังร่วงหนักเมื่อวันก่อน</li>
+        <li><strong>ข่าวขยายเวลา trade truce สหรัฐฯ–จีน:</strong> ออกไปอีก 6 เดือน ถึงกรกฎาคม 2027</li>
+        <li><strong>ราคาน้ำมันปรับตัวลง:</strong> ช่วยหนุนหุ้นสายการบิน</li>
+        <li><strong>เงินเฟ้อออกมาสูงกว่าคาด:</strong> แต่ตลาดยังสามารถยืนขึ้นได้</li>
+      </ul>
+
+      <h3 class="sub-title">💵 ข้อมูล PCE (เงินเฟ้อที่ Fed ใช้) เดือนพฤศจิกายน 2026</h3>
+      <div class="macro-grid">
+        <div class="macro-card">
+          <div class="macro-label">Headline PCE (YoY)</div>
+          <div class="macro-value">+3.8%</div>
+          <div class="macro-note">คาดการณ์ 3.7% · รายเดือน +0.1%</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">Core PCE (YoY)</div>
+          <div class="macro-value">+3.4%</div>
+          <div class="macro-note">ไม่รวมอาหารและพลังงาน · สูงสุดในรอบ 3 ปี (คาด 3.3%) · รายเดือน +0.2% (ชะลอตัวจากเดือนก่อน)</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">มุมมองตลาด</div>
+          <div class="macro-value">ไม่แย่เกินคาด</div>
+          <div class="macro-note">แม้ Core PCE จะสูงขึ้น แต่ตลาดมองว่า “ไม่แย่เกินคาด” จึงยังสามารถดีดตัวได้</div>
+        </div>
+        <div class="macro-card">
+          <div class="macro-label">Fed ขึ้นดอกเบี้ย ม.ค. 2027</div>
+          <div class="macro-value">80–85%</div>
+          <div class="macro-note">ความน่าจะเป็นที่ Fed จะขึ้นดอกเบี้ยต่อในเดือนมกราคม 2027 ยังอยู่ในระดับสูง</div>
+        </div>
+      </div>
+
+      <h3 class="sub-title">🎄 วันนี้ 24 ธันวาคม 2569 (Christmas Eve)</h3>
+      <ul class="bullet-list">
+        <li>ตลาด<strong>เปิดปกติ</strong>แต่<strong>ปิดเร็ว</strong>เวลา 13:00 ET (ประมาณ 01:00 น. ของวันศุกร์ตามเวลาไทย)</li>
+        <li>วันศุกร์ 25 ธ.ค. ปิดเต็มวัน</li>
+        <li>คาดว่าปริมาณการซื้อขายจะเบาบางมาก (thin liquidity) อาจทำให้ราคาเคลื่อนไหวผันผวนได้ง่ายขึ้น</li>
+      </ul>
+
+      <div class="callout">
+        <strong>📈 สรุปภาพรวมสัปดาห์นี้ (จนถึง 23 ธ.ค.):</strong> S&amp;P 500 ยังบวกประมาณ +1.1% · Dow +1.1% · Nasdaq +0.6% แม้จะมีแรงขายจากกฎหมายควบคุมชิปและข้อมูลเงินเฟ้อ แต่แรงซื้อกลับเข้ามาในกลุ่ม tech/AI ได้ดี
+      </div>
+    </template>
+  <template id="tpl-us-stocks-section-2569-12-23">
       <h2 class="section-title">🇺🇸 ภาพรวมตลาดหุ้นสหรัฐฯ <span class="section-sub">สัปดาห์ 21–25 ธันวาคม 2569 (อัปเดตถึงเช้าวันที่ 23 ธ.ค.)</span></h2>
       <div class="highlight-box">
         <p>สัปดาห์นี้เป็นช่วง <strong>holiday-shortened</strong> — ปิดเร็ววันพฤหัสบดี 24 ธ.ค. เวลา 13:00 ET และปิดเต็มวันศุกร์ 25 ธ.ค. (คริสต์มาส) สภาพคล่องต่ำกว่าปกติ และมีจุดสำคัญคือข้อมูล <strong>PCE</strong> (ตัวชี้วัดเงินเฟ้อที่ Fed ใช้) ในวันพุธ 23 ธ.ค.</p>
@@ -2005,10 +2841,105 @@
       <div class="callout">
         <strong>สรุปสั้น ๆ:</strong> สัปดาห์นี้สั้นและผันผวนสูง โดยเฉพาะหลัง PCE วันพุธ หากข้อมูลเงินเฟ้อผ่อนคลาย อาจเห็นแรงซื้อกลับเข้า tech/AI อีกครั้ง แต่ถ้าแรงกดดันดอกเบี้ยยังอยู่ กลุ่ม defensive และ energy อาจทนได้ดีกว่า ควรระวังสภาพคล่องต่ำในช่วงคริสต์มาส
       </div>
-    </div>
+    </template>
+  <template id="tpl-thai-stocks-section-2569-12-24">
+      <h2 class="section-title">🇹🇭 อัปเดตตลาดหุ้นไทย <span class="section-sub">24 ธันวาคม 2569</span></h2>
+      <div class="highlight-box">
+        <p>วันนี้เป็นวันก่อนวันคริสต์มาส ตลาดโลกส่วนใหญ่หยุดทำการ (สหรัฐฯ ยุโรป และเอเชียหลายแห่งปิด) ทำให้วอลุ่มหุ้นไทยคาดว่าจะเบาบางต่อเนื่อง — โบรกเกอร์ส่วนใหญ่มอง SET แกว่งตัวในกรอบแคบ <strong>Sideways ถึง Sideways-Up</strong></p>
+      </div>
 
-    <!-- ===================== WEEKLY: THAI STOCKS ===================== -->
-    <div class="overview-section page-view is-hidden" id="thai-stocks-section">
+      <h3 class="sub-title">📊 สภาพตลาดล่าสุด (ข้อมูลถึง 23 ธ.ค.)</h3>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">📉</div>
+          <div class="stat-label">SET ปิด (23 ธ.ค.)</div>
+          <div class="stat-value">1,453.43 จุด</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📊</div>
+          <div class="stat-label">เปลี่ยนแปลง</div>
+          <div class="stat-value">-1.23 จุด (-0.08%)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">💵</div>
+          <div class="stat-label">มูลค่าซื้อขาย</div>
+          <div class="stat-value">~36,437 ล้านบาท</div>
+        </div>
+      </div>
+      <ul class="bullet-list">
+        <li>มูลค่าซื้อขายเบาบางลง · ต่างชาติ<strong>ซื้อสุทธิต่อเนื่อง</strong></li>
+        <li>กลุ่มธนาคารยังเป็นแรงหนุนหลัก (KTB, BBL มูลค่าซื้อขายสูง)</li>
+      </ul>
+
+      <h3 class="sub-title">🏦 มุมมองโบรกวันนี้ (24 ธ.ค. 69)</h3>
+      <div class="day-grid">
+        <div class="day-card">
+          <div class="day-name">กรุงศรี <span>Sideways/Up</span></div>
+          <ul>
+            <li>กรอบ <strong>1,440–1,467 จุด</strong></li>
+            <li>รับแรงหนุนจากความตึงเครียดการค้าสหรัฐฯ–จีนผ่อนคลาย</li>
+            <li>กนง. คงดอกเบี้ย 1% และปรับเพิ่มประมาณการ GDP</li>
+          </ul>
+        </div>
+        <div class="day-card">
+          <div class="day-name">เอเซีย พลัส <span>วอลุ่มเบาบาง</span></div>
+          <ul>
+            <li>วอลุ่มเบาบางจากวันหยุดคริสต์มาส</li>
+            <li>แนวรับ <strong>1,445–1,448 จุด</strong></li>
+          </ul>
+        </div>
+        <div class="day-card">
+          <div class="day-name">พาย <span>เน้นกลุ่มในประเทศ</span></div>
+          <ul>
+            <li>กรอบ <strong>1,440–1,460 จุด</strong></li>
+            <li>เน้นกลุ่มในประเทศ</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">🏆 หุ้นเด่นที่โบรกชูวันนี้</h3>
+      <div class="table-wrap">
+        <table class="stock-table">
+          <thead>
+            <tr>
+              <th>โบรก</th>
+              <th>หุ้นเด่น</th>
+              <th>เหตุผลหลัก</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>กรุงศรี</td>
+              <td class="ticker">DELTA, KCE, THAI</td>
+              <td>รับอานิสงส์ความกังวล AI CAPEX คลาย + ชิ้นส่วนอิเล็กฯ + การบิน</td>
+            </tr>
+            <tr>
+              <td>เอเซีย พลัส</td>
+              <td class="ticker">BBL, CPF, AOT</td>
+              <td>Bond Yield ขาขึ้นหนุนแบงก์ + บาทอ่อนหนุนส่งออก + ท่องเที่ยว High Season</td>
+            </tr>
+            <tr>
+              <td>พาย</td>
+              <td class="ticker">BBL, SCB</td>
+              <td>กลุ่มธนาคาร NIM มีเสถียรภาพ + รายได้ค่าธรรมเนียม</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">🧩 ธีมที่ยังน่าสนใจต่อเนื่อง</h3>
+      <div class="pill-row">
+        <span class="pill">🏦 กลุ่มธนาคาร (BBL, KTB, KBANK, SCB) — ปันผล + สินเชื่อ</span>
+        <span class="pill">📦 กลุ่มส่งออก/อาหาร (CPF, ITC, IVL, SAPPE) — รับบาทอ่อน</span>
+        <span class="pill">✈️ กลุ่มท่องเที่ยว (AOT, THAI, CENTEL)</span>
+        <span class="pill">🔌 ชิ้นส่วนอิเล็กทรอนิกส์ (DELTA, KCE) — รับธีม AI</span>
+      </div>
+
+      <div class="callout">
+        <strong>หมายเหตุ:</strong> วอลุ่มเบาบางช่วงคริสต์มาส อาจทำให้ราคาแกว่งได้ง่าย ควรระวังความผันผวนและดูปัจจัยเฉพาะตัวเป็นหลัก
+      </div>
+    </template>
+  <template id="tpl-thai-stocks-section-2569-12-23">
       <h2 class="section-title">🇹🇭 10 หุ้นไทยที่น่าสนใจ <span class="section-sub">ปลาย ธ.ค. 2569</span></h2>
       <div class="highlight-box">
         <p>จากบทวิเคราะห์โบรกเกอร์ล่าสุด (กรุงศรี, เอเซีย พลัส, กสิกรไทย, CGSI, ทรีนีตี้, บัวหลวง ฯลฯ) เน้น <strong>Selective Buy</strong> เพราะ SET แกว่ง Sideways/Sideways-Up ราว 1,440–1,470 จุด มีแรงหนุนจาก Window Dressing / Santa Rally ปลายปี + ความหวังมาตรการ TISA แต่ยังมีแรงกดดันจาก Bond Yield สหรัฐฯ สูงและเศรษฐกิจโตต่ำ</p>
@@ -2107,29 +3038,22 @@
       <div class="callout">
         <strong>หมายเหตุสำคัญ:</strong> ข้อมูลอ้างอิงบทวิเคราะห์โบรกเกอร์ช่วง 17–22 ธ.ค. 2569 · SET ยังผันผวนและวอลุ่มเบาบาง · ควรดูปัจจัยเฉพาะตัว + จัดการความเสี่ยงเอง (ไม่ใช่คำแนะนำซื้อขายโดยตรง) · ตรวจสอบราคาเป้าหมายและข่าวล่าสุดก่อนตัดสินใจทุกครั้ง เพราะสถานการณ์เปลี่ยนเร็ว
       </div>
-    </div>
+    </template>
 
-    <!-- ===================== DISCLAIMER ===================== -->
-    <div class="disclaimer">
-      <p><strong>รายงานวิเคราะห์ตลาดการเงินประจำวัน ช่วงวันที่ 21–25 ธันวาคม 2569 (21–25 ธันวาคม 2026)</strong></p>
-      <p>ข้อมูลราคาและข่าวสารอ้างอิงจากตลาดล่าสุดราววันที่ 21–23 ธันวาคม 2026 (ตลาดช่วงวันหยุดคริสต์มาสมีสภาพคล่องบาง ราคาอาจผันผวน) รายงานนี้เป็นการวิเคราะห์เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุนหรือการรับประกันผลตอบแทน</p>
-    </div>
-
-  </div>
   <script>
     const defaultConfig = {
       main_title: "วิเคราะห์ทองคำ (XAUUSD)",
-      analysis_date: "ประจำวันพุธที่ 23 ธันวาคม 2569",
+      analysis_date: "ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569",
       overview_title: "ภาพรวมตลาดทองคำและปัจจัยมหภาค",
-      overview_text: "ทองคำเคลื่อนไหวใกล้ระดับ $3,600–$3,610 หลังปรับตัวลงต่อเนื่องในช่วง 2–3 วันที่ผ่านมา และแตะระดับต่ำสุดในรอบกว่า 3 สัปดาห์บริเวณ $3,580–$3,600 ขณะที่ราคาทองในประเทศล่าสุดอยู่ใกล้ระดับ 58,000 บาท ตลาดยังถูกกดดันจากราคาน้ำมันที่ปรับตัวสูงขึ้น ดอลลาร์แข็งค่า และ Bond Yield เหนือ 5% โดยวันนี้จับตาข้อมูลเงินเฟ้อ PCE และ GDP ของสหรัฐฯ",
+      overview_text: "ทองคำปรับตัวขึ้นเล็กน้อย เคลื่อนไหวใกล้ระดับ $3,630–$3,635 โดยราคาทองคำในประเทศเปิดตลาดปรับขึ้นอยู่ใกล้ระดับ 58,550 บาท ตลาดยังได้รับแรงกดดันจากความคาดหวังการขึ้นดอกเบี้ยของเฟดและราคาน้ำมันที่ยังอยู่ในระดับสูง ซึ่งเพิ่มความกังวลเรื่องเงินเฟ้อ อย่างไรก็ตาม มีแรงซื้อกลับเข้ามาในช่วงเช้าของวันนี้หลังจากราคาลงไปทดสอบแนวต่ำก่อนหน้า และตลาดยังจับตาข้อมูลเศรษฐกิจสหรัฐฯ และทิศทางดอกเบี้ยในระยะถัดไป",
       technical_title: "มุมมองทางเทคนิค",
-      technical_text: "แนวโน้มระยะสั้นยังเป็นขาลง ราคาเคลื่อนไหวต่ำกว่าค่าเฉลี่ยสำคัญหลายช่วงเวลา และแรงขายยังมีอยู่ แนวรับสำคัญอยู่ที่ $3,590–$3,580 หากหลุดอาจทดสอบ $3,550–$3,530 และ $3,500–$3,480 แนวต้านสำคัญอยู่ที่ $3,650–$3,700 หากผ่านได้มีโอกาสกลับไปทดสอบ $3,700–$3,750",
+      technical_text: "ราคาทองคำโลกอยู่ใกล้ $3,630–$3,635 แนวรับสำคัญอยู่ที่ $3,600–$3,590 หากหลุดอาจทดสอบ $3,580–$3,550 แนวรับถัดไปอยู่แถว $3,530–$3,500 แนวต้านสำคัญอยู่ที่ $3,650–$3,700 หากผ่านได้มีโอกาสกลับไปทดสอบ $3,700–$3,750 แนวโน้มระยะสั้นยังแกว่งตัวในกรอบ หลังจากปรับลงแรงก่อนหน้านี้ ราคาพยายามสร้างฐานแต่ยังไม่ทะลุแนวต้านสำคัญ",
       zones_title: "Zone สำคัญวันนี้ (ทองคำ XAUUSD)",
       support_title: "แนวรับ (BUY ZONE)",
       resistance_title: "แนวต้าน (SELL ZONE)",
       strategy_title: "กลยุทธ์การเทรดวันนี้",
-      strategy_main: "📉 กลยุทธ์หลัก: Sell on Rally หรือรอ Breakdown ที่ยืนยันแล้ว",
-      strategy_note: "ตั้ง Stop Loss แน่น ควบคุมความเสี่ยงไม่เกิน 1% ต่อการเทรด ควรติดตามการเคลื่อนไหวของดอลลาร์ อัตราผลตอบแทนพันธบัตร ราคาน้ำมัน และข้อมูล PCE อย่างใกล้ชิด หากตัวเลขเงินเฟ้อออกมาสูงกว่าคาด อาจกดดันราคาทองคำลงต่อ",
+      strategy_main: "🔄 กลยุทธ์หลัก: Buy on Dip ใกล้แนวรับ หรือ Sell on Strength ใกล้แนวต้าน",
+      strategy_note: "Sideways ถึง mildly bullish ระยะสั้น (หลัง rebound) แต่ยังต้องระมัดระวังจนกว่าจะปิดเหนือ $3,650–$3,660 — ตั้ง Stop Loss แน่น ควบคุมความเสี่ยงไม่เกิน 1% ต่อการเทรด และระวังความผันผวนจากสภาพคล่องบางช่วงคริสต์มาสอีฟ",
       summary_title: "สรุปแนวโน้มวันนี้",
       background_color: "#1a1a2e",
       accent_color: "#ffd700",
@@ -2308,6 +3232,60 @@
           { title: "📊 แนวรับ–แนวต้าน", text: "รับ: $3,570–$3,590 / $3,540–$3,560 / $3,500–$3,520 | ต้าน: $3,630–$3,650 / $3,680–$3,700 / $3,730–$3,750" },
           { title: "🎯 กลยุทธ์", text: "Sell on rally ใกล้แนวต้าน หรือรอ Breakdown ที่ยืนยัน ตั้ง SL แน่น Risk ≤ 1% ต่อเทรด" }
         ]
+      },
+      '2569-12-24': {
+        analysis_date: "ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569",
+        main_title: "วิเคราะห์ทองคำ (XAUUSD)",
+        spotPrice: "$3,630 – $3,635",
+        overview_title: "ภาพรวมตลาดทองคำและปัจจัยมหภาค",
+        overview_text: "ทองคำปรับตัวขึ้นเล็กน้อย เคลื่อนไหวใกล้ระดับ $3,630–$3,635 โดยราคาทองคำในประเทศเปิดตลาดปรับขึ้นอยู่ใกล้ระดับ 58,550 บาท ตลาดยังได้รับแรงกดดันจากความคาดหวังการขึ้นดอกเบี้ยของเฟดและราคาน้ำมันที่ยังอยู่ในระดับสูง ซึ่งเพิ่มความกังวลเรื่องเงินเฟ้อ อย่างไรก็ตาม มีแรงซื้อกลับเข้ามาในช่วงเช้าของวันนี้หลังจากราคาลงไปทดสอบแนวต่ำก่อนหน้า และตลาดยังจับตาข้อมูลเศรษฐกิจสหรัฐฯ และทิศทางดอกเบี้ยในระยะถัดไป",
+        technical_title: "มุมมองทางเทคนิค",
+        technical_text: "ราคาทองคำโลกอยู่ใกล้ $3,630–$3,635 แนวรับสำคัญอยู่ที่ $3,600–$3,590 หากหลุดอาจทดสอบ $3,580–$3,550 แนวรับถัดไปอยู่แถว $3,530–$3,500 แนวต้านสำคัญอยู่ที่ $3,650–$3,700 หากผ่านได้มีโอกาสกลับไปทดสอบ $3,700–$3,750 แนวโน้มระยะสั้นยังแกว่งตัวในกรอบ หลังจากปรับลงแรงก่อนหน้านี้ ราคาพยายามสร้างฐานแต่ยังไม่ทะลุแนวต้านสำคัญ",
+        strategy_main: "🔄 กลยุทธ์หลัก: Buy on Dip ใกล้แนวรับ หรือ Sell on Strength ใกล้แนวต้าน",
+        strategy_note: "Sideways ถึง mildly bullish ระยะสั้น (หลัง rebound) แต่ยังต้องระมัดระวังจนกว่าจะปิดเหนือ $3,650–$3,660 — ตั้ง Stop Loss แน่น ควบคุมความเสี่ยงไม่เกิน 1% ต่อการเทรด และระวังความผันผวนจากสภาพคล่องบางช่วงคริสต์มาสอีฟ",
+        stats: [
+          { icon: "🥇", label: "ทองคำโลก (XAUUSD)", value: "$3,630 – $3,635" },
+          { icon: "🇹🇭", label: "ทองคำในประเทศ (เปิดตลาด)", value: "ใกล้ 58,550 บาท" },
+          { icon: "📈", label: "โอกาสขึ้นดอกเบี้ย ม.ค. 2027", value: "85%+" }
+        ],
+        bullets: [
+          "ราคาทองคำฟื้นตัวเล็กน้อยหลังปรับลงในช่วงก่อนหน้า เคลื่อนไหวใกล้ระดับ $3,630–$3,635 (เซสชันสูงใกล้ $3,635–$3,638)",
+          "ราคาทองคำในประเทศเปิดตลาดปรับขึ้นอยู่ใกล้ระดับ 58,550 บาท",
+          "ตลาดยังถูกกดดันจากความคาดหวังการขึ้นดอกเบี้ยของเฟด (โอกาสขึ้น 25 bps เดือน ม.ค. 2027 ราว 85%+) หลัง Core PCE ยังสูงกว่าเป้า",
+          "ราคาน้ำมันที่ยังอยู่ในระดับสูงเพิ่มความกังวลเรื่องเงินเฟ้อ แม้ล่าสุดจะปรับฐานลงหลังทรัมป์ส่งสัญญาณไม่มีแผนโจมตีอิหร่านในทันที",
+          "แรงซื้อกลับเข้ามาในช่วงเช้าของวันนี้ หลังจากราคาลงไปทดสอบแนวต่ำก่อนหน้า",
+          "DXY แข็งค่าใกล้ 106.20 และ Bond Yield สหรัฐฯ 10 ปีราว 5.02% ยังเป็นแรงกดดันหลัก — วันนี้เป็นคริสต์มาสอีฟ สภาพคล่องบาง"
+        ],
+        technicalBullets: [
+          "ราคาทองคำโลกอยู่ใกล้ระดับ $3,630–$3,635 ฟื้นตัวเล็กน้อยจากโซนต่ำช่วงก่อนหน้า (เซสชันสูงใกล้ $3,635–$3,638)",
+          "แนวรับสำคัญ: $3,600–$3,590 → หากหลุดอาจทดสอบ $3,580–$3,550 → แนวรับถัดไปอยู่แถว $3,530–$3,500",
+          "แนวต้านสำคัญ: $3,650–$3,700 → หากผ่านได้มีโอกาสกลับไปทดสอบ $3,700–$3,750",
+          "แนวโน้มระยะสั้นยังแกว่งตัวในกรอบ หลังปรับลงแรงก่อนหน้า ราคาพยายามสร้างฐานแต่ยังไม่ทะลุแนวต้านสำคัญ",
+          "ต้องปิดเหนือ $3,650–$3,660 ได้ชัดเจนก่อนจึงจะมองเป็นบวกมากขึ้น ท่ามกลางสภาพคล่องบางช่วงคริสต์มาสอีฟ"
+        ],
+        supportZones: [
+          { price: "$3,600 – $3,610", desc: "แนวรับที่ 1 — แนวรับแรกของรอบ (โซน $3,600–$3,590 เป็นแนวรับสำคัญตามรายงานวิเคราะห์)" },
+          { price: "$3,570 – $3,580", desc: "แนวรับที่ 2 — หากหลุดแนวแรกจะเสี่ยงทดสอบโซนนี้ ($3,580–$3,550)" },
+          { price: "$3,540 – $3,550", desc: "แนวรับที่ 3 — แนวรับถัดไป ($3,530–$3,500) หากแรงขายยังต่อเนื่อง" }
+        ],
+        resistanceZones: [
+          { price: "$3,650 – $3,660", desc: "แนวต้านที่ 1 — ต้องปิดเหนือโซนนี้ได้ชัดเจนเพื่อยืนยันการฟื้นตัว" },
+          { price: "$3,680 – $3,700", desc: "แนวต้านที่ 2 — หากผ่านได้มีโอกาสกลับไปทดสอบแนว $3,700–$3,750" },
+          { price: "$3,730 – $3,750", desc: "แนวต้านที่ 3 — เป้าหมายถัดไประยะสั้น หากผ่านแนวต้านที่ 2 ได้" }
+        ],
+        tradePlan: [
+          { label: "โซน Buy on Dip:", value: "$3,600 – $3,610" },
+          { label: "โซน Sell on Strength:", value: "$3,650 – $3,660" },
+          { label: "Take Profit (TP):", value: "$3,650 – $3,660 / $3,680 – $3,700" },
+          { label: "Stop Loss (SL):", value: "หลุด $3,590 (ฝั่ง Buy)" },
+          { label: "ความเสี่ยงต่อเทรด:", value: "≤ 1%" }
+        ],
+        summaryPoints: [
+          { title: "🔄 ทิศทางระยะสั้น", text: "Sideways ถึง mildly bullish (หลัง rebound) แต่ยังระมัดระวังจนกว่าจะปิดเหนือ $3,650–$3,660" },
+          { title: "⛽ ปัจจัยกดดัน", text: "Fed คาดขึ้นดอกเบี้ย ม.ค. 2027 ราว 85%+ · DXY 106.20 · US 10Y ~5.02% · ราคาน้ำมันยังสูง" },
+          { title: "📊 แนวรับ–แนวต้าน", text: "รับ: $3,600–$3,610 / $3,570–$3,580 / $3,540–$3,550 | ต้าน: $3,650–$3,660 / $3,680–$3,700 / $3,730–$3,750" },
+          { title: "🧭 กลยุทธ์", text: "Buy on dip ใกล้ support หรือ Sell on strength ใกล้ต้าน ตั้ง SL แน่น Risk ≤ 1% ต่อเทรด" }
+        ]
       }
     };
 
@@ -2410,6 +3388,26 @@
       card.insertAdjacentHTML('beforeend', html);
     }
 
+    // ---------- Weekly section snapshots (per date) ----------
+    const weeklySectionIds = ['world-section', 'asset-silver', 'asset-bitcoin', 'asset-oil', 'us-stocks-section', 'thai-stocks-section'];
+    const weeklySnapshotDates = ['2569-12-23', '2569-12-24']; // เรียงจากเก่าไปใหม่
+
+    function applyWeeklySnapshot(dateKey) {
+      // เลือก snapshot ล่าสุดที่ไม่เกินวันที่กำลังดู (เช่น วันที่ 21–22 ธ.ค. ใช้ชุดรายงานสัปดาห์ของ 23 ธ.ค.)
+      let snapshotKey = weeklySnapshotDates[0];
+      weeklySnapshotDates.forEach(key => {
+        if (key <= dateKey) snapshotKey = key;
+      });
+
+      weeklySectionIds.forEach(id => {
+        const section = document.getElementById(id);
+        const tpl = document.getElementById(`tpl-${id}-${snapshotKey}`);
+        if (section && tpl) {
+          section.innerHTML = tpl.innerHTML;
+        }
+      });
+    }
+
     function loadDateData() {
       const dateKey = getDateKey();
       const data = dateData[dateKey];
@@ -2476,6 +3474,8 @@
           </div>
         `).join('');
       }
+
+      applyWeeklySnapshot(dateKey);
 
       if (window.elementSdk && window.elementSdk.config) {
         window.elementSdk.setConfig({
