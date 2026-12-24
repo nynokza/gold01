@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Gold Master Trader — บทวิเคราะห์ทองคำ XAUUSD และตลาดการเงิน วันที่ 24 ธันวาคม 2569">
   <title>Gold Master Trader | วิเคราะห์ทองคำและตลาดการเงิน 24 ธันวาคม 2569</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Noto+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -108,10 +110,12 @@
       cursor: pointer;
     }
 
-    .brand-mark {
-      width: 36px;
-      height: 42px;
+    .brand-logo {
+      display: block;
+      height: 34px;
+      width: auto;
       flex: 0 0 auto;
+      filter: drop-shadow(0 3px 7px rgba(0, 0, 0, 0.45));
     }
 
     .brand-text {
@@ -1602,6 +1606,15 @@
       letter-spacing: 0.08em;
     }
 
+    .footer-logo {
+      display: block;
+      height: 82px;
+      width: auto;
+      border-radius: 14px;
+      border: 1px solid rgba(226, 189, 85, 0.35);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.32);
+    }
+
     .footer-brand small {
       display: block;
       margin-top: 3px;
@@ -2040,6 +2053,20 @@
       }
     }
 
+    @media (max-width: 430px) {
+      .brand-text {
+        display: none;
+      }
+
+      .brand-logo {
+        height: 30px;
+      }
+
+      .footer-logo {
+        height: 70px;
+      }
+    }
+
     @media print {
       .site-header,
       .hero-tools,
@@ -2070,21 +2097,7 @@
   <header class="site-header">
     <div class="site-header-inner">
       <button type="button" class="brand" onclick="openCategory('home-section')" aria-label="Gold Master Trader — หน้าแรก">
-        <svg class="brand-mark" viewBox="0 0 40 46" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <defs>
-            <linearGradient id="gmtGold" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#f5dd94"/>
-              <stop offset="0.55" stop-color="#d4ac45"/>
-              <stop offset="1" stop-color="#9c7620"/>
-            </linearGradient>
-          </defs>
-          <path d="M20 2.5 35.5 8v13.2c0 9.3-6.1 17.2-15.5 21.3C10.6 38.4 4.5 30.5 4.5 21.2V8L20 2.5Z" stroke="url(#gmtGold)" stroke-width="2" fill="rgba(226,189,85,0.08)"/>
-          <rect x="11.5" y="23" width="3.6" height="8" rx="1" fill="url(#gmtGold)"/>
-          <rect x="17.2" y="17.5" width="3.6" height="13.5" rx="1" fill="url(#gmtGold)"/>
-          <rect x="22.9" y="13.5" width="3.6" height="17.5" rx="1" fill="url(#gmtGold)"/>
-          <path d="M11 19.5 18 12l4.5 3.6 7.5-7.3" stroke="url(#gmtGold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-          <path d="M24.8 8h5.6v5.6" stroke="url(#gmtGold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-        </svg>
+        <img class="brand-logo" src="assets/images/logo-gmt-mark.png" alt="GMT — Gold Master Trader" width="91" height="32">
         <span class="brand-text"><b>GOLD MASTER</b><span>TRADER</span></span>
       </button>
 
@@ -2964,7 +2977,7 @@
     <footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-brand">
-          <div>GOLD MASTER TRADER<small>MARKET ANALYSIS</small></div>
+          <img class="footer-logo" src="assets/images/logo-gmt-lockup.jpg" alt="Gold Master Trader — GMT" width="119" height="82">
         </div>
         <div class="footer-note">บทวิเคราะห์และมุมมองตลาดการเงินเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน — ข้อมูลอ้างอิงตลาดล่าสุดวันที่ 24 ธันวาคม 2569</div>
         <div class="footer-copy">© 2569 Gold Master Trader</div>
