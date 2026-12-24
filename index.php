@@ -1650,6 +1650,139 @@
       transform: translate(-50%, 0);
     }
 
+    /* ============ TradingView charts ============ */
+    .tv-chart-card {
+      margin: 0 0 18px;
+      padding: 16px 18px 18px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .tv-chart-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .tv-chart-title {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--navy);
+      font: 700 0.98rem/1.4 var(--font-head);
+    }
+
+    .tv-chart-title .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.18);
+      flex: 0 0 auto;
+    }
+
+    .tv-source {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: var(--gold-3);
+      color: var(--gold-deep);
+      font: 700 0.6rem/1 var(--font-display);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .tv-chart-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .tv-chart-meta::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .tv-chart-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .tv-chart-grid.two {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tv-chart-box {
+      position: relative;
+      width: 100%;
+      height: 410px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fbf9f4;
+      border: 1px solid var(--line);
+    }
+
+    .tv-chart-grid.two .tv-chart-box {
+      height: 330px;
+    }
+
+    .tv-chart-box .tradingview-widget-container {
+      width: 100% !important;
+      height: 100% !important;
+    }
+
+    .tv-chart-box .tradingview-widget-container__widget {
+      width: 100%;
+      height: 100%;
+    }
+
+    .tv-chart-box iframe {
+      display: block;
+      width: 100% !important;
+      height: 100% !important;
+      border: 0;
+    }
+
+    .tv-chart-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      font-weight: 500;
+      background: linear-gradient(135deg, #faf7f0 0%, #ffffff 100%);
+    }
+
+    .tv-chart-error {
+      z-index: 2;
+    }
+
+    .tv-chart-error a {
+      color: var(--gold-deep);
+      font-weight: 700;
+      margin-left: 4px;
+    }
+
     /* ============ Responsive ============ */
     @media (max-width: 1260px) {
       .nav-toggle {
@@ -1886,6 +2019,27 @@
       }
     }
 
+    @media (max-width: 900px) {
+      .tv-chart-grid.two {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .tv-chart-card {
+        padding: 14px;
+        border-radius: 16px;
+      }
+
+      .tv-chart-box {
+        height: 360px;
+      }
+
+      .tv-chart-grid.two .tv-chart-box {
+        height: 300px;
+      }
+    }
+
     @media print {
       .site-header,
       .hero-tools,
@@ -2119,6 +2273,16 @@
         </div>
       </div>
 <!-- ===================== DAILY: OVERVIEW ===================== -->
+          <div class="tv-chart-card">
+        <div class="tv-chart-head">
+          <div class="tv-chart-title"><span class="live-dot"></span> กราฟราคาทองคำ (XAUUSD) <span class="tv-source">TradingView</span></div>
+          <div class="tv-chart-meta">H1 · เรียลไทม์</div>
+        </div>
+        <div class="tv-chart-grid">
+          <div class="tv-chart-box" data-symbol="OANDA:XAUUSD" data-interval="60"><div class="tv-chart-placeholder">กำลังโหลดกราฟจาก TradingView...</div></div>
+        </div>
+      </div>
+
     <div class="overview-section" id="overview-section">
       <h2 class="section-title">💹 <span id="overview-title">ภาพรวมตลาดทองคำและปัจจัยมหภาค</span></h2>
       <div class="highlight-box">
@@ -2255,7 +2419,18 @@
     </section>
 
     <!-- ===== world-section ===== -->
-    <div class="overview-section asset-section page-view is-hidden" id="world-section">
+        <div class="overview-section asset-section page-view is-hidden" id="world-section">
+      <div class="tv-chart-card">
+        <div class="tv-chart-head">
+          <div class="tv-chart-title"><span class="live-dot"></span> กราฟตัวชี้วัดมหภาค <span class="tv-source">TradingView</span></div>
+          <div class="tv-chart-meta">DXY · US 10Y T-Note · รายวัน</div>
+        </div>
+        <div class="tv-chart-grid two">
+          <div class="tv-chart-box" data-symbol="CAPITALCOM:DXY" data-interval="D"><div class="tv-chart-placeholder">กำลังโหลดกราฟจาก TradingView...</div></div>
+          <div class="tv-chart-box" data-symbol="OANDA:USB10YUSD" data-interval="D"><div class="tv-chart-placeholder">กำลังโหลดกราฟจาก TradingView...</div></div>
+        </div>
+      </div>
+      <div class="snapshot-body">
       <h2 class="section-title">🌍 วิเคราะห์ข่าวและสถานการณ์โลก <span class="section-sub">24 ธันวาคม 2569</span></h2>
       <div class="highlight-box">
         <p>วันคริสต์มาสอีฟปีนี้ ตลาดโลกได้รับข่าวเชิงบวกจากการ<strong>ขยายเวลาสงบศึกการค้าสหรัฐฯ–จีน</strong> ขณะที่ความเสี่ยงทางภูมิรัฐศาสตร์ในตะวันออกกลางและยูเครนยังคงอยู่ แต่สัญญาณจากทรัมป์ช่วยลดแรงกดดันระยะสั้นต่อราคาน้ำมัน — บรรยากาศโดยรวมค่อนข้างสงบลงเล็กน้อยก่อนเทศกาล แต่ยังต้องจับตาการพัฒนาในช่องแคบฮอร์มุซและความเคลื่อนไหวของเฟดต่อไป</p>
@@ -2317,9 +2492,20 @@
         <strong>📌 สรุปภาพรวมวันที่ 24 ธันวาคม 2569:</strong> ทองและเงินฟื้นตัวเล็กน้อยในช่วงวันหยุด · Bitcoin ทรงตัวหลัง rebound · น้ำมันปรับฐาน · สภาพคล่องบางจากคริสต์มาสอีฟอาจทำให้ราคาผันผวนได้ง่าย · จับตา DXY และ yield เป็นหลัก · ใช้การจัดการความเสี่ยงอย่างเคร่งครัดเสมอ
       </div>
     </div>
+    </div>
 
     <!-- ===== asset-silver ===== -->
-    <div class="overview-section asset-section page-view is-hidden" id="asset-silver">
+        <div class="overview-section asset-section page-view is-hidden" id="asset-silver">
+      <div class="tv-chart-card">
+        <div class="tv-chart-head">
+          <div class="tv-chart-title"><span class="live-dot"></span> กราฟราคา โลหะเงิน (XAGUSD) <span class="tv-source">TradingView</span></div>
+          <div class="tv-chart-meta">H1 · เรียลไทม์</div>
+        </div>
+        <div class="tv-chart-grid">
+          <div class="tv-chart-box" data-symbol="OANDA:XAGUSD" data-interval="60"><div class="tv-chart-placeholder">กำลังโหลดกราฟจาก TradingView...</div></div>
+        </div>
+      </div>
+      <div class="snapshot-body">
       <div class="asset-banner">
         <div class="asset-banner-main">
           <div class="asset-id">สินทรัพย์ที่ 2 · โลหะมีค่า</div>
@@ -2393,9 +2579,20 @@
         </div>
       </div>
     </div>
+    </div>
 
     <!-- ===== asset-bitcoin ===== -->
-    <div class="overview-section asset-section page-view is-hidden" id="asset-bitcoin">
+        <div class="overview-section asset-section page-view is-hidden" id="asset-bitcoin">
+      <div class="tv-chart-card">
+        <div class="tv-chart-head">
+          <div class="tv-chart-title"><span class="live-dot"></span> กราฟราคา Bitcoin (BTCUSD) <span class="tv-source">TradingView</span></div>
+          <div class="tv-chart-meta">H1 · เรียลไทม์</div>
+        </div>
+        <div class="tv-chart-grid">
+          <div class="tv-chart-box" data-symbol="BITSTAMP:BTCUSD" data-interval="60"><div class="tv-chart-placeholder">กำลังโหลดกราฟจาก TradingView...</div></div>
+        </div>
+      </div>
+      <div class="snapshot-body">
       <div class="asset-banner">
         <div class="asset-banner-main">
           <div class="asset-id">สินทรัพย์ที่ 3 · คริปโทเคอร์เรนซี</div>
@@ -2469,9 +2666,20 @@
         </div>
       </div>
     </div>
+    </div>
 
     <!-- ===== asset-oil ===== -->
-    <div class="overview-section asset-section page-view is-hidden" id="asset-oil">
+        <div class="overview-section asset-section page-view is-hidden" id="asset-oil">
+      <div class="tv-chart-card">
+        <div class="tv-chart-head">
+          <div class="tv-chart-title"><span class="live-dot"></span> กราฟราคา น้ำมันดิบ WTI (USOIL) <span class="tv-source">TradingView</span></div>
+          <div class="tv-chart-meta">H1 · เรียลไทม์</div>
+        </div>
+        <div class="tv-chart-grid">
+          <div class="tv-chart-box" data-symbol="TVC:USOIL" data-interval="60"><div class="tv-chart-placeholder">กำลังโหลดกราฟจาก TradingView...</div></div>
+        </div>
+      </div>
+      <div class="snapshot-body">
       <div class="asset-banner">
         <div class="asset-banner-main">
           <div class="asset-id">สินทรัพย์ที่ 4 · สินค้าโภคภัณฑ์ (พลังงาน)</div>
@@ -2545,9 +2753,20 @@
         </div>
       </div>
     </div>
+    </div>
 
     <!-- ===== us-stocks-section ===== -->
-    <div class="overview-section asset-section page-view is-hidden" id="us-stocks-section">
+        <div class="overview-section asset-section page-view is-hidden" id="us-stocks-section">
+      <div class="tv-chart-card">
+        <div class="tv-chart-head">
+          <div class="tv-chart-title"><span class="live-dot"></span> กราฟ S&P 500 Index <span class="tv-source">TradingView</span></div>
+          <div class="tv-chart-meta">SPX · รายวัน</div>
+        </div>
+        <div class="tv-chart-grid">
+          <div class="tv-chart-box" data-symbol="OANDA:SPX500USD" data-interval="D"><div class="tv-chart-placeholder">กำลังโหลดกราฟจาก TradingView...</div></div>
+        </div>
+      </div>
+      <div class="snapshot-body">
       <h2 class="section-title">ภาพรวมตลาดหุ้นสหรัฐฯ <span class="section-sub">อัปเดต 24 ธันวาคม 2569 (Christmas Eve)</span></h2>
       <div class="highlight-box">
         <p>วันนี้ <strong>24 ธันวาคม 2569 (Christmas Eve)</strong> ตลาดสหรัฐฯ เปิดปกติแต่ <strong>ปิดเร็วเวลา 13:00 ET</strong> (ประมาณ 01:00 น. ของวันศุกร์ตามเวลาไทย) · วันศุกร์ 25 ธ.ค. ปิดเต็มวัน · คาดว่าปริมาณการซื้อขายจะเบาบางมาก (thin liquidity) อาจทำให้ราคาเคลื่อนไหวผันผวนได้ง่ายขึ้น</p>
@@ -2625,9 +2844,20 @@
         <strong>📈 สรุปภาพรวมสัปดาห์นี้ (จนถึง 23 ธ.ค.):</strong> S&amp;P 500 ยังบวกประมาณ +1.1% · Dow +1.1% · Nasdaq +0.6% แม้จะมีแรงขายจากกฎหมายควบคุมชิปและข้อมูลเงินเฟ้อ แต่แรงซื้อกลับเข้ามาในกลุ่ม tech/AI ได้ดี
       </div>
     </div>
+    </div>
 
     <!-- ===== thai-stocks-section ===== -->
-    <div class="overview-section asset-section page-view is-hidden" id="thai-stocks-section">
+        <div class="overview-section asset-section page-view is-hidden" id="thai-stocks-section">
+      <div class="tv-chart-card">
+        <div class="tv-chart-head">
+          <div class="tv-chart-title"><span class="live-dot"></span> กราฟตลาดหุ้นไทย (THD ETF Proxy) <span class="tv-source">TradingView</span></div>
+          <div class="tv-chart-meta">THD ETF · รายวัน</div>
+        </div>
+        <div class="tv-chart-grid">
+          <div class="tv-chart-box" data-symbol="AMEX:THD" data-interval="D"><div class="tv-chart-placeholder">กำลังโหลดกราฟจาก TradingView...</div></div>
+        </div>
+      </div>
+      <div class="snapshot-body">
       <h2 class="section-title">อัปเดตตลาดหุ้นไทย <span class="section-sub">24 ธันวาคม 2569</span></h2>
       <div class="highlight-box">
         <p>วันนี้เป็นวันก่อนวันคริสต์มาส ตลาดโลกส่วนใหญ่หยุดทำการ (สหรัฐฯ ยุโรป และเอเชียหลายแห่งปิด) ทำให้วอลุ่มหุ้นไทยคาดว่าจะเบาบางต่อเนื่อง — โบรกเกอร์ส่วนใหญ่มอง SET แกว่งตัวในกรอบแคบ <strong>Sideways ถึง Sideways-Up</strong></p>
@@ -2723,6 +2953,7 @@
       <div class="callout">
         <strong>หมายเหตุ:</strong> วอลุ่มเบาบางช่วงคริสต์มาส อาจทำให้ราคาแกว่งได้ง่าย ควรระวังความผันผวนและดูปัจจัยเฉพาะตัวเป็นหลัก
       </div>
+    </div>
     </div>
 
     <div class="disclaimer">
@@ -4082,9 +4313,10 @@ const defaultConfig = {
 
       weeklySectionIds.forEach(id => {
         const section = document.getElementById(id);
+        const body = section ? section.querySelector('.snapshot-body') : null;
         const tpl = document.getElementById(`tpl-${id}-${snapshotKey}`);
-        if (section && tpl) {
-          section.innerHTML = tpl.innerHTML;
+        if (body && tpl) {
+          body.innerHTML = tpl.innerHTML;
         }
       });
     }
@@ -4284,6 +4516,7 @@ const defaultConfig = {
 
       setActiveCategory(id);
       toggleMobileNav(false);
+      ensureCategoryCharts(id);
 
       if (options.updateHash !== false && window.history && history.replaceState) {
         history.replaceState(null, '', '#' + (link.dataset.hash || id));
@@ -4420,6 +4653,70 @@ const defaultConfig = {
       toastTimeout = setTimeout(() => {
         toast.classList.remove('show');
       }, 3000);
+    }
+
+    // ---------- TradingView charts (โหลดเฉพาะหน้าที่เปิดดู) ----------
+    function ensureTradingViewChart(box) {
+      if (!box || box.dataset.tvState) return;
+      const symbol = box.dataset.symbol;
+      if (!symbol) return;
+
+      box.dataset.tvState = 'loading';
+      const holder = document.createElement('div');
+      holder.className = 'tradingview-widget-container';
+      const widget = document.createElement('div');
+      widget.className = 'tradingview-widget-container__widget';
+      holder.appendChild(widget);
+
+      const script = document.createElement('script');
+      script.type = 'text/javascript';
+      script.async = true;
+      script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';
+      script.text = JSON.stringify({
+        autosize: true,
+        symbol: symbol,
+        interval: box.dataset.interval || '60',
+        timezone: 'Asia/Bangkok',
+        theme: 'light',
+        style: '1',
+        locale: 'th_TH',
+        allow_symbol_change: false,
+        hide_side_toolbar: true,
+        hide_top_toolbar: false,
+        hide_legend: false,
+        hide_volume: false,
+        withdateranges: true,
+        details: false,
+        hotlist: false,
+        calendar: false,
+        watchlist: [],
+        studies: [],
+        compareSymbols: [],
+        backgroundColor: 'rgba(255, 255, 255, 1)',
+        gridColor: 'rgba(10, 26, 48, 0.06)',
+        support_host: 'https://www.tradingview.com'
+      });
+      holder.appendChild(script);
+
+      box.innerHTML = '';
+      box.appendChild(holder);
+      box.dataset.tvState = 'ready';
+
+      // แสดงข้อความสำรองถ้ากราฟไม่สามารถโหลดได้ (ออฟไลน์ / ถูกบล็อก)
+      window.setTimeout(() => {
+        if (box.querySelector('iframe')) return;
+        const note = document.createElement('div');
+        note.className = 'tv-chart-placeholder tv-chart-error';
+        const url = 'https://www.tradingview.com/symbols/' + encodeURIComponent(symbol.replace(':', '-')) + '/';
+        note.innerHTML = 'ไม่สามารถโหลดกราฟจาก TradingView ได้ในขณะนี้ — <a href="' + url + '" target="_blank" rel="noopener">เปิดดูบน TradingView</a>';
+        box.appendChild(note);
+      }, 12000);
+    }
+
+    function ensureCategoryCharts(pageId) {
+      const page = document.getElementById(pageId);
+      if (!page) return;
+      page.querySelectorAll('.tv-chart-box[data-symbol]').forEach(ensureTradingViewChart);
     }
 
 // ---------- Home hero (อัปเดตตามวันที่เลือก) ----------
