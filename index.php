@@ -3,830 +3,253 @@
  <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="วิเคราะห์ทองคำ XAUUSD และตลาดการเงิน วันที่ 24 ธันวาคม 2569">
-  <title>วิเคราะห์ทองคำ XAUUSD | 24 ธันวาคม 2569</title>
+  <meta name="description" content="Gold Master Trader — บทวิเคราะห์ทองคำ XAUUSD และตลาดการเงิน วันที่ 24 ธันวาคม 2569">
+  <title>Gold Master Trader | วิเคราะห์ทองคำและตลาดการเงิน 24 ธันวาคม 2569</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=Kanit:wght@400;500;600;700&family=Mitr:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Noto+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="/_sdk/element_sdk.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <style>
-    body {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Sarabun', 'Noto Sans Thai', sans-serif;
-      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-      color: #ffffff;
-      min-height: 100%;
-      width: 100%;
-      transition: all 0.3s ease;
+    :root {
+      --navy: #0a1a30;
+      --navy-2: #0e2543;
+      --navy-3: #16345b;
+      --ink: #0e2039;
+      --text: #1f2d3d;
+      --muted: #5f6f82;
+      --gold: #c59a2b;
+      --gold-2: #e2bd55;
+      --gold-3: #f5e6bb;
+      --gold-deep: #85640d;
+      --cream: #faf7f0;
+      --cream-2: #f3eddf;
+      --card: #ffffff;
+      --line: #e7dfcf;
+      --line-2: #d8cdb7;
+      --green: #15803d;
+      --green-soft: #e8f7ee;
+      --red: #b91c1c;
+      --red-soft: #fdecec;
+      --amber-soft: #fdf4dc;
+      --radius: 18px;
+      --shadow: 0 8px 26px rgba(10, 26, 48, 0.06);
+      --shadow-2: 0 18px 44px rgba(10, 26, 48, 0.12);
+      --font-body: 'Sarabun', 'Noto Sans Thai', sans-serif;
+      --font-head: 'Prompt', 'Sarabun', 'Noto Sans Thai', sans-serif;
+      --font-display: 'Montserrat', 'Prompt', sans-serif;
     }
 
-    .container {
-      width: 100%;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 3% 4%;
-      padding-top: 80px;
-    }
-
-    .header {
-      text-align: center;
-      margin-bottom: 3%;
-      padding: 3% 2%;
-      background: rgba(255, 215, 0, 0.1);
-      border-radius: 20px;
-      border: 2px solid rgba(255, 215, 0, 0.3);
-    }
-
-    .gold-icon {
-      font-size: 4em;
-      margin-bottom: 2%;
-    }
-
-    h1 {
-      font-size: 2.2em;
-      margin: 2% 0 1% 0;
-      background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .navigation-buttons {
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-      margin: 20px 0;
-    }
-
-    .nav-btn {
-      background: rgba(255, 215, 0, 0.15);
-      border: 2px solid #ffd700;
-      color: #ffd700;
-      padding: 10px 24px;
-      border-radius: 10px;
-      cursor: pointer;
-      font-weight: bold;
-      font-size: 0.95em;
-      transition: all 0.3s ease;
-      font-family: 'Sarabun', 'Noto Sans Thai', sans-serif;
-    }
-
-    .nav-btn:hover {
-      background: rgba(255, 215, 0, 0.3);
-      transform: scale(1.05);
-      box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
-    }
-
-    .nav-btn:active {
-      transform: scale(0.98);
-    }
-
-    .date {
-      color: #a0a0a0;
-      font-size: 1.1em;
-      margin-top: 15px;
-    }
-
-    .overview-section {
-      background: rgba(255, 255, 255, 0.05);
-      border-radius: 20px;
-      padding: 3%;
-      margin-bottom: 3%;
-      border: 1px solid rgba(255, 215, 0, 0.2);
-    }
-
-    .section-title {
-      font-size: 1.6em;
-      margin-bottom: 2%;
-      color: #ffd700;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .highlight-box {
-      background: rgba(255, 215, 0, 0.1);
-      border-left: 4px solid #ffd700;
-      padding: 2.5%;
-      margin: 2% 0;
-      border-radius: 10px;
-    }
-
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 2%;
-      margin: 3% 0;
-    }
-
-    .stat-card {
-      background: rgba(255, 255, 255, 0.08);
-      padding: 3%;
-      border-radius: 15px;
-      border: 1px solid rgba(255, 215, 0, 0.2);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .stat-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 8px 20px rgba(255, 215, 0, 0.2);
-    }
-
-    .stat-icon {
-      font-size: 2em;
-      margin-bottom: 2%;
-    }
-
-    .stat-label {
-      color: #a0a0a0;
-      font-size: 0.95em;
-      margin-bottom: 1%;
-    }
-
-    .stat-value {
-      font-size: 1.4em;
-      font-weight: bold;
-      color: #ffd700;
-    }
-
-    .zones-container {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 2%;
-      margin: 3% 0;
-    }
-
-    .zone-card {
-      background: rgba(255, 255, 255, 0.05);
-      padding: 3%;
-      border-radius: 15px;
-      border: 2px solid;
-    }
-
-    .zone-card.support {
-      border-color: #4ade80;
-      background: rgba(74, 222, 128, 0.05);
-    }
-
-    .zone-card.resistance {
-      border-color: #f87171;
-      background: rgba(248, 113, 113, 0.05);
-    }
-
-    .zone-title {
-      font-size: 1.3em;
-      font-weight: bold;
-      margin-bottom: 2%;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .zone-card.support .zone-title {
-      color: #4ade80;
-    }
-
-    .zone-card.resistance .zone-title {
-      color: #f87171;
-    }
-
-    .zone-level {
-      background: rgba(255, 255, 255, 0.1);
-      padding: 2%;
-      border-radius: 10px;
-      margin: 2% 0;
-    }
-
-    .zone-price {
-      font-size: 1.3em;
-      font-weight: bold;
-      margin-bottom: 1%;
-    }
-
-    .zone-description {
-      color: #d0d0d0;
-      font-size: 0.95em;
-      line-height: 1.6;
-    }
-
-    .strategy-box {
-      background: linear-gradient(135deg, rgba(255, 215, 0, 0.1) 0%, rgba(255, 215, 0, 0.05) 100%);
-      border: 2px solid #ffd700;
-      border-radius: 20px;
-      padding: 3%;
-      margin: 3% 0;
-    }
-
-    .strategy-main {
-      font-size: 1.4em;
-      font-weight: bold;
-      color: #ffd700;
-      margin-bottom: 2%;
-      text-align: center;
-    }
-
-    .trade-plan {
-      background: rgba(255, 255, 255, 0.08);
-      padding: 2.5%;
-      border-radius: 15px;
-      margin: 2% 0;
-    }
-
-    .trade-detail {
-      display: flex;
-      justify-content: space-between;
-      padding: 1.5% 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .trade-detail:last-child {
-      border-bottom: none;
-    }
-
-    .trade-label {
-      color: #a0a0a0;
-      font-weight: 500;
-    }
-
-    .trade-value {
-      color: #ffd700;
-      font-weight: bold;
-    }
-
-    .summary-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 2%;
-      margin-top: 3%;
-    }
-
-    .summary-item {
-      background: rgba(255, 255, 255, 0.05);
-      padding: 3%;
-      border-radius: 15px;
-      border-left: 4px solid #ffd700;
-    }
-
-    .bullet-list {
-      list-style: none;
-      padding: 0;
-      margin: 2% 0;
-    }
-
-    .bullet-list li {
-      padding: 1.5% 0 1.5% 4%;
-      position: relative;
-      line-height: 1.8;
-      color: #e0e0e0;
-    }
-
-    .bullet-list li:before {
-      content: "✦";
-      position: absolute;
-      left: 0;
-      color: #ffd700;
-      font-weight: bold;
-    }
-
-    .control-panel {
-      position: fixed;
-      top: 20px;
-      right: 20px;
-      z-index: 1000;
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-    }
-
-    .control-btn {
-      background: rgba(255, 215, 0, 0.2);
-      border: 2px solid #ffd700;
-      color: #ffd700;
-      padding: 12px 20px;
-      border-radius: 12px;
-      cursor: pointer;
-      font-weight: bold;
-      font-size: 0.9em;
-      transition: all 0.3s ease;
-      backdrop-filter: blur(10px);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .control-btn:hover {
-      background: rgba(255, 215, 0, 0.4);
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
-    }
-
-    .control-btn:active {
-      transform: translateY(0);
-    }
-
-    .dropdown {
-      position: relative;
-      display: inline-block;
-    }
-
-    .dropdown-content {
-      display: none;
-      position: absolute;
-      right: 0;
-      top: 100%;
-      margin-top: 10px;
-      background: rgba(26, 26, 46, 0.98);
-      border: 2px solid #ffd700;
-      border-radius: 12px;
-      min-width: 200px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
-      backdrop-filter: blur(10px);
-      overflow: hidden;
-      z-index: 1001;
-    }
-
-    .dropdown-content.show {
-      display: block;
-      animation: fadeIn 0.3s ease;
-    }
-
-    @keyframes fadeIn {
-      from {
-        opacity: 0;
-        transform: translateY(-10px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .dropdown-item {
-      padding: 12px 20px;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      border-bottom: 1px solid rgba(255, 215, 0, 0.2);
-    }
-
-    .dropdown-item:last-child {
-      border-bottom: none;
-    }
-
-    .dropdown-item:hover {
-      background: rgba(255, 215, 0, 0.2);
-      color: #ffd700;
-    }
-
-    .dropdown-item.active {
-      background: rgba(255, 215, 0, 0.3);
-      color: #ffd700;
-      font-weight: bold;
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 30px;
-      right: 30px;
-      background: rgba(255, 215, 0, 0.95);
-      color: #1a1a2e;
-      padding: 16px 24px;
-      border-radius: 12px;
-      font-weight: bold;
-      box-shadow: 0 8px 24px rgba(255, 215, 0, 0.4);
-      z-index: 2000;
-      display: none;
-      animation: slideIn 0.3s ease;
-    }
-
-    .toast.show {
-      display: block;
-    }
-
-    @keyframes slideIn {
-      from {
-        opacity: 0;
-        transform: translateX(100px);
-      }
-      to {
-        opacity: 1;
-        transform: translateX(0);
-      }
-    }
-
-    @media print {
-      .control-panel, .toast, .navigation-buttons {
-        display: none !important;
-      }
-      
-      body {
-        background: white !important;
-        color: black !important;
-      }
-      
-      .container {
-        padding-top: 20px !important;
-      }
-      
-      .overview-section, .stat-card, .zone-card, .summary-item, .strategy-box {
-        break-inside: avoid;
-        page-break-inside: avoid;
-      }
-    }
-
-    body.theme-dark {
-      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-      color: #ffffff;
-    }
-
-    body.theme-light {
-      background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
-      color: #1a1a2e;
-    }
-
-    body.theme-light .date,
-    body.theme-light .stat-label,
-    body.theme-light .zone-description,
-    body.theme-light .trade-label {
-      color: #666666;
-    }
-
-    body.theme-light .overview-section,
-    body.theme-light .stat-card,
-    body.theme-light .zone-card,
-    body.theme-light .summary-item {
-      background: rgba(255, 255, 255, 0.8);
-      border-color: rgba(255, 215, 0, 0.5);
-    }
-
-    body.theme-blue {
-      background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
-    }
-
-    body.theme-green {
-      background: linear-gradient(135deg, #1a3a2e 0%, #2d5f4c 100%);
-    }
-
-    body.theme-purple {
-      background: linear-gradient(135deg, #2d1b4e 0%, #4a2c6f 100%);
-    }
-
-    @media (max-width: 1024px) {
-      .container {
-        padding: 3% 3%;
-        padding-top: 80px;
-      }
-
-      h1 {
-        font-size: 1.9em;
-      }
-
-      .section-title {
-        font-size: 1.4em;
-      }
-
-      .stats-grid {
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      }
-
-      .control-panel {
-        top: 10px;
-        right: 10px;
-        gap: 8px;
-      }
-
-      .control-btn {
-        padding: 10px 16px;
-        font-size: 0.85em;
-      }
-
-      .nav-btn {
-        padding: 8px 18px;
-        font-size: 0.9em;
-      }
-    }
-
-    @media (max-width: 768px) {
-      .container {
-        padding: 4% 4%;
-        padding-top: 140px;
-      }
-
-      .gold-icon {
-        font-size: 3em;
-      }
-
-      h1 {
-        font-size: 1.5em;
-        margin: 3% 0 2% 0;
-      }
-
-      .navigation-buttons {
-        flex-direction: column;
-        gap: 10px;
-        margin: 15px 0;
-      }
-
-      .nav-btn {
-        width: 100%;
-        padding: 10px 20px;
-        font-size: 0.9em;
-      }
-
-      .date {
-        font-size: 1em;
-      }
-
-      .section-title {
-        font-size: 1.25em;
-        flex-wrap: wrap;
-      }
-
-      .stats-grid,
-      .zones-container,
-      .summary-grid {
-        grid-template-columns: 1fr;
-        gap: 3%;
-      }
-
-      .stat-card {
-        padding: 4%;
-      }
-
-      .stat-icon {
-        font-size: 1.8em;
-      }
-
-      .stat-value {
-        font-size: 1.3em;
-      }
-
-      .highlight-box {
-        padding: 4%;
-        font-size: 0.95em;
-      }
-
-      .zone-card {
-        padding: 4%;
-      }
-
-      .zone-title {
-        font-size: 1.2em;
-      }
-
-      .zone-price {
-        font-size: 1.15em;
-      }
-
-      .strategy-main {
-        font-size: 1.2em;
-      }
-
-      .trade-plan {
-        padding: 4%;
-      }
-
-      .trade-detail {
-        flex-direction: column;
-        gap: 5px;
-        padding: 3% 0;
-      }
-
-      .trade-value {
-        font-size: 1.1em;
-      }
-
-      .bullet-list li {
-        font-size: 0.95em;
-        padding: 2% 0 2% 6%;
-      }
-
-      .summary-item {
-        padding: 4%;
-      }
-
-      .control-panel {
-        top: 10px;
-        right: 10px;
-        left: 10px;
-        gap: 8px;
-      }
-
-      .control-btn {
-        padding: 10px 14px;
-        font-size: 0.8em;
-        flex: 1;
-        min-width: 120px;
-        justify-content: center;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .container {
-        padding: 5% 4%;
-        padding-top: 160px;
-      }
-
-      .gold-icon {
-        font-size: 2.5em;
-      }
-
-      h1 {
-        font-size: 1.3em;
-      }
-
-      .date {
-        font-size: 0.9em;
-      }
-
-      .section-title {
-        font-size: 1.15em;
-      }
-
-      .header {
-        padding: 5% 3%;
-      }
-
-      .overview-section {
-        padding: 5%;
-      }
-
-      .strategy-box {
-        padding: 5%;
-      }
-
-      .stat-value {
-        font-size: 1.2em;
-      }
-
-      .zone-price {
-        font-size: 1.1em;
-      }
-
-      .strategy-main {
-        font-size: 1.1em;
-      }
-
-      .control-btn {
-        padding: 8px 12px;
-        font-size: 0.75em;
-        min-width: 100px;
-      }
-
-      .nav-btn {
-        padding: 8px 16px;
-        font-size: 0.85em;
-      }
-    }
-  
-    /* ---------- Weekly report components ---------- */
     *,
     *::before,
     *::after {
       box-sizing: border-box;
     }
 
-    .section-sub {
-      font-size: 0.62em;
-      font-weight: 500;
-      color: #a0a0a0;
-      margin-left: 6px;
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
     }
 
-    .sub-title {
-      font-size: 1.25em;
-      color: #ffd700;
-      margin: 3% 0 1.5%;
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background: var(--cream);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    /* ============ Header ============ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: var(--navy);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      box-shadow: 0 10px 30px rgba(5, 15, 30, 0.25);
+    }
+
+    .site-header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 11px 24px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      flex: 0 0 auto;
+      border: 0;
+      background: none;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 42px;
+      flex: 0 0 auto;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.12;
+      font-family: var(--font-display);
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-align: left;
+    }
+
+    .brand-text b {
+      color: #ffffff;
+      font-size: 0.92rem;
+    }
+
+    .brand-text span {
+      color: var(--gold-2);
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+    }
+
+    .main-nav {
+      flex: 1 1 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .nav-link {
+      appearance: none;
+      border: 0;
+      background: none;
+      color: #c7d3e3;
+      font: 600 0.82rem/1.25 var(--font-body);
+      padding: 10px 9px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+      position: relative;
+      transition: color 0.2s ease, background 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-link.active {
+      color: #ffffff;
+    }
+
+    .nav-link.active::after {
+      content: "";
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 2px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--gold-2);
+    }
+
+    .header-actions {
+      flex: 0 0 auto;
       display: flex;
       align-items: center;
       gap: 8px;
-      flex-wrap: wrap;
     }
 
-    .text-muted {
-      color: #b8b8b8;
-      font-size: 0.92em;
-      line-height: 1.7;
-    }
-
-    .highlight-box p {
-      margin: 0;
-      line-height: 1.8;
-    }
-
-    .highlight-box strong,
-    .callout strong {
-      color: #ffd700;
-    }
-
-    .news-grid,
-    .day-grid {
-      display: grid;
-      gap: 2%;
-      margin: 2% 0;
-    }
-
-    .news-grid {
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    }
-
-    .day-grid {
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    }
-
-    .news-card,
-    .day-card,
-    .macro-card {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 215, 0, 0.2);
-      border-radius: 15px;
-      padding: 3%;
-      line-height: 1.7;
-    }
-
-    .news-card h3 {
-      margin: 0 0 2%;
-      font-size: 1.12em;
-      color: #ffd700;
-    }
-
-    .news-card p,
-    .day-card p {
-      margin: 0 0 2%;
-    }
-
-    .news-impact {
-      background: rgba(255, 215, 0, 0.08);
-      border-left: 3px solid #ffd700;
-      padding: 8px 12px;
-      border-radius: 8px;
-      font-size: 0.92em;
-      color: #e0e0e0;
-      margin-top: 2%;
-      line-height: 1.7;
-    }
-
-    .news-impact strong {
-      color: #ffd700;
-    }
-
-    .tag {
-      display: inline-block;
-      font-size: 0.78em;
-      font-weight: 700;
-      padding: 2px 10px;
-      border-radius: 999px;
-      border: 1px solid currentColor;
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      color: #e7eef8;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 9px;
+      padding: 9px 14px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
       white-space: nowrap;
+      transition: all 0.2s ease;
     }
 
-    .tag-bear {
-      color: #f87171;
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.5);
     }
 
-    .tag-bull {
-      color: #4ade80;
-    }
-
-    .tag-neutral {
-      color: #facc15;
-    }
-
-    .macro-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 2%;
-      margin: 2% 0;
-    }
-
-    .macro-card .macro-label {
-      color: #a0a0a0;
-      font-size: 0.85em;
-      margin-bottom: 4px;
-    }
-
-    .macro-card .macro-value {
-      color: #ffd700;
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, #f0d27a 0%, #c59a2b 100%);
+      color: #241a05;
+      border: 0;
+      border-radius: 9px;
+      padding: 10px 16px;
+      font-size: 0.8rem;
       font-weight: 700;
-      font-size: 1.2em;
-      margin-bottom: 4px;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 8px 18px rgba(197, 154, 43, 0.28);
+      transition: transform 0.2s ease, filter 0.2s ease;
     }
 
-    .macro-card .macro-note {
-      font-size: 0.88em;
-      color: #d0d0d0;
-      line-height: 1.6;
+    .btn-gold:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
     }
 
-    /* ---------- Asset category pages ---------- */
+    .nav-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--gold-2);
+      font-size: 1.15rem;
+      cursor: pointer;
+    }
+
+    /* ============ Layout ============ */
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px 12px;
+    }
+
     .page-view {
       animation: pageFadeIn 0.35s ease;
     }
@@ -846,607 +269,1846 @@
       }
     }
 
-    .category-nav {
+    /* ============ Home hero ============ */
+    .home-hero {
       display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      gap: 8px;
-      margin: 0 0 3%;
-      padding: 14px 16px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 215, 0, 0.2);
-      border-radius: 20px;
-    }
-
-    .category-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-      padding: 7px 13px;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 215, 0, 0.4);
-      background: rgba(255, 215, 0, 0.08);
-      color: #ffe066;
-      cursor: pointer;
-      font-family: inherit;
-      font-size: 0.86em;
-      font-weight: 600;
-      line-height: 1.4;
-      transition: all 0.25s ease;
-      white-space: nowrap;
-    }
-
-    .category-link:hover,
-    .category-link.active {
-      background: rgba(255, 215, 0, 0.3);
-      color: #ffd700;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(255, 215, 0, 0.25);
-    }
-
-    .asset-banner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
-      gap: 14px;
-      margin: 0 0 2.5%;
-      padding: 2.2% 3%;
-      border-radius: 20px;
-      border: 2px solid rgba(255, 215, 0, 0.45);
-      background: linear-gradient(135deg, rgba(255, 215, 0, 0.16) 0%, rgba(255, 215, 0, 0.04) 100%);
+      gap: 24px;
+      flex-wrap: wrap;
+      padding: 42px 0 26px;
     }
 
-    .asset-group > .asset-banner {
-      margin-top: 1%;
-    }
-
-    .asset-banner-main {
-      flex: 1 1 320px;
+    .home-hero-copy {
+      flex: 1 1 560px;
       min-width: 0;
     }
 
-    .asset-id {
-      font-size: 0.78em;
-      letter-spacing: 0.06em;
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold);
+      font: 700 0.72rem/1 var(--font-display);
+      letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: #a0a0a0;
-      font-weight: 700;
+      margin-bottom: 14px;
     }
 
-    .asset-banner h2 {
-      margin: 4px 0 6px;
-      font-size: 1.6em;
-      color: #ffd700;
+    .eyebrow::before {
+      content: "";
+      width: 36px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold));
+    }
+
+    .home-hero h1 {
+      margin: 0 0 14px;
+      font: 900 clamp(2.3rem, 5vw, 4.05rem) / 1.02 var(--font-display);
+      letter-spacing: 0.005em;
+      color: var(--navy);
+    }
+
+    .home-hero h1 .gold {
+      background: linear-gradient(135deg, #b48724 0%, #e7c45f 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .home-hero-sub {
+      margin: 0;
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 1.02rem;
+      line-height: 1.85;
+    }
+
+    .hero-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      color: var(--navy);
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(10, 26, 48, 0.04);
+      transition: all 0.2s ease;
+    }
+
+    .tool-btn:hover {
+      border-color: rgba(197, 154, 43, 0.6);
+      color: var(--gold-deep);
+      transform: translateY(-1px);
+    }
+
+    .update-chip {
+      flex: 0 0 auto;
+      margin-top: 48px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 12px 18px 12px 14px;
+      box-shadow: var(--shadow);
+      min-width: 248px;
+    }
+
+    .update-chip-icon {
+      width: 44px;
+      height: 44px;
+      flex: 0 0 auto;
+      border-radius: 12px;
+      background: var(--navy);
+      color: var(--gold-2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .update-chip-icon svg {
+      width: 21px;
+      height: 21px;
+    }
+
+    .update-chip-label {
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.9rem;
+      line-height: 1.35;
+    }
+
+    .update-chip-time {
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.4;
+    }
+
+    /* ============ Featured grid ============ */
+    .featured-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.58fr) minmax(0, 1fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .feature-main {
+      position: relative;
+      min-height: 540px;
+      border-radius: 24px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 30px;
+      color: #ffffff;
+      background: #0a1a30 url("assets/images/gold-bars.jpg") center / cover no-repeat;
+      box-shadow: var(--shadow-2);
+    }
+
+    .feature-main::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(7, 18, 35, 0.1) 0%, rgba(7, 18, 35, 0.35) 42%, rgba(7, 18, 35, 0.93) 100%);
+      z-index: 0;
+    }
+
+    .feature-main > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .feature-badges {
+      position: absolute;
+      top: 24px;
+      left: 24px;
+      right: 24px;
       display: flex;
       align-items: center;
       flex-wrap: wrap;
       gap: 10px;
-      line-height: 1.35;
+      z-index: 2;
+    }
+
+    .badge-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, #eccf7c 0%, #c89f33 100%);
+      color: #2a1e05;
+      font: 800 0.63rem/1 var(--font-display);
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      padding: 8px 12px;
+      border-radius: 7px;
+      white-space: nowrap;
+    }
+
+    .feature-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 0.8rem;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .feature-meta svg,
+    .card-meta svg {
+      width: 14px;
+      height: 14px;
+      flex: 0 0 auto;
+    }
+
+    .feature-body h2 {
+      margin: 0 0 10px;
+      font: 700 clamp(1.45rem, 2.6vw, 2.15rem) / 1.38 var(--font-head);
+      color: #ffffff;
+      max-width: 640px;
+      text-wrap: balance;
+    }
+
+    .feature-body p {
+      margin: 0 0 20px;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      max-width: 640px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .feature-foot {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px 18px;
+    }
+
+    .btn-feature {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #f0d27a 0%, #c59a2b 100%);
+      color: #241a05;
+      border: 0;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(197, 154, 43, 0.3);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-feature:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
+    }
+
+    .feature-spot {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 0.82rem;
+    }
+
+    .feature-spot b {
+      color: var(--gold-2);
+      font-weight: 700;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #34d399;
+      box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.2);
+      flex: 0 0 auto;
+    }
+
+    .side-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    .news-card-sm {
+      flex: 1 1 0;
+      display: grid;
+      grid-template-columns: 136px minmax(0, 1fr);
+      gap: 14px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 12px;
+      box-shadow: var(--shadow);
+      text-decoration: none;
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      min-width: 0;
+    }
+
+    .news-card-sm:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-2);
+      border-color: rgba(197, 154, 43, 0.5);
+    }
+
+    .news-thumb {
+      width: 100%;
+      height: 100%;
+      min-height: 122px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--navy);
+    }
+
+    .news-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .news-card-sm-body {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-width: 0;
+      padding: 2px 2px 2px 0;
+    }
+
+    .card-topline {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px 8px;
+    }
+
+    .card-badge {
+      display: inline-block;
+      background: var(--gold-3);
+      color: var(--gold-deep);
+      font: 800 0.56rem/1 var(--font-display);
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      padding: 5px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .card-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--muted);
+      font-size: 0.73rem;
+      white-space: nowrap;
+    }
+
+    .news-card-sm h3 {
+      margin: 1px 0 1px;
+      font: 700 0.97rem/1.42 var(--font-head);
+      color: var(--navy);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .news-card-sm p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.58;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-link {
+      margin-top: auto;
+      padding-top: 4px;
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.78rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* ============ Category directory on home ============ */
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin: 34px 0 14px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font: 700 1.38rem/1.35 var(--font-head);
+      color: var(--navy);
+    }
+
+    .section-head p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .section-head .mini-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gold);
+      font: 700 0.68rem/1 var(--font-display);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+
+    .cat-card {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      text-decoration: none;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      min-width: 0;
+    }
+
+    .cat-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(197, 154, 43, 0.55);
+      box-shadow: var(--shadow-2);
+    }
+
+    .cat-ico {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--navy);
+      color: var(--gold-2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font: 800 0.78rem/1 var(--font-display);
+      letter-spacing: 0.04em;
+      margin-bottom: 5px;
+    }
+
+    .cat-card b {
+      color: var(--navy);
+      font: 700 0.98rem/1.4 var(--font-head);
+    }
+
+    .cat-card span {
+      color: var(--muted);
+      font-size: 0.83rem;
+      line-height: 1.6;
+    }
+
+    .cat-card em {
+      margin-top: auto;
+      padding-top: 8px;
+      font-style: normal;
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .cat-card em small {
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* ============ Generic page head (gold page) ============ */
+    .page-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 22px;
+      flex-wrap: wrap;
+      padding: 36px 0 22px;
+    }
+
+    .page-head-main {
+      flex: 1 1 460px;
+      min-width: 0;
+    }
+
+    .page-title {
+      margin: 0 0 8px;
+      font: 700 clamp(1.7rem, 3.2vw, 2.3rem) / 1.3 var(--font-head);
+      color: var(--navy);
+    }
+
+    .page-desc {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      max-width: 700px;
+    }
+
+    .date-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .date-line .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      margin-right: 2px;
+    }
+
+    .page-head-side {
+      flex: 0 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .navigation-buttons {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav-btn {
+      appearance: none;
+      background: #ffffff;
+      border: 1px solid var(--line-2);
+      color: var(--navy);
+      padding: 9px 15px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 3px 10px rgba(10, 26, 48, 0.04);
+      transition: all 0.2s ease;
+    }
+
+    .nav-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold-deep);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px rgba(197, 154, 43, 0.18);
+    }
+
+    /* ============ Section wrappers ============ */
+    .overview-section,
+    .asset-section {
+      margin: 0 0 22px;
+      padding: 0;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 14px;
+      padding: 0 0 0 14px;
+      position: relative;
+      font: 700 1.42rem/1.35 var(--font-head);
+      color: var(--navy);
+    }
+
+    .section-title::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.28em;
+      bottom: 0.28em;
+      width: 4px;
+      border-radius: 4px;
+      background: linear-gradient(180deg, var(--gold-2), var(--gold));
+    }
+
+    .section-sub {
+      display: inline-flex;
+      align-items: center;
+      font: 700 0.66rem/1.2 var(--font-head);
+      color: var(--gold-deep);
+      background: var(--gold-3);
+      border-radius: 999px;
+      padding: 5px 11px;
+      white-space: nowrap;
+      letter-spacing: 0.01em;
+    }
+
+    .sub-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 26px 0 12px;
+      font: 700 1.1rem/1.4 var(--font-head);
+      color: var(--navy);
+    }
+
+    .highlight-box {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--gold);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 0 0 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .highlight-box p {
+      margin: 0;
+      color: #344255;
+      line-height: 1.85;
+      font-size: 0.96rem;
+    }
+
+    .highlight-box strong {
+      color: var(--navy);
+    }
+
+    /* ============ News / macro cards ============ */
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+      margin: 0 0 14px;
+    }
+
+    .news-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      line-height: 1.72;
+      box-shadow: var(--shadow);
+    }
+
+    .news-card h3 {
+      margin: 0 0 8px;
+      font: 700 1rem/1.45 var(--font-head);
+      color: var(--navy);
+    }
+
+    .news-card p {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.78;
+    }
+
+    .news-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .news-impact {
+      background: #fbf6e7;
+      border-left: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-top: 10px;
+      color: #4b5868;
+      font-size: 0.85rem;
+      line-height: 1.72;
+    }
+
+    .news-impact strong {
+      color: var(--gold-deep);
+    }
+
+    .macro-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+      gap: 12px;
+      margin: 0 0 16px;
+    }
+
+    .macro-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+      line-height: 1.65;
+    }
+
+    .macro-label {
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .macro-value {
+      color: var(--navy);
+      font: 800 1.22rem/1.3 var(--font-display);
+      margin-bottom: 4px;
+    }
+
+    .macro-note {
+      color: var(--muted);
+      font-size: 0.8rem;
+      line-height: 1.68;
+    }
+
+    /* ============ Bullet lists ============ */
+    .bullet-list {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding: 10px 14px 10px 36px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      color: #344255;
+      font-size: 0.92rem;
+      line-height: 1.75;
+      box-shadow: 0 4px 12px rgba(10, 26, 48, 0.03);
+    }
+
+    .bullet-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 14px;
+      top: 9px;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .bullet-list strong {
+      color: var(--navy);
+    }
+
+    /* ============ Callout ============ */
+    .callout {
+      background: linear-gradient(135deg, #fffbf1 0%, #ffffff 100%);
+      border: 1px solid #ecd9a8;
+      border-left: 4px solid var(--gold);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      color: #465469;
+      font-size: 0.92rem;
+      line-height: 1.82;
+      box-shadow: var(--shadow);
+    }
+
+    .callout strong {
+      color: var(--navy);
+    }
+
+    /* ============ Asset pages (silver / bitcoin / oil) ============ */
+    .asset-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin: 0 0 16px;
+      padding: 20px 22px;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--gold);
+      box-shadow: var(--shadow);
+    }
+
+    .asset-banner-main {
+      flex: 1 1 380px;
+      min-width: 0;
+    }
+
+    .asset-id {
+      color: var(--gold-deep);
+      font: 700 0.72rem/1.4 var(--font-head);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .asset-banner h2 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 0 0 6px;
+      font: 700 1.5rem/1.35 var(--font-head);
+      color: var(--navy);
     }
 
     .asset-desc {
       margin: 0;
-      color: #d0d0d0;
-      line-height: 1.7;
-      font-size: 0.95em;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.8;
+      max-width: 760px;
     }
 
     .asset-price-box {
       flex: 0 0 auto;
       text-align: right;
-      padding: 10px 16px;
+      padding: 11px 17px;
       border-radius: 14px;
-      background: rgba(0, 0, 0, 0.22);
-      border: 1px solid rgba(255, 215, 0, 0.25);
+      background: var(--navy);
+      color: #ffffff;
+      box-shadow: 0 10px 24px rgba(10, 26, 48, 0.2);
     }
 
     .asset-price-label {
-      font-size: 0.78em;
-      color: #a0a0a0;
+      color: #b8c5d8;
+      font-size: 0.72rem;
       margin-bottom: 2px;
     }
 
     .asset-price-value {
-      font-size: 1.25em;
-      font-weight: 700;
-      color: #ffffff;
+      color: var(--gold-2);
+      font: 800 1.22rem/1.25 var(--font-display);
       white-space: nowrap;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 0;
+      white-space: nowrap;
+      line-height: 1.4;
+      font-family: var(--font-head);
+    }
+
+    .tag-neutral {
+      background: var(--amber-soft);
+      color: #8a6508;
+    }
+
+    .tag-bear {
+      background: var(--red-soft);
+      color: var(--red);
+    }
+
+    .tag-bull {
+      background: var(--green-soft);
+      color: var(--green);
     }
 
     .asset-body-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 2%;
-      margin: 2% 0;
+      gap: 14px;
+      margin: 0 0 16px;
     }
 
     .asset-info-card {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 215, 0, 0.2);
-      border-radius: 15px;
-      padding: 3%;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
       line-height: 1.75;
+      box-shadow: 0 4px 12px rgba(10, 26, 48, 0.03);
     }
 
     .asset-info-card h4 {
-      margin: 0 0 6px;
-      color: #ffd700;
-      font-size: 1em;
       display: flex;
       align-items: center;
       gap: 6px;
+      margin: 0 0 6px;
+      color: var(--navy);
+      font: 700 0.95rem/1.4 var(--font-head);
     }
 
     .asset-info-card p {
       margin: 0;
-      color: #d8d8d8;
-      font-size: 0.93em;
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.78;
     }
 
     .asset-outlook-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 2%;
-      margin-top: 2%;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
     }
 
     .asset-outlook-grid .callout {
       margin: 0;
       height: 100%;
+      color: #465469;
+      font-size: 0.9rem;
     }
 
-    .asset-section .zones-container {
-      margin-bottom: 0;
+    /* ============ Zones ============ */
+    .zones-container {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 0 0 16px;
     }
 
-    .day-card .day-name {
-      font-weight: 700;
-      color: #ffd700;
-      margin-bottom: 4px;
+    .zone-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .zone-card.support {
+      border-top: 4px solid #16a34a;
+    }
+
+    .zone-card.resistance {
+      border-top: 4px solid #dc2626;
+    }
+
+    .zone-title {
       display: flex;
-      justify-content: space-between;
       align-items: center;
       gap: 8px;
+      margin-bottom: 12px;
+      font: 700 1.05rem/1.4 var(--font-head);
+      color: var(--navy);
+    }
+
+    .zone-card.support .zone-title {
+      color: var(--green);
+    }
+
+    .zone-card.resistance .zone-title {
+      color: var(--red);
+    }
+
+    .zone-level {
+      background: #faf8f3;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 11px 14px;
+      margin-top: 10px;
+    }
+
+    .zone-level:first-of-type {
+      margin-top: 0;
+    }
+
+    .zone-price {
+      color: var(--navy);
+      font: 800 1.02rem/1.4 var(--font-display);
+      margin-bottom: 2px;
+    }
+
+    .zone-description {
+      color: var(--muted);
+      font-size: 0.84rem;
+      line-height: 1.65;
+    }
+
+    /* ============ Strategy (dark highlight block) ============ */
+    .strategy-box {
+      position: relative;
+      overflow: hidden;
+      margin: 0 0 22px;
+      padding: 24px;
+      border-radius: 20px;
+      background:
+        radial-gradient(560px 240px at 100% 0%, rgba(226, 189, 85, 0.18), transparent 65%),
+        linear-gradient(145deg, #0d2340 0%, #081728 100%);
+      border: 1px solid rgba(226, 189, 85, 0.22);
+      box-shadow: var(--shadow-2);
+      color: #ffffff;
+    }
+
+    .strategy-box .section-title {
+      color: #ffffff;
+    }
+
+    .strategy-box .section-title::before {
+      background: linear-gradient(180deg, #f1d27a, #c59a2b);
+    }
+
+    .strategy-main {
+      margin: 0 0 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(226, 189, 85, 0.28);
+      color: var(--gold-2);
+      font: 700 1.15rem/1.55 var(--font-head);
+      text-align: center;
+    }
+
+    .trade-plan {
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 4px 16px;
+      margin: 0 0 14px;
+    }
+
+    .trade-detail {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 18px;
       flex-wrap: wrap;
+      padding: 11px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
     }
 
-    .day-card .day-name > span:not(.tag) {
-      font-size: 0.8em;
+    .trade-detail:last-child {
+      border-bottom: 0;
+    }
+
+    .trade-label {
+      color: #c7d3e3;
+      font-size: 0.86rem;
       font-weight: 500;
-      color: #a0a0a0;
     }
 
-    .day-card ul {
-      margin: 4px 0 0;
-      padding-left: 18px;
-      font-size: 0.9em;
+    .trade-value {
+      color: var(--gold-2);
+      font-weight: 700;
+      font-size: 0.94rem;
+      text-align: right;
+      font-family: var(--font-head);
+    }
+
+    .strategy-box .highlight-box {
+      margin: 0;
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-left: 3px solid var(--gold-2);
+      box-shadow: none;
+    }
+
+    .strategy-box .highlight-box p {
+      color: #dbe4ef;
+      font-size: 0.9rem;
+      line-height: 1.8;
+    }
+
+    /* ============ Summary grid / stats / day cards ============ */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin: 0;
+    }
+
+    .summary-item {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--gold);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .summary-item strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--navy);
+      font: 700 0.95rem/1.4 var(--font-head);
+    }
+
+    .summary-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.87rem;
+      line-height: 1.72;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin: 0 0 16px;
+    }
+
+    .stat-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: #fbf4e2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .stat-label {
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .stat-value {
+      color: var(--navy);
+      font: 800 1.13rem/1.4 var(--font-head);
+    }
+
+    .day-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin: 0 0 16px;
+    }
+
+    .day-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: var(--shadow);
       line-height: 1.7;
     }
 
-    .callout {
-      background: rgba(255, 215, 0, 0.08);
-      border: 1px solid rgba(255, 215, 0, 0.3);
-      border-left: 4px solid #ffd700;
-      border-radius: 12px;
-      padding: 2.5%;
-      margin: 2% 0;
-      line-height: 1.8;
+    .day-name {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      margin-bottom: 8px;
+      color: var(--navy);
+      font: 700 0.95rem/1.4 var(--font-head);
+    }
+
+    .day-name > span:not(.tag) {
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 500;
+    }
+
+    .day-card ul {
+      margin: 0;
+      padding-left: 18px;
+      color: #465469;
+      font-size: 0.88rem;
+      line-height: 1.75;
+    }
+
+    .day-card li::marker {
+      color: var(--gold);
+    }
+
+    .day-card strong {
+      color: var(--navy);
+    }
+
+    /* ============ Table / pills ============ */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 0 0 16px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .stock-table {
+      width: 100%;
+      min-width: 680px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    .stock-table th {
+      background: #fbf4e2;
+      color: var(--gold-deep);
+      text-align: left;
+      padding: 12px 16px;
+      font: 700 0.8rem/1.4 var(--font-head);
+      white-space: nowrap;
+    }
+
+    .stock-table td {
+      padding: 13px 16px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.72;
+      color: #344255;
+    }
+
+    .stock-table td:first-child {
+      color: var(--gold-deep);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .stock-table .ticker {
+      color: var(--navy);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .stock-table .brokers {
+      color: var(--muted);
+      font-size: 0.86rem;
+      min-width: 150px;
     }
 
     .pill-row {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin: 1.5% 0;
+      margin: 10px 0 16px;
     }
 
     .pill {
-      background: rgba(255, 215, 0, 0.1);
-      border: 1px solid rgba(255, 215, 0, 0.35);
-      color: #ffe066;
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 0.85em;
-    }
-
-    .stock-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 2%;
-      margin-top: 2%;
-    }
-
-    .stock-card {
-      display: flex;
-      gap: 12px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 215, 0, 0.2);
-      border-radius: 15px;
-      padding: 3%;
-      line-height: 1.65;
-    }
-
-    .stock-rank {
-      width: 32px;
-      height: 32px;
-      flex: 0 0 32px;
-      border-radius: 50%;
-      background: rgba(255, 215, 0, 0.18);
-      border: 1px solid rgba(255, 215, 0, 0.5);
-      color: #ffd700;
-      font-weight: 700;
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      justify-content: center;
-      font-size: 0.9em;
+      gap: 5px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 14px;
+      color: #3d4c5f;
+      font-size: 0.82rem;
+      font-weight: 500;
+      box-shadow: 0 3px 10px rgba(10, 26, 48, 0.035);
     }
 
-    .stock-info h4 {
-      margin: 0 0 4px;
-      font-size: 1.02em;
-      color: #ffffff;
-    }
-
-    .stock-info h4 span {
-      color: #ffd700;
-      font-weight: 700;
-    }
-
-    .stock-info p {
-      margin: 0;
-      font-size: 0.9em;
-      color: #d0d0d0;
-      line-height: 1.7;
-    }
-
-    .table-wrap {
-      overflow-x: auto;
-      margin: 2% 0;
-      border-radius: 12px;
-      border: 1px solid rgba(255, 215, 0, 0.2);
-      -webkit-overflow-scrolling: touch;
-    }
-
-    .stock-table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 760px;
-      font-size: 0.92em;
-    }
-
-    .stock-table th {
-      background: rgba(255, 215, 0, 0.12);
-      color: #ffd700;
-      text-align: left;
-      padding: 12px 14px;
-      font-size: 0.95em;
-      white-space: nowrap;
-    }
-
-    .stock-table td {
-      padding: 12px 14px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      vertical-align: top;
-      line-height: 1.65;
-    }
-
-    .stock-table td:first-child {
-      color: #ffd700;
-      font-weight: 700;
-      text-align: center;
-      white-space: nowrap;
-    }
-
-    .stock-table .ticker {
-      color: #ffd700;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .stock-table .brokers {
-      color: #b8b8b8;
-      font-size: 0.92em;
-      min-width: 150px;
-    }
-
+    /* ============ Footer / disclaimer ============ */
     .disclaimer {
-      font-size: 0.85em;
-      color: #a0a0a0;
-      line-height: 1.8;
+      margin: 28px 0 22px;
+      padding: 18px 22px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      color: var(--muted);
+      font-size: 0.8rem;
+      line-height: 1.85;
       text-align: center;
-      padding: 2% 4% 4%;
-      border-top: 1px dashed rgba(255, 215, 0, 0.25);
-      margin-top: 3%;
     }
 
     .disclaimer p {
-      margin: 0 0 6px;
+      margin: 0 0 4px;
+    }
+
+    .disclaimer p:last-child {
+      margin-bottom: 0;
     }
 
     .disclaimer strong {
-      color: #d9d9d9;
+      color: var(--navy);
     }
 
-    /* ---------- Light theme refinements ---------- */
-    body.theme-light .overview-section,
-    body.theme-light .stat-card,
-    body.theme-light .summary-item,
-    body.theme-light .news-card,
-    body.theme-light .asset-info-card,
-    body.theme-light .day-card,
-    body.theme-light .macro-card,
-    body.theme-light .stock-card {
-      background: rgba(255, 255, 255, 0.85);
-      border-color: rgba(180, 140, 0, 0.35);
+    .site-footer {
+      margin-top: 34px;
+      background: var(--navy);
+      color: #b9c6d8;
+      border-radius: 24px 24px 0 0;
+      overflow: hidden;
     }
 
-    body.theme-light .zone-card.support {
-      border-color: #16a34a;
-      background: rgba(22, 163, 74, 0.08);
+    .footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 26px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px 24px;
+      flex-wrap: wrap;
     }
 
-    body.theme-light .zone-card.resistance {
-      border-color: #dc2626;
-      background: rgba(220, 38, 38, 0.08);
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #ffffff;
+      font: 800 0.86rem/1.2 var(--font-display);
+      letter-spacing: 0.08em;
     }
 
-    body.theme-light .bullet-list li,
-    body.theme-light .zone-description,
-    body.theme-light .asset-desc,
-    body.theme-light .asset-info-card p,
-    body.theme-light .macro-note,
-    body.theme-light .stock-info p,
-    body.theme-light .news-impact,
-    body.theme-light .day-card ul,
-    body.theme-light .trade-value,
-    body.theme-light .text-muted,
-    body.theme-light .news-card p,
-    body.theme-light .day-card p {
-      color: #333333;
+    .footer-brand small {
+      display: block;
+      margin-top: 3px;
+      color: var(--gold-2);
+      font-size: 0.66rem;
+      letter-spacing: 0.14em;
     }
 
-    body.theme-light h1 {
-      background: linear-gradient(135deg, #7a5c00 0%, #b8860b 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
+    .footer-note {
+      font-size: 0.78rem;
+      line-height: 1.7;
+      color: #9fb0c6;
+      max-width: 520px;
     }
 
-    body.theme-light .section-title,
-    body.theme-light .sub-title,
-    body.theme-light .stat-value,
-    body.theme-light .zone-price,
-    body.theme-light .strategy-main,
-    body.theme-light .asset-banner h2,
-    body.theme-light .asset-info-card h4,
-    body.theme-light .macro-value,
-    body.theme-light .stock-info h4 span,
-    body.theme-light .stock-table .ticker,
-    body.theme-light .stock-table td:first-child,
-    body.theme-light .news-card h3,
-    body.theme-light .highlight-box strong,
-    body.theme-light .callout strong,
-    body.theme-light .news-impact strong {
-      color: #8a6a00;
+    .footer-copy {
+      font-size: 0.78rem;
+      color: #8ea0b8;
+      white-space: nowrap;
     }
 
-    body.theme-light .asset-price-value,
-    body.theme-light .stock-info h4 {
-      color: #1a1a2e;
+    /* ============ Toast ============ */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translate(-50%, 16px);
+      z-index: 3000;
+      background: var(--navy);
+      color: #ffffff;
+      border: 1px solid rgba(226, 189, 85, 0.45);
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 14px 34px rgba(6, 17, 33, 0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      max-width: calc(100vw - 32px);
+      text-align: center;
     }
 
-    body.theme-light .stock-table th {
-      color: #8a6a00;
-      background: rgba(180, 140, 0, 0.12);
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
     }
 
-    body.theme-light .stock-table td {
-      border-top-color: rgba(0, 0, 0, 0.08);
+    /* ============ Responsive ============ */
+    @media (max-width: 1180px) {
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .brand {
+        margin-right: auto;
+      }
+
+      .main-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 2px;
+        padding: 10px 18px 16px;
+        background: var(--navy);
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        border-bottom: 1px solid rgba(226, 189, 85, 0.28);
+        box-shadow: 0 20px 30px rgba(4, 13, 26, 0.35);
+      }
+
+      .main-nav.open {
+        display: flex;
+      }
+
+      .nav-link {
+        text-align: left;
+        padding: 12px 12px;
+        font-size: 0.95rem;
+      }
+
+      .nav-link.active {
+        background: rgba(226, 189, 85, 0.12);
+        color: var(--gold-2);
+      }
+
+      .nav-link.active::after {
+        display: none;
+      }
     }
 
-    body.theme-light .stock-table .brokers,
-    body.theme-light .day-card .day-name > span:not(.tag),
-    body.theme-light .section-sub {
-      color: #555555;
+    @media (max-width: 1024px) {
+      .featured-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .feature-main {
+        min-height: 500px;
+      }
+
+      .side-stack {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .news-card-sm {
+        grid-template-columns: 1fr;
+        padding: 12px;
+      }
+
+      .news-thumb {
+        height: 138px;
+        min-height: 0;
+      }
+
+      .side-stack .news-card-sm h3 {
+        font-size: 0.94rem;
+      }
+
+      .side-stack .news-card-sm p {
+        -webkit-line-clamp: 3;
+      }
     }
 
-    body.theme-light .category-nav {
-      background: rgba(255, 255, 255, 0.7);
-      border-color: rgba(180, 140, 0, 0.3);
-    }
+    @media (max-width: 900px) {
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
 
-    body.theme-light .category-link {
-      color: #7a5c00;
-      border-color: rgba(180, 140, 0, 0.45);
-      background: rgba(255, 215, 0, 0.14);
-    }
+      .asset-body-grid,
+      .zones-container,
+      .asset-outlook-grid {
+        grid-template-columns: 1fr;
+      }
 
-    body.theme-light .category-link:hover,
-    body.theme-light .category-link.active {
-      background: rgba(255, 215, 0, 0.35);
-      color: #5c4500;
-    }
+      .summary-grid,
+      .day-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
 
-    body.theme-light .asset-banner {
-      background: linear-gradient(135deg, rgba(255, 215, 0, 0.18) 0%, rgba(255, 255, 255, 0.65) 100%);
-      border-color: rgba(180, 140, 0, 0.45);
-    }
+      .page-head-side {
+        align-items: flex-start;
+      }
 
-    body.theme-light .asset-id,
-    body.theme-light .asset-price-label {
-      color: #666666;
-    }
-
-    body.theme-light .asset-price-box {
-      background: rgba(255, 255, 255, 0.8);
-      border-color: rgba(180, 140, 0, 0.3);
-    }
-
-    body.theme-light .tag-bear {
-      color: #b91c1c;
-    }
-
-    body.theme-light .tag-bull {
-      color: #15803d;
-    }
-
-    body.theme-light .tag-neutral {
-      color: #a16207;
-    }
-
-    body.theme-light .pill {
-      color: #8a6a00;
-      background: rgba(180, 140, 0, 0.1);
-      border-color: rgba(180, 140, 0, 0.4);
-    }
-
-    body.theme-light .disclaimer {
-      color: #555555;
-      border-top-color: rgba(180, 140, 0, 0.35);
-    }
-
-    body.theme-light .disclaimer strong {
-      color: #333333;
-    }
-
-    body.theme-light .control-btn,
-    body.theme-light .nav-btn {
-      color: #8a6a00;
-      border-color: #b8960a;
-      background: rgba(255, 255, 255, 0.75);
-    }
-
-    body.theme-light .control-btn:hover,
-    body.theme-light .nav-btn:hover {
-      background: rgba(255, 215, 0, 0.35);
-    }
-
-    body.theme-light .dropdown-content {
-      background: rgba(255, 255, 255, 0.98);
-      border-color: #b8960a;
-    }
-
-    body.theme-light .dropdown-item {
-      color: #1a1a2e;
-      border-bottom-color: rgba(180, 140, 0, 0.2);
-    }
-
-    body.theme-light .dropdown-item:hover,
-    body.theme-light .dropdown-item.active {
-      color: #8a6a00;
-      background: rgba(255, 215, 0, 0.25);
+      .navigation-buttons {
+        justify-content: flex-start;
+      }
     }
 
     @media (max-width: 700px) {
-      .asset-body-grid {
+      .side-stack {
         grid-template-columns: 1fr;
+      }
+
+      .news-card-sm {
+        grid-template-columns: 128px minmax(0, 1fr);
+      }
+
+      .news-thumb {
+        height: 100%;
+        min-height: 122px;
+      }
+
+      .update-chip {
+        margin-top: 0;
+      }
+
+      .home-hero {
+        padding: 30px 0 22px;
       }
     }
 
     @media (max-width: 600px) {
-      .stock-grid {
+      .container {
+        padding: 0 16px 10px;
+      }
+
+      .site-header-inner {
+        padding: 10px 16px;
+      }
+
+      .header-actions .btn-outline-light {
+        display: none;
+      }
+
+      .btn-gold {
+        padding: 9px 12px;
+        font-size: 0.76rem;
+      }
+
+      .home-hero h1 {
+        font-size: 2.35rem;
+      }
+
+      .home-hero-sub {
+        font-size: 0.94rem;
+      }
+
+      .feature-main {
+        min-height: 460px;
+        padding: 22px;
+        border-radius: 20px;
+      }
+
+      .feature-badges {
+        top: 18px;
+        left: 18px;
+        right: 18px;
+      }
+
+      .feature-body h2 {
+        font-size: 1.3rem;
+      }
+
+      .feature-body p {
+        font-size: 0.88rem;
+      }
+
+      .side-stack .news-card-sm {
+        grid-template-columns: 110px minmax(0, 1fr);
+      }
+
+      .news-thumb {
+        min-height: 112px;
+      }
+
+      .summary-grid,
+      .day-grid,
+      .macro-grid {
         grid-template-columns: 1fr;
       }
 
-      .stock-card {
-        padding: 4%;
-      }
-
-      .category-nav {
-        gap: 6px;
-        padding: 10px 8px;
-      }
-
-      .category-link {
-        font-size: 0.8em;
-        padding: 6px 10px;
+      .page-head {
+        padding: 28px 0 18px;
       }
 
       .asset-banner {
-        padding: 4%;
-      }
-
-      .asset-banner h2 {
-        font-size: 1.35em;
+        padding: 18px;
       }
 
       .asset-price-box {
         width: 100%;
         text-align: left;
       }
+
+      .strategy-box {
+        padding: 18px;
+      }
+
+      .strategy-main {
+        font-size: 1rem;
+      }
+
+      .trade-detail {
+        flex-direction: column;
+        gap: 3px;
+        align-items: flex-start;
+      }
+
+      .trade-value {
+        text-align: left;
+      }
+
+      .footer-inner {
+        padding: 22px 18px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-copy {
+        white-space: normal;
+      }
+    }
+
+    @media print {
+      .site-header,
+      .hero-tools,
+      .navigation-buttons,
+      .footer-tools,
+      .toast {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff !important;
+        color: #111111 !important;
+      }
+
+      .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+
+      .feature-main {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
     }
   </style>
  </head>
 <body>
-  <div class="control-panel">
-    <button class="control-btn" onclick="shareContent()">📤 แชร์</button>
-    <button class="control-btn" onclick="printContent()">🖨️ พิมพ์</button>
-    <button class="control-btn" onclick="exportPDF()">📄 ส่งออก PDF</button>
-    <div class="dropdown">
-      <button class="control-btn" onclick="toggleDropdown('themeDropdown')">🎨 ธีม</button>
-      <div id="themeDropdown" class="dropdown-content">
-        <div class="dropdown-item active" data-theme="dark" onclick="changeTheme('dark')">🌙 โหมดมืด</div>
-        <div class="dropdown-item" data-theme="light" onclick="changeTheme('light')">☀️ โหมดสว่าง</div>
-        <div class="dropdown-item" data-theme="blue" onclick="changeTheme('blue')">💙 สีน้ำเงิน</div>
-        <div class="dropdown-item" data-theme="green" onclick="changeTheme('green')">💚 สีเขียว</div>
-        <div class="dropdown-item" data-theme="purple" onclick="changeTheme('purple')">💜 สีม่วง</div>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <button type="button" class="brand" onclick="openCategory('home-section')" aria-label="Gold Master Trader — หน้าแรก">
+        <svg class="brand-mark" viewBox="0 0 40 46" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="gmtGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f5dd94"/>
+              <stop offset="0.55" stop-color="#d4ac45"/>
+              <stop offset="1" stop-color="#9c7620"/>
+            </linearGradient>
+          </defs>
+          <path d="M20 2.5 35.5 8v13.2c0 9.3-6.1 17.2-15.5 21.3C10.6 38.4 4.5 30.5 4.5 21.2V8L20 2.5Z" stroke="url(#gmtGold)" stroke-width="2" fill="rgba(226,189,85,0.08)"/>
+          <rect x="11.5" y="23" width="3.6" height="8" rx="1" fill="url(#gmtGold)"/>
+          <rect x="17.2" y="17.5" width="3.6" height="13.5" rx="1" fill="url(#gmtGold)"/>
+          <rect x="22.9" y="13.5" width="3.6" height="17.5" rx="1" fill="url(#gmtGold)"/>
+          <path d="M11 19.5 18 12l4.5 3.6 7.5-7.3" stroke="url(#gmtGold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M24.8 8h5.6v5.6" stroke="url(#gmtGold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        <span class="brand-text"><b>GOLD MASTER</b><span>TRADER</span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="หมวดหมู่การวิเคราะห์">
+        <button type="button" class="nav-link category-link" data-target="home-section" data-hash="home" onclick="openCategory('home-section')">หน้าแรก</button>
+        <button type="button" class="nav-link category-link" data-target="asset-gold" data-hash="gold" onclick="openCategory('asset-gold')">วิเคราะห์ทองคำ</button>
+        <button type="button" class="nav-link category-link" data-target="world-section" data-hash="world" onclick="openCategory('world-section')">ข่าวสาร</button>
+        <button type="button" class="nav-link category-link" data-target="asset-silver" data-hash="silver" onclick="openCategory('asset-silver')">โลหะเงิน</button>
+        <button type="button" class="nav-link category-link" data-target="asset-bitcoin" data-hash="bitcoin" onclick="openCategory('asset-bitcoin')">Bitcoin</button>
+        <button type="button" class="nav-link category-link" data-target="asset-oil" data-hash="oil" onclick="openCategory('asset-oil')">น้ำมัน WTI</button>
+        <button type="button" class="nav-link category-link" data-target="us-stocks-section" data-hash="us-stocks" onclick="openCategory('us-stocks-section')">หุ้นสหรัฐฯ</button>
+        <button type="button" class="nav-link category-link" data-target="thai-stocks-section" data-hash="thai-stocks" onclick="openCategory('thai-stocks-section')">หุ้นไทย</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-outline-light" onclick="showToast('ระบบสมาชิกจะเปิดให้บริการเร็ว ๆ นี้ 👤')">เข้าสู่ระบบ</button>
+        <button type="button" class="btn-gold" onclick="showToast('ระบบสมัครสมาชิกจะเปิดให้บริการเร็ว ๆ นี้ ✨')">สมัครสมาชิก <span aria-hidden="true">↗</span></button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="mainNav" onclick="toggleMobileNav()">☰</button>
       </div>
     </div>
-    <div class="dropdown">
-      <button class="control-btn" onclick="toggleDropdown('fontDropdown')">🔤 ฟอนต์</button>
-      <div id="fontDropdown" class="dropdown-content">
-        <div class="dropdown-item active" data-font="Sarabun" onclick="changeFont('Sarabun')">Sarabun</div>
-        <div class="dropdown-item" data-font="Prompt" onclick="changeFont('Prompt')">Prompt</div>
-        <div class="dropdown-item" data-font="Kanit" onclick="changeFont('Kanit')">Kanit</div>
-        <div class="dropdown-item" data-font="Bai Jamjuree" onclick="changeFont('Bai Jamjuree')">Bai Jamjuree</div>
-        <div class="dropdown-item" data-font="Mitr" onclick="changeFont('Mitr')">Mitr</div>
-      </div>
-    </div>
-  </div>
+  </header>
 
   <div id="toast" class="toast"></div>
 
   <div class="container" id="content">
-
-    <!-- ===================== HEADER ===================== -->
-    <div class="header">
-      <div class="gold-icon">📊</div>
-      <h1 id="main-title">วิเคราะห์ทองคำ (XAUUSD)</h1>
-      <div class="navigation-buttons">
-        <button class="nav-btn" onclick="previousDay()">◀ วันก่อนหน้า</button>
-        <button class="nav-btn" onclick="nextDay()">วันถัดไป ▶</button>
+    <!-- ===================== HOME ===================== -->
+    <section class="page-view" id="home-section">
+      <div class="home-hero">
+        <div class="home-hero-copy">
+          <div class="eyebrow">GOLD MARKET INSIGHTS</div>
+          <h1>GOLD MARKET <span class="gold">ANALYSIS</span></h1>
+          <p class="home-hero-sub">บทวิเคราะห์และมุมมองตลาดทองคำจากทีมวิจัย พร้อมแนวรับ แนวต้าน และแผนการเทรดที่นำไปใช้ได้จริง — ครอบคลุมทองคำ โลหะเงิน Bitcoin น้ำมัน หุ้นสหรัฐฯ และหุ้นไทย</p>
+          <div class="hero-tools">
+            <button type="button" class="tool-btn" onclick="shareContent()">📤 แชร์บทความ</button>
+            <button type="button" class="tool-btn" onclick="printContent()">🖨️ พิมพ์รายงาน</button>
+            <button type="button" class="tool-btn" onclick="exportPDF()">📄 บันทึก PDF</button>
+          </div>
+        </div>
+        <div class="update-chip">
+          <div class="update-chip-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18M8 14h3M8 17h6"/></svg>
+          </div>
+          <div>
+            <div class="update-chip-label">อัปเดตทุกวันทำการ</div>
+            <div class="update-chip-time">เวลา 08:30 น. (GMT+7)</div>
+          </div>
+        </div>
       </div>
-      <div class="date" id="analysis-date">ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569</div>
-    </div>
 
-    <!-- ===================== CATEGORY NAV ===================== -->
-    <nav class="category-nav" aria-label="หมวดหมู่สินทรัพย์ที่วิเคราะห์">
-      <button type="button" class="category-link" data-target="world-section" data-hash="world" onclick="openCategory('world-section')">🌍 ข่าวโลก</button>
-      <button type="button" class="category-link" data-target="asset-gold" data-hash="gold" onclick="openCategory('asset-gold')">🟡 ทองคำ (XAUUSD)</button>
-      <button type="button" class="category-link" data-target="asset-silver" data-hash="silver" onclick="openCategory('asset-silver')">⚪ โลหะเงิน (XAGUSD)</button>
-      <button type="button" class="category-link" data-target="asset-bitcoin" data-hash="bitcoin" onclick="openCategory('asset-bitcoin')">🟠 Bitcoin (BTCUSD)</button>
-      <button type="button" class="category-link" data-target="asset-oil" data-hash="oil" onclick="openCategory('asset-oil')">🛢️ น้ำมัน WTI (USOIL)</button>
-      <button type="button" class="category-link" data-target="us-stocks-section" data-hash="us-stocks" onclick="openCategory('us-stocks-section')">หุ้นสหรัฐฯ</button>
-      <button type="button" class="category-link" data-target="thai-stocks-section" data-hash="thai-stocks" onclick="openCategory('thai-stocks-section')">หุ้นไทย</button>
-    </nav>
+      <div class="featured-grid">
+        <article class="feature-main">
+          <div class="feature-badges">
+            <span class="badge-gold">GOLD ANALYSIS TODAY</span>
+            <span class="feature-meta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+              <span id="home-feature-date">24 ธ.ค. 2569</span>
+            </span>
+            <span class="feature-meta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              อ่าน 5 นาที
+            </span>
+          </div>
+          <div class="feature-body">
+            <h2 id="home-feature-title">ทองคำฟื้นตัวเล็กน้อยที่ $3,630–$3,635 จับตาแรงกดดันจากเฟดและราคาน้ำมัน</h2>
+            <p id="home-feature-excerpt">ราคาทองคำเคลื่อนไหวใกล้ระดับ $3,630–$3,635 โดยมีแรงซื้อกลับเข้ามาในช่วงเช้าหลังทดสอบแนวต่ำก่อนหน้า ขณะที่ตลาดยังถูกกดดันจากความคาดหวังการขึ้นดอกเบี้ยของเฟดและราคาน้ำมันที่อยู่ในระดับสูง</p>
+            <div class="feature-foot">
+              <a href="#" class="btn-feature" onclick="openCategory('asset-gold'); return false;">อ่านบทวิเคราะห์ฉบับเต็ม <span aria-hidden="true">→</span></a>
+              <span class="feature-spot"><span class="live-dot"></span> ทองคำล่าสุด <b id="home-feature-price">$3,630 – $3,635</b></span>
+            </div>
+          </div>
+        </article>
+
+        <div class="side-stack">
+          <a href="#" class="news-card-sm" onclick="openCategory('world-section'); return false;">
+            <div class="news-thumb"><img src="assets/images/analysis-laptop.jpg" alt="มุมมองตลาดทองคำรายสัปดาห์" width="1200" height="800"></div>
+            <div class="news-card-sm-body">
+              <div class="card-topline">
+                <span class="card-badge">WEEKLY GOLD OUTLOOK</span>
+                <span class="card-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>21–25 ธ.ค. 2569</span>
+              </div>
+              <h3>มุมมองทองคำรายสัปดาห์: จับตาเฟด ราคาน้ำมัน และฮอร์มุซ</h3>
+              <p>ตลาดโลกได้ข่าวบวกจากการขยายเวลาสงบศึกการค้าสหรัฐฯ–จีน แต่ความเสี่ยงตะวันออกกลางและยูเครนยังต้องจับตา</p>
+              <span class="card-link">อ่านเพิ่มเติม <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a href="#" class="news-card-sm" onclick="openCategory('asset-gold'); return false;">
+            <div class="news-thumb"><img src="assets/images/candles.jpg" alt="วิเคราะห์ทางเทคนิค XAUUSD" width="1200" height="800"></div>
+            <div class="news-card-sm-body">
+              <div class="card-topline">
+                <span class="card-badge">TECHNICAL ANALYSIS</span>
+                <span class="card-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span id="home-tech-date">24 ธ.ค. 2569</span></span>
+              </div>
+              <h3>วิเคราะห์ทางเทคนิค XAUUSD: แนวรับ–แนวต้านสำคัญวันนี้</h3>
+              <p id="home-tech-excerpt">ราคาทองคำโลกอยู่ใกล้ $3,630–$3,635 แนวรับสำคัญอยู่ที่ $3,600–$3,590 หากหลุดอาจทดสอบ $3,580–$3,550</p>
+              <span class="card-link">อ่านเพิ่มเติม <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a href="#" class="news-card-sm" onclick="openCategory('asset-gold'); return false;">
+            <div class="news-thumb"><img src="assets/images/analysis-sheet.jpg" alt="กลยุทธ์การเทรดทองคำ" width="1200" height="800"></div>
+            <div class="news-card-sm-body">
+              <div class="card-topline">
+                <span class="card-badge">TRADING STRATEGY</span>
+                <span class="card-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span id="home-strategy-date">24 ธ.ค. 2569</span></span>
+              </div>
+              <h3>กลยุทธ์การเทรดทองคำระยะสั้น: Buy on Dip / Sell on Strength</h3>
+              <p id="home-strategy-excerpt">Sideways ถึง mildly bullish ระยะสั้น (หลัง rebound) แต่ยังต้องระมัดระวังจนกว่าจะปิดเหนือ $3,650–$3,660</p>
+              <span class="card-link">อ่านเพิ่มเติม <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <div class="mini-eyebrow">MARKET COVERAGE</div>
+          <h2>หมวดหมู่การวิเคราะห์</h2>
+          <p>เจาะลึกรายสินทรัพย์และตลาดที่คุณสนใจ — ข้อมูลอัปเดตล่าสุดวันที่ 24 ธันวาคม 2569</p>
+        </div>
+      </div>
+      <div class="cat-grid">
+        <a href="#" class="cat-card" onclick="openCategory('asset-gold'); return false;">
+          <div class="cat-ico">Au</div>
+          <b>ทองคำ (XAUUSD)</b>
+          <span>วิเคราะห์รายวัน ภาพรวมมหภาค แนวรับ–แนวต้าน และแผนเทรด</span>
+          <em>ดูรายละเอียด → <small>$3,630–$3,635</small></em>
+        </a>
+        <a href="#" class="cat-card" onclick="openCategory('world-section'); return false;">
+          <div class="cat-ico">NEWS</div>
+          <b>ข่าวและสถานการณ์โลก</b>
+          <span>ภูมิรัฐศาสตร์ เศรษฐกิจ และนโยบายการเงินที่มีผลต่อตลาด</span>
+          <em>ดูรายละเอียด → <small>อัปเดต 24 ธ.ค.</small></em>
+        </a>
+        <a href="#" class="cat-card" onclick="openCategory('asset-silver'); return false;">
+          <div class="cat-ico">Ag</div>
+          <b>โลหะเงิน (XAGUSD)</b>
+          <span>ปัจจัยพื้นฐาน มุมมองเทคนิค และแนวรับ–แนวต้าน 3 ระดับ</span>
+          <em>ดูรายละเอียด → <small>$42.00–$42.40</small></em>
+        </a>
+        <a href="#" class="cat-card" onclick="openCategory('asset-bitcoin'); return false;">
+          <div class="cat-ico">BTC</div>
+          <b>Bitcoin (BTCUSD)</b>
+          <span>Risk sentiment สภาพคล่อง และโครงสร้างราคาระยะสั้น–กลาง</span>
+          <em>ดูรายละเอียด → <small>$47,000–$47,150</small></em>
+        </a>
+        <a href="#" class="cat-card" onclick="openCategory('asset-oil'); return false;">
+          <div class="cat-ico">WTI</div>
+          <b>น้ำมันดิบ WTI (USOIL)</b>
+          <span>อุปทาน สต็อกน้ำมัน และความเสี่ยงภูมิรัฐศาสตร์ตะวันออกกลาง</span>
+          <em>ดูรายละเอียด → <small>$81.10–$81.20</small></em>
+        </a>
+        <a href="#" class="cat-card" onclick="openCategory('us-stocks-section'); return false;">
+          <div class="cat-ico">US</div>
+          <b>หุ้นสหรัฐฯ</b>
+          <span>ผลการซื้อขาย ข้อมูล PCE และธีมหุ้น Tech / AI</span>
+          <em>ดูรายละเอียด → <small>S&amp;P 500 7,378.44</small></em>
+        </a>
+        <a href="#" class="cat-card" onclick="openCategory('thai-stocks-section'); return false;">
+          <div class="cat-ico">TH</div>
+          <b>หุ้นไทย</b>
+          <span>มุมมองโบรกเกอร์ หุ้นเด่น และธีมการลงทุนช่วงสิ้นปี</span>
+          <em>ดูรายละเอียด → <small>SET 1,453.43</small></em>
+        </a>
+      </div>
+    </section>
 
     <!-- ===================== ASSET 1: GOLD (DAILY) ===================== -->
     <section class="asset-group page-view is-hidden" id="asset-gold">
-      <div class="asset-banner">
-        <div class="asset-banner-main">
-          <div class="asset-id">สินทรัพย์ที่ 1 · โลหะมีค่า — วิเคราะห์รายวัน</div>
-          <h2>🟡 ทองคำ (XAUUSD)</h2>
-          <p class="asset-desc">ภาพรวมตลาดและปัจจัยมหภาค มุมมองทางเทคนิค แนวรับ–แนวต้าน 3 ระดับ กลยุทธ์การเทรด และสรุปแนวโน้มรายวัน — กดปุ่มวันก่อนหน้า/วันถัดไปด้านบนเพื่อดูข้อมูลต่างวัน</p>
+      <div class="page-head">
+        <div class="page-head-main">
+          <div class="eyebrow">GOLD SPOT ANALYSIS · รายวัน</div>
+          <h2 class="page-title" id="main-title">วิเคราะห์ทองคำ (XAUUSD)</h2>
+          <p class="page-desc">ภาพรวมตลาดและปัจจัยมหภาค มุมมองทางเทคนิค แนวรับ–แนวต้าน 3 ระดับ กลยุทธ์การเทรด และสรุปแนวโน้มรายวัน — กดปุ่มวันก่อนหน้า/วันถัดไปเพื่อดูข้อมูลแต่ละวัน</p>
+          <div class="date-line"><span class="dot"></span><span id="analysis-date">ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569</span></div>
         </div>
-        <div class="asset-price-box">
-          <div class="asset-price-label">ราคาอ้างอิง</div>
-          <div class="asset-price-value" id="gold-spot-price">$3,630 – $3,635</div>
+        <div class="page-head-side">
+          <div class="asset-price-box">
+            <div class="asset-price-label">ราคาอ้างอิงล่าสุด</div>
+            <div class="asset-price-value" id="gold-spot-price">$3,630 – $3,635</div>
+          </div>
+          <div class="navigation-buttons">
+            <button type="button" class="nav-btn" onclick="previousDay()">◀ วันก่อนหน้า</button>
+            <button type="button" class="nav-btn" onclick="nextDay()">วันถัดไป ▶</button>
+          </div>
         </div>
       </div>
-
-    <!-- ===================== DAILY: OVERVIEW ===================== -->
+<!-- ===================== DAILY: OVERVIEW ===================== -->
     <div class="overview-section" id="overview-section">
       <h2 class="section-title">💹 <span id="overview-title">ภาพรวมตลาดทองคำและปัจจัยมหภาค</span></h2>
       <div class="highlight-box">
@@ -1582,8 +2244,8 @@
     </div>
     </section>
 
-    <!-- ===================== WEEKLY: WORLD NEWS ===================== -->
-    <div class="overview-section page-view" id="world-section">
+    <!-- ===== world-section ===== -->
+    <div class="overview-section asset-section page-view is-hidden" id="world-section">
       <h2 class="section-title">🌍 วิเคราะห์ข่าวและสถานการณ์โลก <span class="section-sub">24 ธันวาคม 2569</span></h2>
       <div class="highlight-box">
         <p>วันคริสต์มาสอีฟปีนี้ ตลาดโลกได้รับข่าวเชิงบวกจากการ<strong>ขยายเวลาสงบศึกการค้าสหรัฐฯ–จีน</strong> ขณะที่ความเสี่ยงทางภูมิรัฐศาสตร์ในตะวันออกกลางและยูเครนยังคงอยู่ แต่สัญญาณจากทรัมป์ช่วยลดแรงกดดันระยะสั้นต่อราคาน้ำมัน — บรรยากาศโดยรวมค่อนข้างสงบลงเล็กน้อยก่อนเทศกาล แต่ยังต้องจับตาการพัฒนาในช่องแคบฮอร์มุซและความเคลื่อนไหวของเฟดต่อไป</p>
@@ -1646,7 +2308,7 @@
       </div>
     </div>
 
-<!-- ===================== ASSET 2: SILVER ===================== -->
+    <!-- ===== asset-silver ===== -->
     <div class="overview-section asset-section page-view is-hidden" id="asset-silver">
       <div class="asset-banner">
         <div class="asset-banner-main">
@@ -1722,7 +2384,7 @@
       </div>
     </div>
 
-    <!-- ===================== ASSET 3: BITCOIN ===================== -->
+    <!-- ===== asset-bitcoin ===== -->
     <div class="overview-section asset-section page-view is-hidden" id="asset-bitcoin">
       <div class="asset-banner">
         <div class="asset-banner-main">
@@ -1798,7 +2460,7 @@
       </div>
     </div>
 
-    <!-- ===================== ASSET 4: WTI OIL ===================== -->
+    <!-- ===== asset-oil ===== -->
     <div class="overview-section asset-section page-view is-hidden" id="asset-oil">
       <div class="asset-banner">
         <div class="asset-banner-main">
@@ -1874,9 +2536,9 @@
       </div>
     </div>
 
-    <!-- ===================== WEEKLY: US STOCKS ===================== -->
-    <div class="overview-section page-view is-hidden" id="us-stocks-section">
-      <h2 class="section-title">🇺🇸 ภาพรวมตลาดหุ้นสหรัฐฯ <span class="section-sub">อัปเดต 24 ธันวาคม 2569 (Christmas Eve)</span></h2>
+    <!-- ===== us-stocks-section ===== -->
+    <div class="overview-section asset-section page-view is-hidden" id="us-stocks-section">
+      <h2 class="section-title">ภาพรวมตลาดหุ้นสหรัฐฯ <span class="section-sub">อัปเดต 24 ธันวาคม 2569 (Christmas Eve)</span></h2>
       <div class="highlight-box">
         <p>วันนี้ <strong>24 ธันวาคม 2569 (Christmas Eve)</strong> ตลาดสหรัฐฯ เปิดปกติแต่ <strong>ปิดเร็วเวลา 13:00 ET</strong> (ประมาณ 01:00 น. ของวันศุกร์ตามเวลาไทย) · วันศุกร์ 25 ธ.ค. ปิดเต็มวัน · คาดว่าปริมาณการซื้อขายจะเบาบางมาก (thin liquidity) อาจทำให้ราคาเคลื่อนไหวผันผวนได้ง่ายขึ้น</p>
       </div>
@@ -1954,9 +2616,9 @@
       </div>
     </div>
 
-    <!-- ===================== WEEKLY: THAI STOCKS ===================== -->
-    <div class="overview-section page-view is-hidden" id="thai-stocks-section">
-      <h2 class="section-title">🇹🇭 อัปเดตตลาดหุ้นไทย <span class="section-sub">24 ธันวาคม 2569</span></h2>
+    <!-- ===== thai-stocks-section ===== -->
+    <div class="overview-section asset-section page-view is-hidden" id="thai-stocks-section">
+      <h2 class="section-title">อัปเดตตลาดหุ้นไทย <span class="section-sub">24 ธันวาคม 2569</span></h2>
       <div class="highlight-box">
         <p>วันนี้เป็นวันก่อนวันคริสต์มาส ตลาดโลกส่วนใหญ่หยุดทำการ (สหรัฐฯ ยุโรป และเอเชียหลายแห่งปิด) ทำให้วอลุ่มหุ้นไทยคาดว่าจะเบาบางต่อเนื่อง — โบรกเกอร์ส่วนใหญ่มอง SET แกว่งตัวในกรอบแคบ <strong>Sideways ถึง Sideways-Up</strong></p>
       </div>
@@ -2053,14 +2715,23 @@
       </div>
     </div>
 
-    <!-- ===================== DISCLAIMER ===================== -->
     <div class="disclaimer">
       <p><strong>รายงานวิเคราะห์ตลาดการเงินประจำวัน วันที่ 24 ธันวาคม 2569 (24 ธันวาคม 2026)</strong></p>
       <p>ข้อมูลราคาและข่าวสารอ้างอิงจากตลาดล่าสุดราววันที่ 24 ธันวาคม 2026 (วันคริสต์มาสอีฟ สภาพคล่องบาง ตลาดปิดเร็วในบางเซสชัน) รายงานนี้เป็นการวิเคราะห์เพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุนหรือการรับประกันผลตอบแทน</p>
     </div>
 
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div>GOLD MASTER TRADER<small>MARKET ANALYSIS</small></div>
+        </div>
+        <div class="footer-note">บทวิเคราะห์และมุมมองตลาดการเงินเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน — ข้อมูลอ้างอิงตลาดล่าสุดวันที่ 24 ธันวาคม 2569</div>
+        <div class="footer-copy">© 2569 Gold Master Trader</div>
+      </div>
+    </footer>
   </div>
-  <!-- ===== Weekly snapshots per date (used by date navigation) ===== -->
+
+<!-- ===== Weekly snapshots per date (used by date navigation) ===== -->
   <template id="tpl-world-section-2569-12-24">
       <h2 class="section-title">🌍 วิเคราะห์ข่าวและสถานการณ์โลก <span class="section-sub">24 ธันวาคม 2569</span></h2>
       <div class="highlight-box">
@@ -2636,7 +3307,7 @@
       </div>
     </template>
   <template id="tpl-us-stocks-section-2569-12-24">
-      <h2 class="section-title">🇺🇸 ภาพรวมตลาดหุ้นสหรัฐฯ <span class="section-sub">อัปเดต 24 ธันวาคม 2569 (Christmas Eve)</span></h2>
+      <h2 class="section-title">ภาพรวมตลาดหุ้นสหรัฐฯ <span class="section-sub">อัปเดต 24 ธันวาคม 2569 (Christmas Eve)</span></h2>
       <div class="highlight-box">
         <p>วันนี้ <strong>24 ธันวาคม 2569 (Christmas Eve)</strong> ตลาดสหรัฐฯ เปิดปกติแต่ <strong>ปิดเร็วเวลา 13:00 ET</strong> (ประมาณ 01:00 น. ของวันศุกร์ตามเวลาไทย) · วันศุกร์ 25 ธ.ค. ปิดเต็มวัน · คาดว่าปริมาณการซื้อขายจะเบาบางมาก (thin liquidity) อาจทำให้ราคาเคลื่อนไหวผันผวนได้ง่ายขึ้น</p>
       </div>
@@ -2714,7 +3385,7 @@
       </div>
     </template>
   <template id="tpl-us-stocks-section-2569-12-23">
-      <h2 class="section-title">🇺🇸 ภาพรวมตลาดหุ้นสหรัฐฯ <span class="section-sub">สัปดาห์ 21–25 ธันวาคม 2569 (อัปเดตถึงเช้าวันที่ 23 ธ.ค.)</span></h2>
+      <h2 class="section-title">ภาพรวมตลาดหุ้นสหรัฐฯ <span class="section-sub">สัปดาห์ 21–25 ธันวาคม 2569 (อัปเดตถึงเช้าวันที่ 23 ธ.ค.)</span></h2>
       <div class="highlight-box">
         <p>สัปดาห์นี้เป็นช่วง <strong>holiday-shortened</strong> — ปิดเร็ววันพฤหัสบดี 24 ธ.ค. เวลา 13:00 ET และปิดเต็มวันศุกร์ 25 ธ.ค. (คริสต์มาส) สภาพคล่องต่ำกว่าปกติ และมีจุดสำคัญคือข้อมูล <strong>PCE</strong> (ตัวชี้วัดเงินเฟ้อที่ Fed ใช้) ในวันพุธ 23 ธ.ค.</p>
       </div>
@@ -2843,7 +3514,7 @@
       </div>
     </template>
   <template id="tpl-thai-stocks-section-2569-12-24">
-      <h2 class="section-title">🇹🇭 อัปเดตตลาดหุ้นไทย <span class="section-sub">24 ธันวาคม 2569</span></h2>
+      <h2 class="section-title">อัปเดตตลาดหุ้นไทย <span class="section-sub">24 ธันวาคม 2569</span></h2>
       <div class="highlight-box">
         <p>วันนี้เป็นวันก่อนวันคริสต์มาส ตลาดโลกส่วนใหญ่หยุดทำการ (สหรัฐฯ ยุโรป และเอเชียหลายแห่งปิด) ทำให้วอลุ่มหุ้นไทยคาดว่าจะเบาบางต่อเนื่อง — โบรกเกอร์ส่วนใหญ่มอง SET แกว่งตัวในกรอบแคบ <strong>Sideways ถึง Sideways-Up</strong></p>
       </div>
@@ -2940,7 +3611,7 @@
       </div>
     </template>
   <template id="tpl-thai-stocks-section-2569-12-23">
-      <h2 class="section-title">🇹🇭 10 หุ้นไทยที่น่าสนใจ <span class="section-sub">ปลาย ธ.ค. 2569</span></h2>
+      <h2 class="section-title">10 หุ้นไทยที่น่าสนใจ <span class="section-sub">ปลาย ธ.ค. 2569</span></h2>
       <div class="highlight-box">
         <p>จากบทวิเคราะห์โบรกเกอร์ล่าสุด (กรุงศรี, เอเซีย พลัส, กสิกรไทย, CGSI, ทรีนีตี้, บัวหลวง ฯลฯ) เน้น <strong>Selective Buy</strong> เพราะ SET แกว่ง Sideways/Sideways-Up ราว 1,440–1,470 จุด มีแรงหนุนจาก Window Dressing / Santa Rally ปลายปี + ความหวังมาตรการ TISA แต่ยังมีแรงกดดันจาก Bond Yield สหรัฐฯ สูงและเศรษฐกิจโตต่ำ</p>
       </div>
@@ -3041,7 +3712,7 @@
     </template>
 
   <script>
-    const defaultConfig = {
+const defaultConfig = {
       main_title: "วิเคราะห์ทองคำ (XAUUSD)",
       analysis_date: "ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569",
       overview_title: "ภาพรวมตลาดทองคำและปัจจัยมหภาค",
@@ -3064,7 +3735,7 @@
     };
 
     const themes = ['dark', 'light', 'blue', 'green', 'purple'];
-    let currentTheme = 'dark';
+    let currentTheme = 'light';
     let currentFont = 'Sarabun';
 
     // คืนค่า Date ที่มีปี/เดือน/วัน/วันในสัปดาห์ตรงกับเวลาประเทศไทย (UTC+7)
@@ -3476,6 +4147,7 @@
       }
 
       applyWeeklySnapshot(dateKey);
+      updateHomeHero(dateKey, data);
 
       if (window.elementSdk && window.elementSdk.config) {
         window.elementSdk.setConfig({
@@ -3601,6 +4273,7 @@
       });
 
       setActiveCategory(id);
+      toggleMobileNav(false);
 
       if (options.updateHash !== false && window.history && history.replaceState) {
         history.replaceState(null, '', '#' + (link.dataset.hash || id));
@@ -3680,16 +4353,16 @@
       showToast('กำลังสร้าง PDF... ⏳');
 
       const element = document.getElementById('content');
-      const controlPanel = document.querySelector('.control-panel');
-      const originalDisplay = controlPanel.style.display;
-      controlPanel.style.display = 'none';
+      const controlPanel = document.querySelector('.hero-tools');
+      const originalDisplay = controlPanel ? controlPanel.style.display : '';
+      if (controlPanel) controlPanel.style.display = 'none';
 
       try {
         const canvas = await html2canvas(element, {
           scale: 2,
           useCORS: true,
           logging: false,
-          backgroundColor: currentTheme === 'light' ? '#f5f5f5' : '#1a1a2e'
+          backgroundColor: '#faf7f0'
         });
 
         const imgData = canvas.toDataURL('image/png');
@@ -3722,7 +4395,7 @@
         console.error('PDF Export Error:', err);
         showToast('ไม่สามารถส่งออก PDF ได้ ❌');
       } finally {
-        controlPanel.style.display = originalDisplay;
+        if (controlPanel) controlPanel.style.display = originalDisplay;
       }
     }
 
@@ -3739,6 +4412,62 @@
       }, 3000);
     }
 
+// ---------- Home hero (อัปเดตตามวันที่เลือก) ----------
+    const homeHighlights = {
+      '2569-12-21': {
+        title: "ทองคำแกว่งในกรอบ $3,570–$3,630 ปิดที่ประมาณ $3,619 รับความเสี่ยงตะวันออกกลาง",
+        excerpt: "ราคาทองคำเคลื่อนไหวในกรอบก่อนปิดที่ประมาณ $3,619 หลังแตะระดับต่ำสุดรอบกว่า 3 สัปดาห์ ขณะที่ตลาดหุ้นสหรัฐฯ ขึ้นต่อเนื่องเป็นวันที่ 4 นำโดยกลุ่ม megacaps"
+      },
+      '2569-12-22': {
+        title: "ทองคำปิดที่ประมาณ $3,600 กดดันจากหุ้นชิปเทขายและ Bond Yield สูง",
+        excerpt: "หุ้นกลุ่มชิปร่วงแรงจากกฎหมายควบคุมการส่งออกชิป AI และ S&P Global ปรับลดเรตติ้ง Nvidia เป็น AA− ขณะที่ทองคำยังถูกกดดันจากดอลลาร์แข็งและ Bond Yield สูง"
+      },
+      '2569-12-23': {
+        title: "ทองคำแกว่งตัวใกล้ $3,600–$3,610 หลังแตะจุดต่ำสุดรอบกว่า 3 สัปดาห์",
+        excerpt: "ทองคำเคลื่อนไหวใกล้ระดับ $3,600–$3,610 หลังปรับตัวลงต่อเนื่อง และแตะระดับต่ำสุดในรอบกว่า 3 สัปดาห์บริเวณ $3,580–$3,600 ขณะที่ราคาทองในประเทศอยู่ใกล้ 58,000 บาท"
+      },
+      '2569-12-24': {
+        title: "ทองคำฟื้นตัวเล็กน้อยที่ $3,630–$3,635 จับตาแรงกดดันจากเฟดและราคาน้ำมัน",
+        excerpt: "ราคาทองคำเคลื่อนไหวใกล้ระดับ $3,630–$3,635 โดยมีแรงซื้อกลับเข้ามาในช่วงเช้าหลังทดสอบแนวต่ำก่อนหน้า ขณะที่ตลาดยังถูกกดดันจากความคาดหวังการขึ้นดอกเบี้ยของเฟดและราคาน้ำมันที่อยู่ในระดับสูง"
+      }
+    };
+
+    const shortThaiMonths = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
+
+    function getShortThaiDate(dateKey) {
+      const parts = String(dateKey || '').split('-');
+      if (parts.length !== 3) return '';
+      const monthIndex = Number(parts[1]) - 1;
+      return Number(parts[2]) + ' ' + (shortThaiMonths[monthIndex] || '') + ' ' + parts[0];
+    }
+
+    function setTextById(id, text) {
+      const el = document.getElementById(id);
+      if (el && text) el.textContent = text;
+    }
+
+    function updateHomeHero(dateKey, data) {
+      const shortDate = getShortThaiDate(dateKey);
+      const highlight = homeHighlights[dateKey] || {};
+      setTextById('home-feature-date', shortDate);
+      setTextById('home-feature-title', highlight.title);
+      setTextById('home-feature-excerpt', highlight.excerpt);
+      setTextById('home-feature-price', data.spotPrice);
+      setTextById('home-tech-date', shortDate);
+      setTextById('home-tech-excerpt', data.technical_text);
+      setTextById('home-strategy-date', shortDate);
+      setTextById('home-strategy-excerpt', data.strategy_note);
+    }
+
+    function toggleMobileNav(force) {
+      const nav = document.getElementById('mainNav');
+      const toggle = document.getElementById('navToggle');
+      if (!nav) return;
+      const isOpen = force === undefined ? !nav.classList.contains('open') : Boolean(force);
+      nav.classList.toggle('open', isOpen);
+      if (toggle) toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+
     // ---------- Initial render ----------
     (function init() {
       if ('scrollRestoration' in history) {
@@ -3751,11 +4480,11 @@
       loadDateData();
       updateNavigationButtons();
 
-      // เปิดหน้าตาม hash ถ้ามี เช่น #silver / #bitcoin / #oil — ไม่งั้นเริ่มที่หน้าทองคำ
+      // เปิดหน้าตาม hash ถ้ามี เช่น #gold / #silver / #bitcoin — ไม่งั้นเริ่มที่หน้าแรก (Home)
       const hash = (location.hash || '').replace('#', '');
       const links = Array.from(document.querySelectorAll('.category-link'));
       const hashMatch = links.find(link => link.dataset.hash === hash || link.dataset.target === hash);
-      const initialCategory = hashMatch ? hashMatch.dataset.target : (links[0] ? links[0].dataset.target : 'asset-gold');
+      const initialCategory = hashMatch ? hashMatch.dataset.target : (links[0] ? links[0].dataset.target : 'home-section');
       openCategory(initialCategory, { updateHash: false, scrollToTop: false });
 
       // เปิดหน้าใหม่ทุกครั้งให้เริ่มที่ด้านบนเสมอ (ไม่คืนตำแหน่งเลื่อนเดิม)
