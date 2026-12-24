@@ -94,14 +94,14 @@
       padding: 11px 24px;
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 10px;
       position: relative;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       text-decoration: none;
       flex: 0 0 auto;
       border: 0;
@@ -112,7 +112,7 @@
 
     .brand-logo {
       display: block;
-      height: 34px;
+      height: 32px;
       width: auto;
       flex: 0 0 auto;
       filter: drop-shadow(0 3px 7px rgba(0, 0, 0, 0.45));
@@ -124,19 +124,19 @@
       line-height: 1.12;
       font-family: var(--font-display);
       font-weight: 800;
-      letter-spacing: 0.07em;
+      letter-spacing: 0.06em;
       text-align: left;
     }
 
     .brand-text b {
       color: #ffffff;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
     }
 
     .brand-text span {
       color: var(--gold-2);
-      font-size: 0.75rem;
-      letter-spacing: 0.14em;
+      font-size: 0.72rem;
+      letter-spacing: 0.13em;
     }
 
     .main-nav {
@@ -155,7 +155,7 @@
       color: #dbe5f2;
       font: 600 0.95rem/1.25 var(--font-head);
       letter-spacing: 0.005em;
-      padding: 11px 12px;
+      padding: 11px 10px;
       border-radius: 10px;
       cursor: pointer;
       white-space: nowrap;
@@ -178,8 +178,8 @@
     .nav-link.active::after {
       content: "";
       position: absolute;
-      left: 12px;
-      right: 12px;
+      left: 10px;
+      right: 10px;
       bottom: 3px;
       height: 3px;
       border-radius: 3px;
@@ -191,20 +191,21 @@
       flex: 0 0 auto;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
     }
 
     .btn-outline-light {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       background: transparent;
       color: #e7eef8;
       border: 1px solid rgba(255, 255, 255, 0.28);
       border-radius: 10px;
-      padding: 10px 15px;
-      font-size: 0.84rem;
+      padding: 9px 11px;
+      font-size: 0.78rem;
       font-weight: 600;
+      line-height: 1.25;
       cursor: pointer;
       white-space: nowrap;
       transition: all 0.2s ease;
@@ -218,14 +219,15 @@
     .btn-gold {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       background: linear-gradient(135deg, #f0d27a 0%, #c59a2b 100%);
       color: #241a05;
       border: 0;
       border-radius: 10px;
-      padding: 11px 17px;
-      font-size: 0.84rem;
+      padding: 10px 13px;
+      font-size: 0.78rem;
       font-weight: 700;
+      line-height: 1.25;
       cursor: pointer;
       white-space: nowrap;
       box-shadow: 0 8px 18px rgba(197, 154, 43, 0.28);
@@ -1797,13 +1799,28 @@
     }
 
     /* ============ Responsive ============ */
-    @media (max-width: 1260px) {
+    @media (max-width: 1300px) {
       .nav-toggle {
         display: inline-flex;
       }
 
       .brand {
         margin-right: auto;
+      }
+
+      .header-actions .btn-label {
+        display: none;
+      }
+
+      .header-actions .btn-outline-light,
+      .header-actions .btn-gold {
+        width: 38px;
+        height: 38px;
+        padding: 0;
+        justify-content: center;
+        gap: 0;
+        font-size: 1rem;
+        line-height: 1;
       }
 
       .main-nav {
@@ -1939,13 +1956,8 @@
         padding: 10px 16px;
       }
 
-      .header-actions .btn-outline-light {
-        display: none;
-      }
-
-      .btn-gold {
-        padding: 9px 12px;
-        font-size: 0.76rem;
+      .header-actions {
+        gap: 5px;
       }
 
       .home-hero h1 {
@@ -2113,8 +2125,9 @@
       </nav>
 
       <div class="header-actions">
-        <button type="button" class="btn-outline-light" onclick="showToast('ระบบสมาชิกจะเปิดให้บริการเร็ว ๆ นี้ 👤')">เข้าสู่ระบบ</button>
-        <button type="button" class="btn-gold" onclick="showToast('ระบบสมัครสมาชิกจะเปิดให้บริการเร็ว ๆ นี้ ✨')">สมัครสมาชิก <span aria-hidden="true">↗</span></button>
+        <button type="button" class="btn-outline-light tool-action" onclick="shareContent()" title="แชร์บทความ" aria-label="แชร์บทความ"><span aria-hidden="true">📤</span><span class="btn-label">แชร์บทความ</span></button>
+        <button type="button" class="btn-outline-light tool-action" onclick="printContent()" title="พิมพ์รายงาน" aria-label="พิมพ์รายงาน"><span aria-hidden="true">🖨️</span><span class="btn-label">พิมพ์รายงาน</span></button>
+        <button type="button" class="btn-gold tool-action" onclick="exportPDF()" title="บันทึก PDF" aria-label="บันทึก PDF"><span aria-hidden="true">📄</span><span class="btn-label">บันทึก PDF</span></button>
         <button type="button" class="nav-toggle" id="navToggle" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="mainNav" onclick="toggleMobileNav()">☰</button>
       </div>
     </div>
@@ -2130,11 +2143,6 @@
           <div class="eyebrow">GOLD MARKET INSIGHTS</div>
           <h1>GOLD MARKET <span class="gold">ANALYSIS</span></h1>
           <p class="home-hero-sub">บทวิเคราะห์และมุมมองตลาดทองคำจากทีมวิจัย พร้อมแนวรับ แนวต้าน และแผนการเทรดที่นำไปใช้ได้จริง — ครอบคลุมทองคำ โลหะเงิน Bitcoin น้ำมัน หุ้นสหรัฐฯ และหุ้นไทย</p>
-          <div class="hero-tools">
-            <button type="button" class="tool-btn" onclick="shareContent()">📤 แชร์บทความ</button>
-            <button type="button" class="tool-btn" onclick="printContent()">🖨️ พิมพ์รายงาน</button>
-            <button type="button" class="tool-btn" onclick="exportPDF()">📄 บันทึก PDF</button>
-          </div>
         </div>
         <div class="update-chip">
           <div class="update-chip-icon" aria-hidden="true">
